@@ -26,7 +26,7 @@ event.shaped(Item.of('tumblrbumblr:dragonsteel_upgrade_template', 2), [
     event.smithing('iceandfire:dragonsteel_ice_leggings','tumblrbumblr:dragonsteel_upgrade_template',`iceandfire:armor_${element}_leggings`,'iceandfire:dragonsteel_ice_ingot')
     event.smithing('iceandfire:dragonsteel_ice_boots','tumblrbumblr:dragonsteel_upgrade_template',`iceandfire:armor_${element}_boots`,'iceandfire:dragonsteel_ice_ingot')
   });
-  dragonscale_ice_color.forEach(element => {
+  dragonscale_lightning_color.forEach(element => {
     event.smithing('iceandfire:dragonsteel_lightning_helmet','tumblrbumblr:dragonsteel_upgrade_template',`iceandfire:armor_${element}_helmet`,'iceandfire:dragonsteel_lightning_ingot')
     event.smithing('iceandfire:dragonsteel_lightning_chestplate','tumblrbumblr:dragonsteel_upgrade_template',`iceandfire:armor_${element}_chestplate`,'iceandfire:dragonsteel_lightning_ingot')
     event.smithing('iceandfire:dragonsteel_lightning_leggings','tumblrbumblr:dragonsteel_upgrade_template',`iceandfire:armor_${element}_leggings`,'iceandfire:dragonsteel_lightning_ingot')

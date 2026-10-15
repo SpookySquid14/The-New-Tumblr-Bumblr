@@ -522,7 +522,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "5db8181972adc511fa33b06cc59d02fab6f75971f0eee797d317997e660e61ea"
+hash = "9a25ecc1e0acc55bf26e6dfae23fc49d712948eb9c32e50fd5e423f57f79a290"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -738,7 +738,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "788b2b957e59e2148581141f3f036d280a215077037e627c36a4655366ecdcd2"
+hash = "92aefc57e03589a5bb4cf0397395d667669be0601bb1852a1af315a48882617f"
 
 [[files]]
 file = "config/clickadv.json"
@@ -2257,6 +2257,10 @@ file = "config/forgeendertech/Biomes/terralith$gravel_beach.cfg"
 hash = "8baab1a10cd357e3898b2de95de3019465522a090b3d94dd240e3ad3df8ba591"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$gravel_desert.cfg"
+hash = "12597a6d602b66f90c3c449b1abea44f802ad8628066497acec95cbf5eb78729"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$lavender_forest.cfg"
 hash = "0a0459690d0d41e23348f9c2f6c7b0152f76c43e6eec889f9ad154a7b895fa29"
 
@@ -2398,7 +2402,7 @@ hash = "680fb5104e0dda7c28b0a4f8b4ec19a4b0d48dd7c0e84420f08590d61a319c51"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "f247d30ead72ee4d43daf7da24470f7c30a38c6e53ceaca021bd691dc4acc79f"
+hash = "532c35cc664e2e860681a2f79a37c55dbb52ef99a266f529b02d4575b7701727"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2818,7 +2822,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "e20ae961ea6b4d877add76afa03fafbd9b8a10c2c134b8ddd65ebc897e99d797"
+hash = "277c7b80388385e92ea30aa4da977bb4ac9ba38407f4a3472ecf6bac814457b9"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -3054,7 +3058,7 @@ hash = "1efdad8f655e00e0e14b753f48a6a7d04f87f8c136291180bea81e9559fa3b74"
 
 [[files]]
 file = "config/jei/world/local/RPG Tweaks Test 2/lookupHistory.json"
-hash = "2ad78a29208b850cfa019f0463cb95ee5e7463f13858d06817c15b950a148ac6"
+hash = "2b2782d4511f838bca81e38f5876106ddcc8bb12b6371b2faf587e73364c33fe"
 
 [[files]]
 file = "config/jei/world/local/RPG Tweaks Test/lookupHistory.json"
@@ -3354,7 +3358,7 @@ hash = "c8995a5f9dd8b8644cbabcafac0f3c12f86edc3b8fc58295b919d9099c687a61"
 
 [[files]]
 file = "config/mcgcore/progress/1-21-1-minecraft-saves-rpg-tweaks-test-2-1838f5.json"
-hash = "826d83db60957cf4e6259ed80686fabfd2bd1bfd9da65dfb046cfe106f53a398"
+hash = "41619ecfc6508c068cdb65e6b594ead6553f0da05d3f7491fce31f8a79404ed7"
 
 [[files]]
 file = "config/mcgcore/progress/1-21-1-minecraft-saves-vampire-food-test-72a4ae11.json"
@@ -3790,7 +3794,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "d29b9a31f290b0f189b1083f2be1dbf0a94a5991e54d7415f7d634a35d698c20"
+hash = "3c7de463405127951e012e072040487903215071e529ad25d8b713361e9fdf7f"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -3954,7 +3958,7 @@ hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
 
 [[files]]
 file = "config/packed_packs/preferences.properties"
-hash = "45f48a28219d9df914a9f8082b301e287edd93294afabf93fbb057dc189bee5d"
+hash = "8883661ecc6c9b30572a7c4450282613ef3ce4bff0bc4b51b99192dbc515a79c"
 
 [[files]]
 file = "config/packed_packs/profiles/datapacks/Tumblr Bumblr.profile.json"
@@ -4202,7 +4206,7 @@ hash = "397d5ce8d69b1ee06b72951b6f98ec95c452c9211de5bc946bd3fca3536774c2"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/death.json"
-hash = "9d30625d89c176b2d1a627c74bb5644e69aa10c4c23561c75a2a2d2af9d8d67e"
+hash = "0acf0d0b7b3c1e9810c770a1afd5898ae02646740ce2da955daca978c1afdfa7"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/eccentric_tome.json"
@@ -6874,7 +6878,7 @@ hash = "418780bf017aaf188511a35aef1d405bfa43d8429f9f2e8dadcfd4843f6cd722"
 
 [[files]]
 file = "kubejs/client_scripts/custom_item_registry.js"
-hash = "e0950007b6fad3478e8387fe697500a796c6d6d4a13696fdc9f9f45d7e4b5308"
+hash = "72f2ef9d91f9691d570989ca1eac052667c5e0e1b25ea24652dd1c37dd128792"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -7262,7 +7266,7 @@ hash = "9dd4d4d64f25a15d62a5337bc5055382de46a6e40a35a6879ca11b3f7967f7d2"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_changes/iceandfire_recipes.js"
-hash = "ed7675d914ef6f852e014565f2007687223cf3ae601807a712984e6bc0964954"
+hash = "9d8f780ab74f4bb1a93f5720fc75d9b4f32ba768e945de4e1f00ae2bef87178e"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_changes/occultism_recipes.js"
@@ -7318,7 +7322,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "kubejs/startup_scripts/tumblrbumblr/custom_item_creation.js"
-hash = "ea468650821c1de2bd6fc87d9541bbe1ca73e7dec420f046ad952a2d94517da6"
+hash = "75b3de3d20aad7b76855e337ffa15640ca404c0e45ce03c92a05ff9789bcd986"
 
 [[files]]
 file = "mods/access-denied-api.pw.toml"
