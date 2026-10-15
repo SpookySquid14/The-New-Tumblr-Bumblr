@@ -1,5 +1,11 @@
 [
   {"version":1},
+  {"ingredient":{"id":"clockwork:clockwork_flamethrower","components":"{\"minecraft:custom_data\":{clockwork_spraying:0b,flamethrower_use_ticks:0}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"clockwork:clockwork_drill","components":"{\"minecraft:custom_data\":{BlocksMined:49,GearsToRepair:0,Inventory:{Items:[{Slot:0b,count:4,id:\"minecraft:wheat_seeds\"},{Slot:1b,count:2,id:\"immersiveengineering:seed\"},{Slot:2b,count:22,id:\"minecraft:dirt\"},{Slot:3b,count:2,id:\"minecraft:oxeye_daisy\"}]},InventorySize:4,OwnerUUID:[I;-1351040915,-444577765,-1241626113,495023361],State:0}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"clockwork:clockwork_potion_sprayer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"clockwork:clockwork_gear"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"clockwork:clockwork_drill"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"clockwork:clockwork_wings"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"apothic_spawners:capturing\":4}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"irons_jewelry:necklace","components":"{\"irons_jewelry:jewelry_data\":{parts:{\"irons_jewelry:chain_simple_amulet\":\"irons_jewelry:brass\",\"irons_jewelry:gem_simple_amulet\":\"irons_jewelry:ruby\"},pattern:\"irons_jewelry:simple_amulet\"},\"minecraft:item_name\":\u0027{\"translate\":\"pattern.irons_jewelry.simple_amulet.item\",\"with\":[{\"translate\":\"material.irons_jewelry.ruby\"},{\"translate\":\"material.irons_jewelry.brass\"}]}\u0027}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"tumblrbumblr:dragonsteel_upgrade_template"},"type":"item_stack","bookmarkType":"INGREDIENT"},

@@ -1,5 +1,11 @@
 {
   "discovered": [
+    "cgs:blazegun",
+    "clockwork:clockwork_drill",
+    "clockwork:clockwork_flamethrower",
+    "clockwork:clockwork_potion_sprayer",
+    "clockwork:clockwork_wings",
+    "estrogen:gender_change_potion",
     "ezemeraldpouch:emerald_pouch",
     "goety:ravaging_scroll",
     "iceandfire:manuscript",
@@ -13,6 +19,7 @@
     "minecraft:bone",
     "minecraft:bundle",
     "minecraft:chain",
+    "minecraft:cobblestone",
     "minecraft:diamond_boots",
     "minecraft:diamond_chestplate",
     "minecraft:diamond_leggings",
@@ -24,6 +31,7 @@
     "minecraft:iron_ingot",
     "minecraft:leather",
     "minecraft:netherite_sword",
+    "minecraft:potion",
     "minecraft:rotten_flesh",
     "minecraft:shield",
     "morerelics:eject_button",

@@ -522,7 +522,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "9f98315f59925058c0e30d71863896f461df8e8a037e9f565d09d53de3fe8fee"
+hash = "5db8181972adc511fa33b06cc59d02fab6f75971f0eee797d317997e660e61ea"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -738,7 +738,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "4594c2ea958a7f3a4dde91a858a918ed73c22b3e2e86d15c76ce890d9557df09"
+hash = "788b2b957e59e2148581141f3f036d280a215077037e627c36a4655366ecdcd2"
 
 [[files]]
 file = "config/clickadv.json"
@@ -2093,6 +2093,10 @@ file = "config/forgeendertech/Biomes/regions_unexplored$hyacinth_deeps.cfg"
 hash = "869e1c5925640cec4b9108bbb99d8b1bd157e59f55ae1e4253f4e4703348ee4d"
 
 [[files]]
+file = "config/forgeendertech/Biomes/regions_unexplored$infernal_holt.cfg"
+hash = "9c44a5faee15174ca5f9fb60eaf3bf0017eb08128877ba26a6742de736912007"
+
+[[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$inferno.cfg"
 hash = "5a1d059def8e60edc949a1f2437613d2cf12e6600edb90fa31536a6494baea76"
 
@@ -2394,7 +2398,7 @@ hash = "680fb5104e0dda7c28b0a4f8b4ec19a4b0d48dd7c0e84420f08590d61a319c51"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "9485c7536003f152bedd75b021239920215c6e86137a5f95526224e1d57d9cc7"
+hash = "f247d30ead72ee4d43daf7da24470f7c30a38c6e53ceaca021bd691dc4acc79f"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2918,7 +2922,7 @@ hash = "0cd13dac5091b8410e965e657e6edf38f6227dcf5d55a038d1154ba977204564"
 
 [[files]]
 file = "config/jei/world/local/Dragonsteel Test/lookupHistory.json"
-hash = "20f797854038cd934c802e73a2de1e474e49c67b12639416cfc7e2d6a0398953"
+hash = "e3dc322f28b206204a42dc279129736dae52d9e21626fdf559285ae29eb77b97"
 
 [[files]]
 file = "config/jei/world/local/End Update Test/lookupHistory.json"
@@ -3322,7 +3326,7 @@ hash = "f3ea36834106041231686629571b85d3e6d6b8144ae78fcfa514026611b97f4f"
 
 [[files]]
 file = "config/mcgcore/progress/1-21-1-minecraft-saves-dragonsteel-test-792b49cb.json"
-hash = "e7209bc80224f6c2bbf13b1b1897c931c3609ad522c40d526432ae8e30b16969"
+hash = "2ae22c14dabcac7853cce738d0a13407fb525c8c72485334cec72c7cee87fe77"
 
 [[files]]
 file = "config/mcgcore/progress/1-21-1-minecraft-saves-inventory-test-1-562e3118.json"
@@ -7402,11 +7406,6 @@ hash = "190762b0a6a9e8965a4631b9d7dc0f89001b910e8b5497e44aeb2735e8174c12"
 metafile = true
 
 [[files]]
-file = "mods/appleskin.pw.toml"
-hash = "3e0a39bddd77779109085545e86ab843cb0e7e5199149c123705da60c6174cc2"
-metafile = true
-
-[[files]]
 file = "mods/applied-energistics-2.pw.toml"
 hash = "324a033b6d35ccb481cf07a5681df90730e55cee315c21c9b3efb4a48558ac6c"
 metafile = true
@@ -7559,11 +7558,6 @@ metafile = true
 [[files]]
 file = "mods/catalogue.pw.toml"
 hash = "c1c27163eb2cc6c2ab721275c3ee0e0845567a78ae4f0bb91abf422ef7530e15"
-metafile = true
-
-[[files]]
-file = "mods/cgs.pw.toml"
-hash = "6cf897b96577f9f15e1df3a82c0e53d6e3cf7b97e805a467372380df2cf6bab7"
 metafile = true
 
 [[files]]
@@ -8984,11 +8978,6 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "befd9be7f86c1e14b9b3c3f1771399a40d19512025002ad236a0edbc416318e1"
-metafile = true
-
-[[files]]
-file = "mods/spice-of-life-onion.pw.toml"
-hash = "e82b4dbb2ea5ba88e19e7e77d0f8ae7dc00344a49a1626445a4dec6302b0cb8a"
 metafile = true
 
 [[files]]
