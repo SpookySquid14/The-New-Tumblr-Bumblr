@@ -1,7 +1,10 @@
 {
   "discovered": [
+    "cataclysm_spellbooks:monstrous_flamberge",
     "cgs:flintlock",
     "cgs:gatling",
+    "envelope:oak_pigeonhole",
+    "envelope:pigeon_spawn_egg",
     "farmersdelight:baked_cod_stew",
     "hauntedharvest:candy_corn",
     "iceandfire:armor_amethyst_chestplate",
@@ -24,6 +27,8 @@
     "irons_spellbooks:common_ink",
     "irons_spellbooks:epic_ink",
     "irons_spellbooks:frozen_bone",
+    "irons_spellbooks:keeper_flamberge",
+    "irons_spellbooks:legionnaire_flamberge",
     "irons_spellbooks:priest_spawn_egg",
     "irons_spellbooks:scroll",
     "irons_spellbooks:uncommon_ink",
@@ -47,6 +52,7 @@
     "minecraft:spruce_sapling",
     "minecraft:stick",
     "minecraft:wandering_trader_spawn_egg",
+    "minecraft:wheat_seeds",
     "minecraft:white_wool",
     "moremekanismprocessing:gem_ruby",
     "naturalist:fat",

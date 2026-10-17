@@ -102,7 +102,7 @@
 	"Gold Bars" = true
 	Grate = true
 	Hedges = true
-	"Hollow Logs" = true
+	"Hollow Logs" = false
 	"Industrial Palette" = true
 	"Japanese Palette" = true
 	"Leaf Carpet" = true
@@ -771,7 +771,7 @@
 	"Chorus Vegetation" = true
 	Corundum = true
 	"Fairy Rings" = true
-	"Fallen Logs" = true
+	"Fallen Logs" = false
 	"Glimmering Weald" = true
 	"Monster Box" = true
 	"Nether Obsidian Spikes" = true

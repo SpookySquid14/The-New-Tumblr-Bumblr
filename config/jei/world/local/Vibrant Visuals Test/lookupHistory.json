@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"yagm:ghost_pearl"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"yagm:restore_key","components":"{\"minecraft:custom_data\":{YAGMRestoreReady:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"projectvibrantjourneys:rocks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"projectvibrantjourneys:twigs"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"projectvibrantjourneys:mossy_rocks"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,5 +1,11 @@
 [
   {"version":1},
+  {"ingredient":{"id":"cataclysm_spellbooks:abyssal_warlock_helmet","components":"{\"irons_spellbooks:spell_container\":{data:[],maxSpells:1,mustEquip:1b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm_spellbooks:abyssal_warlock_mask","components":"{\"irons_spellbooks:spell_container\":{data:[],maxSpells:1,mustEquip:1b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm_spellbooks:engineer_hood","components":"{\"irons_spellbooks:spell_container\":{data:[],maxSpells:1,mustEquip:1b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm_spellbooks:excelsius_resist_visors","components":"{\"azurelib:az_id\":[I;-1689658578,608780692,-1499434703,1175185133],\"irons_spellbooks:spell_container\":{data:[],maxSpells:1,mustEquip:1b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:wizard_chestplate","components":"{\"irons_spellbooks:spell_container\":{data:[],maxSpells:1,mustEquip:1b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm_spellbooks:engineer_suit","components":"{\"irons_spellbooks:spell_container\":{data:[],maxSpells:1,mustEquip:1b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"clockwork:clockwork_wings"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"irons_spellbooks:angel_wings","show_icon":true,"neoforge:cures":["milk","protected_by_totem"],"duration":600},"type":"net.minecraft.world.effect.MobEffectInstance","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"twilightforest:travellers_wings"},"type":"item_stack","bookmarkType":"INGREDIENT"},

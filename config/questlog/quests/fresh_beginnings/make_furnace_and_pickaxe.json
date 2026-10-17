@@ -2,7 +2,7 @@
   "prerequisites": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:fresh_beginnings/make_crafting_table"
+      "quest": "questlog:fresh_beginnings/get_rocks_or_pickaxe"
     }
   ],
   "objectives": [
@@ -37,7 +37,7 @@
     }
   ],
   "title": "First There Was a Tree, Now For an Upgrade!",
-  "description": "A crafting table is an excellent and vital block for sure, but you can only do so much with a 3x3 grid. Many times, you'll find you need something heated. That's where §o§6The Furnace§r comes into play. You'll want to have mined a ring of stone to craft it, and an entire world of possibilities will open for you. Will you cook? Smelt? Perhaps do more? I, Professor Larch, am excited to find out, even if this is a book I've pre-written for you.\nIn addition to this, it's probably about time we get that upgrade mentioned prior. A §istone pickaxe§r will do nicely, made the same way as your old wooden one.",
+  "description": "A crafting table is an excellent and vital block for sure, but you can only do so much with a 3x3 grid. Many times, you'll find you need something heated. That's where §l§6The Furnace§r comes into play. You'll want to have mined a ring of stone to craft it, and an entire world of possibilities will open for you. Will you cook? Smelt? Perhaps do more? I, Professor Larch, am excited to find out, even if this is a book I've pre-written for you.\nIn addition to this, if you haven't already, it's probably about time we get that upgrade mentioned prior. A §lstone pickaxe§r will do you nicely, made the same way as a wooden one.",
   "icon": {
     "item": "minecraft:furnace"
   },

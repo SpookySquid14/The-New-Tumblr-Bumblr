@@ -90,7 +90,7 @@ hash = "80be96650f8b70bf59239b891571012be341085fc9df2acae494af7a8f860eab"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "5a3febd891fbed6961403ad21b32ff89e7165fdb2c5e82c43d6d5fc2d99b7cc0"
+hash = "9be0f7a6bf4f62e3425c91c7ccff18292a68fb26b77b9357302003f3ee91bbae"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -522,7 +522,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "9a25ecc1e0acc55bf26e6dfae23fc49d712948eb9c32e50fd5e423f57f79a290"
+hash = "94cbbad375b5c4a0d3795302ec26b1e5702716e622403a82b79453931fdba9d1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -738,7 +738,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "92aefc57e03589a5bb4cf0397395d667669be0601bb1852a1af315a48882617f"
+hash = "0fa5f23db2f7eb5a98868a82ded54c83fae4b605c8970d84e3109ca05d6f9547"
 
 [[files]]
 file = "config/clickadv.json"
@@ -1861,6 +1861,10 @@ file = "config/forgeendertech/Biomes/deeperdarker$deeplands.cfg"
 hash = "4e0b698622125f5f0fabba3ea4eb924e64bcff998c16b3c2338832914cdd976b"
 
 [[files]]
+file = "config/forgeendertech/Biomes/dimdoors$dangerous_black_void.cfg"
+hash = "a34dcf9ad3d9d2d2fd090e47246be0fadebc3f02d7661356e8808cb2870faf93"
+
+[[files]]
 file = "config/forgeendertech/Biomes/enderscape$corrupt_barrens.cfg"
 hash = "595921b2eac251cf76eae392119ed8bd9b2876434a19b0e34b806f48c3accfb2"
 
@@ -2261,6 +2265,10 @@ file = "config/forgeendertech/Biomes/terralith$gravel_desert.cfg"
 hash = "12597a6d602b66f90c3c449b1abea44f802ad8628066497acec95cbf5eb78729"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$jungle_mountains.cfg"
+hash = "0e9a01e5728ef5d1e412fbce5f499960ee371432ffa93f9efa8a104087df3697"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$lavender_forest.cfg"
 hash = "0a0459690d0d41e23348f9c2f6c7b0152f76c43e6eec889f9ad154a7b895fa29"
 
@@ -2402,7 +2410,7 @@ hash = "680fb5104e0dda7c28b0a4f8b4ec19a4b0d48dd7c0e84420f08590d61a319c51"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "532c35cc664e2e860681a2f79a37c55dbb52ef99a266f529b02d4575b7701727"
+hash = "c25a85feb604002974467022fa9e93f29691e2e4cf26c44330e539a09e3801e3"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2822,7 +2830,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "277c7b80388385e92ea30aa4da977bb4ac9ba38407f4a3472ecf6bac814457b9"
+hash = "0ff9be9bb88cf3a53c270adb13ae101697ff35dbbc0d4c1ff7cccdc3f810b523"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -2846,7 +2854,7 @@ hash = "4eb3a3eb280558bdd2665fb4792d32551cb6dddc468776e66afc1c3ea981781e"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
-hash = "42a69395d2e1d7b5c8c11f4b5ebb15f17bf4017fe337f6410602005e7c3411fe"
+hash = "2805ac1479d07d75a5e2c1c9651844b7d6889997adafe57d852edfe11f31504f"
 
 [[files]]
 file = "config/jei/world/local/Aeronautics Playground/lookupHistory.json"
@@ -3058,7 +3066,7 @@ hash = "1efdad8f655e00e0e14b753f48a6a7d04f87f8c136291180bea81e9559fa3b74"
 
 [[files]]
 file = "config/jei/world/local/RPG Tweaks Test 2/lookupHistory.json"
-hash = "2b2782d4511f838bca81e38f5876106ddcc8bb12b6371b2faf587e73364c33fe"
+hash = "fc1c77bd284f79b9cc5a520b6edbd0492fbd4aee270c3887c6a8c4193f48fdc0"
 
 [[files]]
 file = "config/jei/world/local/RPG Tweaks Test/lookupHistory.json"
@@ -3115,6 +3123,14 @@ hash = "680ff352a625644ec14366899cca256306bfda18253aa5fc6fb72b9daad23af8"
 [[files]]
 file = "config/jei/world/local/Vampire food test/lookupHistory.json"
 hash = "4e13148f9ac47aa4f7cc885bb09cfd2db77891fb176d838a6caf5962ca4b15e2"
+
+[[files]]
+file = "config/jei/world/local/Vibrant Visuals Test/lookupHistory.json"
+hash = "e1f1f4496bb83abdb945d010468f93d78784058406ce68227540444b5d828b67"
+
+[[files]]
+file = "config/jei/world/local/Villager Test 1/lookupHistory.json"
+hash = "c8fafa1b37c52adb637b03c54ddc672b4291c537962d61094b18571bc01d2079"
 
 [[files]]
 file = "config/jei/world/local/Visual Overhaul Test/lookupHistory.json"
@@ -3285,6 +3301,10 @@ file = "config/mcgcore/progress/1-1-minecraft-saves-structure-gen-test-9-aad6e11
 hash = "e28a554766e1b6151a60961212e46c3c5b3034d523034b7db3b1d8f1900a1649"
 
 [[files]]
+file = "config/mcgcore/progress/1-1-minecraft-saves-vibrant-visuals-test-bdaf68c.json"
+hash = "f5d2d8d3cd17de44636e765ab5a66fbd9f6e5c7c948783a9d899fad51ab0ee0b"
+
+[[files]]
 file = "config/mcgcore/progress/1-1-minecraft-saves-visual-overhaul-test-fc1ebf3f.json"
 hash = "0be271d19120823d8c2a67195f86dfd5288947c213bac40f58c72864c0a1a84c"
 
@@ -3358,7 +3378,7 @@ hash = "c8995a5f9dd8b8644cbabcafac0f3c12f86edc3b8fc58295b919d9099c687a61"
 
 [[files]]
 file = "config/mcgcore/progress/1-21-1-minecraft-saves-rpg-tweaks-test-2-1838f5.json"
-hash = "41619ecfc6508c068cdb65e6b594ead6553f0da05d3f7491fce31f8a79404ed7"
+hash = "4d86ba1d820655686d8444dbc42aca0ff6ae2de74f986e37a124b57d7bfbafbc"
 
 [[files]]
 file = "config/mcgcore/progress/1-21-1-minecraft-saves-vampire-food-test-72a4ae11.json"
@@ -3649,6 +3669,10 @@ file = "config/mcgcore/progress/r-1-21-1-minecraft-saves-twilight-test-2-c42ad02
 hash = "372e63e51b5b671fcf055c388152df79cd069093c41b17566359ee4fed0d85ff"
 
 [[files]]
+file = "config/mcgcore/progress/r-1-21-1-minecraft-saves-villager-test-1-b59474ac.json"
+hash = "b218a543b2bed12bceb7358ab81b8efbbf84ae155566502470ed2b11dc13ae37"
+
+[[files]]
 file = "config/mcgcore/progress/r-bumblr-1-21-1-minecraft-saves-dog-test-878ab3a7.json"
 hash = "e3727b8db51e918e92c16ccc9960d71f0b680b872e80604e91592dcc02be697f"
 
@@ -3794,7 +3818,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "3c7de463405127951e012e072040487903215071e529ad25d8b713361e9fdf7f"
+hash = "bedae811175d02d74d4562e6f4d0c73e10b8c5424363f8ebc54ca1eab81f7a84"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -4025,6 +4049,10 @@ file = "config/primal-common.toml"
 hash = "0554f73563008f4290771fc89f83cdeff6d7732c1a64ad12b9cad909d9d96404"
 
 [[files]]
+file = "config/projectvibrantjourneys-common.toml"
+hash = "c52031d7758c282666f8dc3a3cf9dbca36256b3d383eed487b46f40f4b1dcd93"
+
+[[files]]
 file = "config/puffish_skills/config.json"
 hash = "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
 
@@ -4034,7 +4062,7 @@ hash = "655bdf8542f53b722a19ef527df91eec0bb8e209f8251eaca6b818756fd4d44b"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "dfa0e83089ddbd00361db3e8eff127eae26e0f3b8a2819fd96a8957aaa5636cc"
+hash = "e9a050a0382b61bd36b203a65bb74e8fcd371746a2f7cc911de1739e8aaa1e91"
 
 [[files]]
 file = "config/questlog-client.toml"
@@ -4106,7 +4134,7 @@ hash = "de9f9c1898bdca3a63812b42803c9e66e1cd8d084aa197a305aaeb747bff3c01"
 
 [[files]]
 file = "config/questlog/quests/envelope/envelope_intro.json"
-hash = "43d643315d47d545857c1099b41472a970fe72f0318906d2a18c7ecfef6929ba"
+hash = "a86b42fe4edaa621c0d47f7cfb803758a5221834a7a98fb95bf8e2a70f959945"
 
 [[files]]
 file = "config/questlog/quests/envelope/letters.json"
@@ -4217,6 +4245,10 @@ file = "config/questlog/quests/fresh_beginnings/food.json"
 hash = "c408573ab8b01a40fee6029889e337c7da703dcd6afe75e2e844c7bdab8f9476"
 
 [[files]]
+file = "config/questlog/quests/fresh_beginnings/get_rocks_or_pickaxe.json"
+hash = "12118a14f5793de46e5bd493a854afb94641beefd636caa1bd2f10e95a7a09a1"
+
+[[files]]
 file = "config/questlog/quests/fresh_beginnings/hackersandslashers.json"
 hash = "c1d22afd265b6c42eafabc11de29d403a5bf543f206a8b083275cda0640a0024"
 
@@ -4234,11 +4266,11 @@ hash = "b4ca5bb008d6ec067affeacb4dae5a135147ab3b618aa128b3be9537256cb00d"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/make_crafting_table.json"
-hash = "c72591d6d0994fa3927805db121c03985565204d8b2256dc4e1a66494844b88b"
+hash = "3f5781cc781286147085cc5809b6265a52e652ffcaa6334a0c0bdf4db456b0b9"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/make_furnace_and_pickaxe.json"
-hash = "10349027055a4223afee6beab122433788c3b5945dbd1854ae74d0042f5c01ef"
+hash = "217cd0591129d1c8e37caace37471799db952d9f55481ba58f46fff33b495a15"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/make_home.json"
@@ -6877,7 +6909,7 @@ file = "kubejs/assets/tumblrbumblr/textures/slot/empty_feet_slot.png"
 hash = "418780bf017aaf188511a35aef1d405bfa43d8429f9f2e8dadcfd4843f6cd722"
 
 [[files]]
-file = "kubejs/client_scripts/custom_item_registry.js"
+file = "kubejs/client_scripts/custom_item_tooltips.js"
 hash = "72f2ef9d91f9691d570989ca1eac052667c5e0e1b25ea24652dd1c37dd128792"
 
 [[files]]
@@ -8325,6 +8357,11 @@ hash = "971ae48c886556f839542dfbdea5fcd51830457eef7ec34d6348566aed0f1d23"
 metafile = true
 
 [[files]]
+file = "mods/just-enough-professions-jep.pw.toml"
+hash = "1a138c1d2674e3f4995e1dbf50202b8e460e2e1120da7655f0117881c085ae1f"
+metafile = true
+
+[[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "fc0af5a92266a0829e4724a80dbe18662dcdc7921f591b72f95e70ce871467d2"
 metafile = true
@@ -8545,6 +8582,11 @@ hash = "5e1d1a5f7f313507aed59e87c2be4d0bbbc54ada664111bd9cef36c2cbca77ce"
 metafile = true
 
 [[files]]
+file = "mods/morejs.pw.toml"
+hash = "d7f3e2c9df1e434144b38ea13b94ccbbd1557d2f29875d97432a9dca1792f5f3"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "ed837c317efbd0ec10d2efa324126d0da3a324942c59ea04531787b6df6e99c9"
 metafile = true
@@ -8727,6 +8769,11 @@ metafile = true
 [[files]]
 file = "mods/probejs.pw.toml"
 hash = "4d469acdd0588d65bba9323a5b26a06bbe622120065fe9288d3b28571f596a2c"
+metafile = true
+
+[[files]]
+file = "mods/project-vibrant-journeys.pw.toml"
+hash = "e3a1983fec336107b42b0d1ce45a132f9b79c9201905efb2bf0084ce6b169192"
 metafile = true
 
 [[files]]

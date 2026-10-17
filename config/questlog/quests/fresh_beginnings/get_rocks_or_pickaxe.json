@@ -1,0 +1,42 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:fresh_beginnings/make_crafting_table"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "projectvibrantjourneys:rocks",
+          "required_amount": 12
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:wooden_pickaxe"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Rocks and Sticks",
+  "description": "Fantastic, you've gotten one of the most vital blocks in the game. I, Professor Larch, am very proud of you. Now, you've probably noticed small rocks around you. Indeed, you can find these small rocks nearly anywhere in the world, and §lcollecting 4 will let you craft cobblestone§r, which can be used to craft a Cobblestone Pickaxe. However, if you'd rather make a wooden pickaxe and gather stone the traditional way, I will not stop you. That said, §lequipment only loses durability when you die,§r so keep that in mind.",
+  "icon": {
+    "item": "projectvibrantjourneys:rocks"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}
