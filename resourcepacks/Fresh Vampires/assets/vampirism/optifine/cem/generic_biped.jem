@@ -1,0 +1,462 @@
+{
+  "models": [
+    {
+      "part": "right_arm",
+      "id": "right_arm",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        -5.0,
+        -21.5,
+        0.0
+      ],
+      "textureSize": [
+        64,
+        64
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            40,
+            16
+          ],
+          "coordinates": [
+            4.0,
+            11.5,
+            -2.0,
+            3.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "left_leg",
+      "id": "left_leg",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        1.9,
+        -12.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            16,
+            48
+          ],
+          "coordinates": [
+            -3.9,
+            0.0,
+            -2.0,
+            4.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "jacket",
+      "id": "jacket",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            16,
+            32
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -4.0,
+            12.0,
+            -2.0,
+            8.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "body",
+      "id": "body",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            16,
+            16
+          ],
+          "coordinates": [
+            -4.0,
+            12.0,
+            -2.0,
+            8.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "estrogen_boobs",
+      "id": "estrogen_boobs",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            18,
+            22
+          ],
+          "coordinates": [
+            -4.0,
+            22.0,
+            0.0,
+            8.0,
+            2.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            0,
+            0
+          ],
+          "coordinates": [
+            -4.0,
+            24.0,
+            -4.0,
+            8.0,
+            8.0,
+            8.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "left_sleeve",
+      "id": "left_sleeve",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        5.0,
+        -21.5,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            48,
+            48
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -7.0,
+            11.5,
+            -2.0,
+            3.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "right_sleeve",
+      "id": "right_sleeve",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        -5.0,
+        -21.5,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            40,
+            32
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            4.0,
+            11.5,
+            -2.0,
+            3.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "estrogen_boobs_jacket",
+      "id": "estrogen_boobs_jacket",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            18,
+            38
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -4.0,
+            22.0,
+            0.0,
+            8.0,
+            2.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "left_arm",
+      "id": "left_arm",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        5.0,
+        -21.5,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            32,
+            48
+          ],
+          "coordinates": [
+            -7.0,
+            11.5,
+            -2.0,
+            3.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "right_leg",
+      "id": "right_leg",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        -1.9,
+        -12.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            0,
+            16
+          ],
+          "coordinates": [
+            -0.100000024,
+            0.0,
+            -2.0,
+            4.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "cloak",
+      "id": "cloak",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            0,
+            0
+          ],
+          "coordinates": [
+            -5.0,
+            8.0,
+            -1.0,
+            10.0,
+            16.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "ear",
+      "id": "ear",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            24,
+            0
+          ],
+          "coordinates": [
+            -3.0,
+            24.0,
+            -1.0,
+            6.0,
+            6.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    },
+    {
+      "part": "right_pants",
+      "id": "right_pants",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        -1.9,
+        -12.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            0,
+            32
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -0.100000024,
+            0.0,
+            -2.0,
+            4.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "hat",
+      "id": "hat",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            32,
+            0
+          ],
+          "sizeAdd": 0.5,
+          "coordinates": [
+            -4.0,
+            24.0,
+            -4.0,
+            8.0,
+            8.0,
+            8.0
+          ]
+        }
+      ]
+    },
+    {
+      "part": "left_pants",
+      "id": "left_pants",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        1.9,
+        -12.0,
+        0.0
+      ],
+      "boxes": [
+        {
+          "textureOffset": [
+            0,
+            48
+          ],
+          "sizeAdd": 0.25,
+          "coordinates": [
+            -3.9,
+            0.0,
+            -2.0,
+            4.0,
+            12.0,
+            4.0
+          ]
+        }
+      ]
+    }
+  ],
+  "textureSize": [
+    64,
+    64
+  ]
+}

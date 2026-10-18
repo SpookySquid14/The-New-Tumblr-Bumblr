@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:visit_biome",
+      "biome": "minecraft:deep_frozen_ocean"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_structure",
+      "structure": "aquamirae:pirate_ship",
+      "name": "Find The Pirate Ship"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Ice Maze",
+  "description": "I don't know if anyone will ever see this, I might just be writing thoughts for some invisible god or what have you. Still, I decided to log my findings as I explore this... maze.\nIt's strange. Beyond cold, especially the water, but there's more, it... I feel like my gear isn't going to be up to par with it.\nRegardless, I've come here with a goal in mind: find the remnants of the last group to sail off, and find this so called treasure I've heard so much about. I think I'll start searching for that ship.",
+  "icon": {
+    "item": "minecraft:ice"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

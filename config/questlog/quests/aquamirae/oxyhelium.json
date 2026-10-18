@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:block_interact",
+      "block": "aquamirae:oxyhelium"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Learn About Oxyhelium"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Oxyhelium",
+  "description": "The maze is weird. I can't tell if it wants me to stay above on the ice or dive deep into the waters. Did the former, after getting some leather armor, of course. Water's freezing. But I did it, and I found the strangest thing, a plant that had stored oxygen. Interacting with it, I found myself able to breathe in the water for a little bit.\nI'm not sure what the deal is with this maze, but I'll keep this in mind for sure.",
+  "icon": {
+    "item": "aquamirae:oxyhelium"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

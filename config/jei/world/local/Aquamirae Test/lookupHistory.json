@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"aquamirae:salvager_helmet","components":"{\"minecraft:enchantments\":{levels:{\"allurement:alleviating\":1,\"minecraft:blast_protection\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aquamirae:maelstrom_vestige"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aquamirae:resilience_of_the_depths","show_icon":true,"neoforge:cures":["milk","protected_by_totem"],"duration":600},"type":"net.minecraft.world.effect.MobEffectInstance","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aquamirae:fury_of_the_depths","show_icon":true,"neoforge:cures":["milk","protected_by_totem"],"duration":600},"type":"net.minecraft.world.effect.MobEffectInstance","bookmarkType":"INGREDIENT"}
+]

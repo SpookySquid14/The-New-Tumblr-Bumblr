@@ -1,0 +1,33 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "aquamirae:scuttler",
+      "range": 15
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "aquamirae:shellback",
+      "range": 15
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "A Giant Bug",
+  "description": "I saw one of those scuttler things the other day, only it was huge. Could have probably fit myself and someone else on it, maybe even some chests. I don't know what happened, it's the only time I saw one that big. Was surrounded by jellyfish jelly, the stuff those floating purple lights are made of. There was a lot of it nearby.",
+  "icon": {
+    "item": "aquamirae:jellyfish_jelly"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

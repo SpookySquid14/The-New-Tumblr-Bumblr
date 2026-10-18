@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:visit_structure",
+      "structure": "aquamirae:pirate_ship"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aquamirae:shell_horn"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Shell Horn",
+  "description": "I found a ship. It's crew were miraculously alive... and not so happy to see me. Self defense, I suppose. Still, I feel torn on killing them.\nRegardless, one thing stands out to me. The captain had this strange horn with him. I wonder what it does.",
+  "icon": {
+    "item": "aquamirae:shell_horn"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

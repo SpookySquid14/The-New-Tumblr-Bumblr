@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "aquamirae:adventure/obtain_pirate_pouch"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aquamirae:pirate_pouch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Campsites",
+  "description": "I knew I wasn't the first. God knows how many have come before me. Still, I'll be damned if I don't say I was surprised to see a campsite. Makes you wonder just how recent the last guys were. I found some bags. Leftover parts, gear.\nSomething about it felt... good, though. Like these bits of armor were more effective in this maze.",
+  "icon": {
+    "item": "minecraft:campfire"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

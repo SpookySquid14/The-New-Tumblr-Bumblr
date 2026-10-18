@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "aquamirae:captain_cornelia",
+      "range": 15
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aquamirae:frozen_key"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Cornelia",
+  "description": "Ghosts are real, huh? I mean, I knew that, everyone knows that. I just wasn't expecting one to appear when I blew the horn I found, and the captain of the crew of all people. Was a tough fight, she switches weapons like a madwoman, fitting to each of her needs. I don't know why she attacked me, it's strange.\nI did some decent damage to her and she summoned the fucking Shipbreaker! How does someone even do that?",
+  "icon": {
+    "item": "aquamirae:salvager_helmet"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

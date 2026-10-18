@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"netherexp:treacherous_torch"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"netherexp:treacherous_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aquamirae:frozen_key"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_structure",
+      "structure": "aquamirae:pirate_shelter",
+      "name": "Find The Shelter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Frozen Treasure",
+  "description": "Cornelia had a key. I don't know how or why, but she did, and now, I do. Only problem is I can't figure out what the thing is used for. No chests up here are locked, certainly none are frozen, either. I'm at a loss. This can't be it, can it? All this way, all this pain and effort, only to come up short at the end?\nWell, if anyone sees this, I hope you'll succeed where I failed. Maybe there's a shelter I'm not aware of.",
+  "icon": {
+    "item": "aquamirae:frozen_key"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

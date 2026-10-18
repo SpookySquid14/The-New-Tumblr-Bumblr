@@ -1163,14 +1163,24 @@
 		# Default: 4
 		# Range: > 0
 		launchCost = 4
-		#Time to cast Launching Spell, Default: 0
-		# Default: 0
+		#Time to cast Launching Spell, Default: 20
+		# Default: 20
 		# Range: 0 ~ 72000
 		launchTime = 0
 		#Launch Spell Cooldown, Default: 20
 		# Default: 20
 		# Range: > 0
 		launchCoolDown = 20
+		#Do not recharge the Launching Focus while the caster is not on the ground, Default: false
+		launchNoAirRecharge = false
+		#Base launching power of the Launching Spell; the Wind Staff multiplies it by 2.5, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		launchBasePower = 1.0
+		#Launching power added per Potency level, Default: 0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.7976931348623157E308
+		launchPotencyPower = 0.5
 
 	[Spells."Flight Spell"]
 		#Flight Spell Cost, Default: 4
@@ -2288,6 +2298,50 @@
 		#Whether casting Corruption spell immobilizes the caster, Default: true
 		corruptionImmobile = true
 
+	[Spells."Breeze Spell"]
+		#Breeze Spell Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		breezeCost = 16
+		#Time to cast Breeze Spell, Default: 100
+		# Default: 100
+		# Range: 0 ~ 72000
+		breezeDuration = 100
+		#Breeze Spell Cooldown, Default: 200
+		# Default: 200
+		# Range: > 0
+		breezeCoolDown = 200
+		#Breeze Spell Summon Down, Default: 400
+		# Default: 400
+		# Range: 0 ~ 72000
+		breezeSummonDown = 400
+		#Number of Breeze Servants that can exist around the player, Default: 16
+		# Default: 16
+		# Range: > 1
+		breezeLimit = 16
+
+	[Spells."Temblor Clap Spell"]
+		#Temblor Clap Spell Cost, Default: 40
+		# Default: 40
+		# Range: > 0
+		temblorClapCost = 40
+		#Time to cast Temblor Clap Spell, Default: 0
+		# Default: 0
+		# Range: 0 ~ 72000
+		temblorClapTime = 0
+		#Temblor Clap Spell Cooldown, Default: 140
+		# Default: 140
+		# Range: > 0
+		temblorClapCoolDown = 140
+		#How much base minimum damage Temblor Clap Spell deals, Default: 3.0
+		# Default: 3.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		temblorClapMinDamage = 3.0
+		#How much base maximum damage Temblor Clap Spell deals, Default: 9.0
+		# Default: 9.0
+		# Range: 2.0 ~ 1.7976931348623157E308
+		temblorClapMaxDamage = 9.0
+
 ["Servant Limits"]
 	#Number of Spider Servants that an individual player can have in total, Default: 32
 	# Default: 32
@@ -2337,6 +2391,22 @@
 	# Default: 1
 	# Range: > 0
 	redstoneMonstrosityPlayerLimit = 1
+	#Number of Flame Constructs that an individual player can have in total, Default: 32
+	# Default: 32
+	# Range: > 1
+	flameConstructLimit = 32
+	#Number of Hurricane Servants that an individual player can have in total, Default: 2
+	# Default: 2
+	# Range: > 1
+	hurricaneLimit = 2
+	#Number of Wargs (of any breed) that an individual player can have in total, Default: 3
+	# Default: 3
+	# Range: > 0
+	wargLimit = 3
+	#Number of Cerberuses that an individual player can have in total, Default: 1
+	# Default: 1
+	# Range: > 0
+	cerberusLimit = 1
 
 [Enchantments]
 	#Whether Focus Enchantments can appear on Villager Trade Pools, Default: true

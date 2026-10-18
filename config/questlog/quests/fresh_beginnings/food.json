@@ -17,7 +17,7 @@
     {
       "type": "questlog:stat",
       "stat": "minecraft:damage_taken",
-      "required_amount": 3
+      "required_amount": 6
     }
   ],
   "rewards": [

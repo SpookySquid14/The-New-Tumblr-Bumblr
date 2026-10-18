@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "aquamirae:adventure/encounter_the_shipbreaker"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "aquamirae:adventure/encounter_the_shipbreaker",
+      "name": "Encounter The Shipbreaker"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Shipbreaker",
+  "description": "A leviathan. That's all I can describe it as, this just massive serpent that emerged from under the water. It was the biggest thing I've ever seen, I don't even know if it was alive! It felt tied to the maze somehow. Whatever the case, I steered clear from it. No way of surviving that thing, not with how easily it breaks entire ships and leaves echoes of the dead in its wake.",
+  "icon": {
+    "item": "aquamirae:ship_graveyard_echo"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

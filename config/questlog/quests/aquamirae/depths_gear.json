@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "aquamirae:maw",
+      "range": 15
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aquamirae:fin"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Depth's Gear",
+  "description": "I'm certain of it now. This maze has some kind of power, the weapons and armor I brought with me just aren't effective. Encountered some creatures I'll call Maws, they shredded my stuff, like I wasn't wearing anything.\nI got back at them, killed the whole group. I get the feeling whatever I make with their drops will be more helpful here. Maybe I'll use the smithing template I found in one of those old bags.",
+  "icon": {
+    "item": "aquamirae:fin"
+  },
+  "chapter": "aquamirae",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

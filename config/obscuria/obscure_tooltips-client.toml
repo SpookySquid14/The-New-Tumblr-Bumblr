@@ -1,5 +1,5 @@
 #Whether Obscure Tooltips should be active at all.
-enabled = true
+enabled = false
 #Whether Obscure Tooltips should display the second line in the tooltip header.
 labelsEnabled = false
 #Whether Obscure Tooltips should display drop shadows.
@@ -13,7 +13,7 @@ shadowOpacity = 0.3
 # Range: 0 ~ 16
 contentMargin = 3
 #List of item IDs that should be ignored by Obscure Tooltips.
-ignoredItems = ["quality_equipment:reforge_gui_button"]
+ignoredItems = ["quality_equipment:reforge_gui_bu"]
 
 [AutoWrapping]
 	#Whether Obscure Tooltips should wrap lines in tooltips.
