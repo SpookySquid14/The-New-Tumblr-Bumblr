@@ -486,11 +486,11 @@ hash = "d44a28ad5ba29bd441c06aa30938bc6ccac38d844a7517a9c965c99b67657abd"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "f7b7912951b6591c0b1d09e0fe9451948dfbcd49a0a6834a94ac257bb7d8fe4a"
+hash = "a8380dcabd86f1f68c2ec37ad2c9cea75e701c0650d7b01f6184c15af464cf29"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
-hash = "b779c6a7fe4f0685235e9de3f7814674901f73f2733e7f8d85203866351d289a"
+hash = "4f3242eb03a6ee694cf7ddfea9ffb0336b50c31d658c3dd1e49127e7a0e12cb3"
 
 [[files]]
 file = "config/apothic_spawners.cfg"
@@ -522,7 +522,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "94cbbad375b5c4a0d3795302ec26b1e5702716e622403a82b79453931fdba9d1"
+hash = "3a51549a9e87b4609b476b5adb16de2eedd7f9f54e3f6adc040c994ad5e4fd75"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -738,7 +738,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "0fa5f23db2f7eb5a98868a82ded54c83fae4b605c8970d84e3109ca05d6f9547"
+hash = "92634bbcfa2b04f018753154ba6c398d37249508fbfdb30e8d0020fd773cd11f"
 
 [[files]]
 file = "config/clickadv.json"
@@ -1411,6 +1411,14 @@ hash = "507eb34e8ae0caef735c14baaebbc3a56bdb669c4151abcdd809c9cf8b056f6d"
 [[files]]
 file = "config/cristellib/skyvillages/structure_toggle_config.json5"
 hash = "d333520c5937f577ed2b7e788a51cfe8543fc391b8a074baaa0563aad646c649"
+
+[[files]]
+file = "config/cristellib/spore/structure_placement_config.json5"
+hash = "4df39dcd2aae7cd512257279588446f1c3ef81cd4dbdd3fe203679a81586d91e"
+
+[[files]]
+file = "config/cristellib/spore/structure_toggle_config.json5"
+hash = "aa217fd3704c76c268f05bb1b7f6cbcd71cb57dde78a2ef800a1ad62e0f32e97"
 
 [[files]]
 file = "config/cristellib/stoneholm/structure_placement_config.json5"
@@ -2313,6 +2321,10 @@ file = "config/forgeendertech/Biomes/terralith$skylands_spring.cfg"
 hash = "d91423233b6112fc622731fcf17844acd54e550e59a58a1cca1f0251bccf117d"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$snowy_badlands.cfg"
+hash = "5aac67b6e6b9af3edff07a4a194cf2b0fdf00175bf76432b18eb20c8ee25dff6"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$snowy_cherry_grove.cfg"
 hash = "5791394a9728ec7bc864b4579c48bade5fa3f35b22f386c224f2dfcec8040662"
 
@@ -2410,7 +2422,7 @@ hash = "680fb5104e0dda7c28b0a4f8b4ec19a4b0d48dd7c0e84420f08590d61a319c51"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "c25a85feb604002974467022fa9e93f29691e2e4cf26c44330e539a09e3801e3"
+hash = "fe985c35fbb6eff26593b4fd28158cb5150459c040fd9ecf54e9894fc3609772"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2434,7 +2446,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/d.snbt"
-hash = "6c00dd48bb7a1f0533a45ddf4255ae989052463d86af7199fbdf74a0f2bbddb7"
+hash = "7b9579a8f9c03aa5b555835a851b04eb00ca075d650531e4a80b131b08c0b243"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -2750,7 +2762,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "147a4dbbb0bde0186152ba926fc6dabf6c5105dd894623ba96f9af2e7e26bde1"
+hash = "6e32fee6fb56288accef6d01997e5514b3eb64b9b3d06252ddb5d0b493e999d3"
 
 [[files]]
 file = "config/incontrol/spawner.json"
@@ -2830,7 +2842,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "0ff9be9bb88cf3a53c270adb13ae101697ff35dbbc0d4c1ff7cccdc3f810b523"
+hash = "cceb4b4fbc3750ae31e6f385158c8ba1603fe3d36a8f8c037672dbbdff8ba78a"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -2854,7 +2866,7 @@ hash = "4eb3a3eb280558bdd2665fb4792d32551cb6dddc468776e66afc1c3ea981781e"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
-hash = "2805ac1479d07d75a5e2c1c9651844b7d6889997adafe57d852edfe11f31504f"
+hash = "b2b955496b4d8d3ba5629f7f84d9f2a4abfcc34f80fa1448f8b79ca9c4181d54"
 
 [[files]]
 file = "config/jei/world/local/Aeronautics Playground/lookupHistory.json"
@@ -2991,6 +3003,10 @@ hash = "9d40717e46af2dd209e667676dd48f85f75a93605754d22e5b07706db7cc50b4"
 [[files]]
 file = "config/jei/world/local/IaF Test/lookupHistory.json"
 hash = "14bd5088ee8318543d8ac39ad79a23176d583bc755f562e850b9391febb382ef"
+
+[[files]]
+file = "config/jei/world/local/Infection Test 1/lookupHistory.json"
+hash = "1def4c818c00d369eab68db638759da3b8bfab947cb964d1f31ed079c5a29781"
 
 [[files]]
 file = "config/jei/world/local/Integrated Cataclysm Test/lookupHistory.json"
@@ -3351,6 +3367,10 @@ hash = "f3ea36834106041231686629571b85d3e6d6b8144ae78fcfa514026611b97f4f"
 [[files]]
 file = "config/mcgcore/progress/1-21-1-minecraft-saves-dragonsteel-test-792b49cb.json"
 hash = "2ae22c14dabcac7853cce738d0a13407fb525c8c72485334cec72c7cee87fe77"
+
+[[files]]
+file = "config/mcgcore/progress/1-21-1-minecraft-saves-infection-test-1-f67c9ac1.json"
+hash = "80e3c8292addd646f3d990f21149d29d9348d139d527a186ef4493ac9340a6a2"
 
 [[files]]
 file = "config/mcgcore/progress/1-21-1-minecraft-saves-inventory-test-1-562e3118.json"
@@ -3818,7 +3838,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "bedae811175d02d74d4562e6f4d0c73e10b8c5424363f8ebc54ca1eab81f7a84"
+hash = "bb09aff576ca5cf790c548e89f736d1cb710e1383ae26bd25885c8e4498198ed"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -3942,7 +3962,11 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/obscuria/obscure_tooltips-client.toml"
-hash = "79cc0e69eb678be5a321c8c884e8d172b0e82a829b1a44950250a00de686f71c"
+hash = "b172058c96f4ef268c31926e12d7eef948075e540a5dffcb5d42e417d4322244"
+
+[[files]]
+file = "config/obscuria/pillager_caravans-common.toml"
+hash = "d267bd5ea3635850b2c7e0a8ab99f497b6f5a547f0dc52ad63cfc21419f296e2"
 
 [[files]]
 file = "config/observable.json"
@@ -4002,7 +4026,7 @@ hash = "e9cad9a3e1febd1b25416ebb56d92af8d03d2e7097b78d2bcc95c3506773033a"
 
 [[files]]
 file = "config/patchouli-client.toml"
-hash = "af6a2ac2c40095993ccdc76bb8c74dd72ed4dd216276e39f5e835a87c1ab6e27"
+hash = "cc519baa9cd94a8a052285581cf06606477b1572c78df74fa89e3088641d7634"
 
 [[files]]
 file = "config/perception.yaml"
@@ -4107,6 +4131,10 @@ hash = "bc20d1995265df1d5b0272a2ce65b81c74d029dcebe06ff4fa067489c0e05f3e"
 [[files]]
 file = "config/questlog/chapters/silent_gear.json"
 hash = "e19f58f97f4c4986768626f7772405159e7eea8cea2ac9053a62802c607c2843"
+
+[[files]]
+file = "config/questlog/chapters/spore.json"
+hash = "bfd640a788fa7350d96ac3fb92a917f3cb5c0a3ebaca6827f5965aefb930e93b"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/dimensional_doors.json"
@@ -4521,14 +4549,6 @@ file = "config/questlog/quests/nether/wither_skulls.json"
 hash = "b7a444be900c08235a0273a9d62c9a95782c6981bea74d3888de918d3626471d"
 
 [[files]]
-file = "config/questlog/quests/new_quest_928a6877.json"
-hash = "b544479ca7d3b37554cd3728b5400bd2aff11e3896e36389914e7451cb926558"
-
-[[files]]
-file = "config/questlog/quests/new_quest_f75a1109.json"
-hash = "8a79c9fe5a0367243cb74143d4f5cd165a411b1887f2ee2d4586f3e5107c6381"
-
-[[files]]
 file = "config/questlog/quests/quest_template.json"
 hash = "d7e2dd2556e5e324842b346438508ae57586d341b22b153e6feec44cb6da90f7"
 
@@ -4595,6 +4615,10 @@ hash = "f1d1b80c9dcf91d5e58b01fd7d330c7b8948bcba6a2c445db859debe784273e6"
 [[files]]
 file = "config/questlog/quests/silent_gear/upgrades.json"
 hash = "4fbf7fcee4ef65d8e3084cdedea321e80a61cd6bb0557f7581bd495a4ec25b69"
+
+[[files]]
+file = "config/questlog/quests/spore/enable_spore.json"
+hash = "531b2e95b0610e243e95fee7d4fbac2ed90c9cec165b87b2fe88b44e26b103d4"
 
 [[files]]
 file = "config/railways-client.toml"
@@ -4846,7 +4870,7 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "420db737f9f203328462f6f8ac33fc7f98bbc9dfbbc27a7a8379118af9b6a0b1"
+hash = "dac2148dcc0dbbc69ebf82ce1d3fb75abe426cac20db44bcfa6838dd23d2adb8"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -4871,6 +4895,14 @@ hash = "ad2d93625c17340af17d4f8160853cb2a8db338ebc5e8989c574798039379f56"
 [[files]]
 file = "config/sounds/world.json"
 hash = "f8f1818ba5c8887bd01973839f9a413c1232cc1a1c4be7e5c72250ff2af042e7"
+
+[[files]]
+file = "config/spore-common.toml"
+hash = "c16a836f37e821f406d02fafd78642a3f58170a3c6fbfc1e81a065bec04ef163"
+
+[[files]]
+file = "config/spore-startup.toml"
+hash = "ada2c4a0e216a77bd852aac7be86fee70f26ede684aba049f74a1bf6fd68cc20"
 
 [[files]]
 file = "config/stellaris-config.json"
@@ -8132,6 +8164,11 @@ hash = "cd1bb0ea09e5ae27f0c29f460ea5ec41e327298a256dd00a7fd2f002f2c40bfe"
 metafile = true
 
 [[files]]
+file = "mods/fungal-infection-spore.pw.toml"
+hash = "6004460d33d862d3e7ac7ce527514e98d68a8134bb43640039a327d393e71bc9"
+metafile = true
+
+[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "78f97b52ce36e380bc0b7fd96ad971559c2576553fc5e59dfbaa177599bd654b"
 metafile = true
@@ -8714,6 +8751,11 @@ metafile = true
 [[files]]
 file = "mods/piglin-proliferation.pw.toml"
 hash = "23b135cfd7633b85f2adbfe6acee78acdcaa6bcaaa8dc9c553ad85759fdd677e"
+metafile = true
+
+[[files]]
+file = "mods/pillager-caravans.pw.toml"
+hash = "cd2a9aa048faf387f90d99758941562a2e3cdd24888b870f4c293971efddbcfe"
 metafile = true
 
 [[files]]

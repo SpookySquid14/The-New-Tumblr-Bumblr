@@ -1,0 +1,18 @@
+filename = 'spore_1.21.1_2.2.0j_neo.jar'
+name = 'Fungal Infection: Spore'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'spore_1.21.1_2.2.0j_neo.jar'
+
+[download]
+hash = '43b07f98a760328a6d092f8a8c502e6ea81989e5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8342823
+project-id = 678295

@@ -1,0 +1,21 @@
+filename = 'caravans-neoforge-1.21.1-3.0.1.jar'
+name = 'Pillager Caravans'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Pillager Caravans 3.0.1'
+
+[download]
+hash = '5566d29201257cb778d743f5dd6929f0c938e92f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8922027
+project-id = 1356772
+
+[[x-prismlauncher-dependencies]]
+addonId = '1123977'
+type = 'REQUIRED'

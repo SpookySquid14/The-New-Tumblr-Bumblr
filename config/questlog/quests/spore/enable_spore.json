@@ -1,0 +1,41 @@
+{
+  "title": "Infectious",
+  "description": "Oh! Praise it! Adore it! Mankind's day of reckoning is nigh! We have been blessed by the spore, to give our sinful lives purpose! Do not fight it, brothers, allow it to give us new life! Our lives were worth naught before the blessed fungus showed us our true potential- §4████████████████████████████████████████\n████████████████████████████████████████████████████████████§ron the long awaited day of our downfall, new light has been given to our fallen brothers' souls. Let us not fight, let us listen—hear—what this blessed mycelium has to say for us—to us! Is there no better gift than to join our new deity? Is there no better reward than to be used by our blessed saviors? Let us draw our blades and feed the accursed earth with our tainted blood, so that the roots of Our Savior might drink it and cleanse us! We shall not much longer dwell in this horrific world we call our own! Who are we to deny the blessings we have been given? There is no choice to be made, you would be a fool to think otherwise! Give up, let our minds be conjoined in the symphony of Our Great Savior! Fear not, brothers, for when the hour comes, when mankind has to atone for their wrong-doing, we shall be held in heart of Our Savior, and we shall devote ourselves to them, so that their all-seeing gaze might greet us for a fleeting moment! We",
+  "icon": {
+    "texture": "spore:textures/item/journal.png"
+  },
+  "chapter": "spore",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "icon": {
+        "item": "minecraft:mushroom_stew"
+      },
+      "item": "minecraft:mushroom_stew"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:fresh_beginnings/main_intro",
+      "required_amount": 1
+    },
+    {
+        "type":"questlog:stat",
+        "stat": "minecraft:play_time",
+        "required_amount":72000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:command",
+      "command": "/incontrol setphase infection",
+      "name": "Start The Infection"
+    }
+  ]
+}
