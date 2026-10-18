@@ -138,99 +138,99 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"tide:tuna": true
-			"minecraft:stray": true
-			"naturalist:piranha": true
-			"tide:red_snapper": true
-			"creeperoverhaul:cave_creeper": true
-			"naturalist:anglerfish": true
-			"creeperoverhaul:spruce_creeper": true
-			"fdbosses:chesed_monolith": true
-			"tide:iron_tetra": true
-			"aquamirae:anglerfish": true
-			"creeperoverhaul:snowy_creeper": true
-			"vampirism:converted_creature_imob": true
-			"naturalist:black_bear": true
-			"minecraft:villager": true
-			"minecraft:spider": true
-			"golemoverhaul:coal_golem": true
-			"minecraft:glow_squid": true
-			"naturalist:bear": true
-			"naturalist:snail": true
-			"vampirism:vampire_imob": true
-			"minecraft:fox": true
-			"aquamirae:scuttler": true
-			"minecraft:zombie": true
-			"minecraft:zombified_piglin": true
-			"minecraft:sheep": true
-			"vampirism:blinding_bat": true
-			"minecraft:hoglin": true
-			"naturalist:jellyfish": true
-			"minecraft:salmon": false
-			"creeperoverhaul:dripstone_creeper": true
-			"mowziesmobs:frostmaw": true
-			"minecraft:piglin": true
 			"yungscavebiomes:ice_cube": true
-			"vampirism:converted_sheep": true
-			"primal:shark": true
-			"minecraft:wither_skeleton": true
 			"artifacts:mimic": true
-			"vampirism:advanced_vampire": true
-			"minecraft:creeper": true
-			"vampirism:vampire_baron": true
-			"naturalist:rat": true
-			"naturalist:bird": true
-			"tide:glowfish": true
-			"goety:reaper": true
-			"vampirism:advanced_vampire_imob": true
-			"minecraft:chicken": true
-			"werewolves:alpha_werewolf": true
-			"minecraft:wolf": true
-			"goety:warlock": true
-			"tide:deep_grouper": true
+			"aquamirae:anglerfish": true
 			"minecraft:skeleton": true
+			"naturalist:bear": true
+			"tide:anchovy": true
+			"vampirism:advanced_vampire": true
+			"goety:reprobate": true
+			"creeperoverhaul:spruce_creeper": true
+			"naturalist:black_bear": true
+			"minecraft:glow_squid": true
 			"werewolves:werewolf_beast": true
-			"minecraft:axolotl": true
-			"naturalist:ray": true
-			"irons_spellbooks:necromancer": true
-			"minecraft:rabbit": true
-			"vampirism:vampire": true
-			"goety:icy_spider": true
-			"goetyhostility:iceologer": true
-			"naturalist:crab": true
+			"minecraft:strider": true
+			"rottencreatures:undead_miner": true
+			"minecraft:wither_skeleton": true
+			"creeperoverhaul:cave_creeper": true
+			"golemoverhaul:coal_golem": true
+			"vampirism:advanced_vampire_imob": true
+			"minecraft:polar_bear": true
+			"goety:heretic": true
+			"goetyhostility:frozen_zombie": true
+			"tide:tuna": true
+			"naturalist:anglerfish": true
+			"primal:shark": true
+			"minecraft:villager": true
+			"naturalist:mole": true
+			"naturalist:bird": true
+			"tide:cave_eel": true
+			"tide:deep_grouper": true
 			"naturalist:blobfish": true
 			"minecraft:enderman": true
-			"minecraft:cow": true
-			"primal:walrus": true
-			"tide:anchovy": true
-			"minecraft:zombie_villager": true
-			"quark:stoneling": true
-			"endermanoverhaul:cave_enderman": true
 			"tide:lapis_lanternfish": true
-			"naturalist:snake": true
-			"minecraft:cave_spider": true
-			"goety:web_spider": true
+			"creeperoverhaul:dripstone_creeper": true
+			"naturalist:ray": true
+			"minecraft:cow": true
+			"fdbosses:chesed_monolith": true
+			"minecraft:wolf": true
 			"aquamirae:maw": true
-			"minecraft:strider": true
-			"minecraft:polar_bear": true
-			"tide:cave_eel": true
-			"quark:toretoise": true
-			"minecraft:bat": true
-			"goetyhostility:sunken_skeleton": true
-			"minecraft:squid": true
+			"naturalist:piranha": true
+			"minecraft:spider": true
 			"tide:ocean_perch": true
-			"aquamirae:maze_mother": true
-			"werewolves:werewolf_survivalist": true
-			"goety:heretic": true
-			"naturalist:mole": true
-			"minecraft:tropical_fish": false
+			"irons_spellbooks:necromancer": true
 			"primal:bear": true
-			"goetyhostility:frozen_zombie": true
-			"rottencreatures:undead_miner": true
-			"tide:crystalline_carp": true
+			"creeperoverhaul:snowy_creeper": true
+			"endermanoverhaul:cave_enderman": true
+			"tide:iron_tetra": true
+			"quark:stoneling": true
 			"goety:wraith": true
+			"naturalist:snail": true
+			"naturalist:rat": true
+			"werewolves:werewolf_survivalist": true
+			"tide:red_snapper": true
+			"minecraft:piglin": true
+			"mowziesmobs:frostmaw": true
+			"goety:reaper": true
+			"minecraft:tropical_fish": false
+			"minecraft:stray": true
+			"naturalist:snake": true
+			"goety:warlock": true
+			"minecraft:fox": true
+			"primal:walrus": true
+			"minecraft:hoglin": true
+			"werewolves:alpha_werewolf": true
+			"vampirism:vampire": true
+			"minecraft:zombie": true
+			"quark:toretoise": true
+			"naturalist:crab": true
+			"vampirism:vampire_imob": true
+			"goetyhostility:iceologer": true
+			"minecraft:bat": true
+			"aquamirae:maze_mother": true
+			"minecraft:zombified_piglin": true
+			"tide:glowfish": true
+			"vampirism:converted_creature_imob": true
+			"tide:crystalline_carp": true
+			"minecraft:salmon": false
+			"minecraft:zombie_villager": true
+			"minecraft:chicken": true
+			"goety:web_spider": true
+			"minecraft:axolotl": true
+			"goetyhostility:sunken_skeleton": true
+			"minecraft:rabbit": true
+			"goety:icy_spider": true
 			"fdbosses:chesed": true
-			"goety:reprobate": true
+			"aquamirae:scuttler": true
+			"minecraft:cave_spider": true
+			"minecraft:sheep": true
+			"vampirism:blinding_bat": true
+			"vampirism:vampire_baron": true
+			"vampirism:converted_sheep": true
+			"minecraft:squid": true
+			"minecraft:creeper": true
+			"naturalist:jellyfish": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

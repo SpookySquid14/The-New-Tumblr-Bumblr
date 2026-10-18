@@ -11,7 +11,10 @@
     "minecraft:netherite_spear",
     "minecraft:terracotta",
     "minecraft:trident",
-    "supplementaries:timber_cross_brace"
+    "minecraft:zombie_spawn_egg",
+    "supplementaries:timber_cross_brace",
+    "vampirism:vampire_hunter_spawn_egg",
+    "vampirism:vampire_spawn_egg"
   ],
   "ticked": [],
   "seen": [],
