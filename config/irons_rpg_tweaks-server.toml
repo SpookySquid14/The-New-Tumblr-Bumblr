@@ -68,7 +68,7 @@
 	#Whether sprinting is allowed. Default: true
 	allowSprinting = true
 	#The multiplier of a food's hunger value to health regained by eating it. Default: 0.5 (50%)
-	foodToHealthModifier = 0.5
+	foodToHealthModifier = 1.0
 	#An additional multiplier to the health regained by eating while under the Hunger status effect. Default: 0.5 (50%)
 	hungerEffectHealMultiplier = 0.5
 	#The amount of time, in ticks, between players naturally regenerating 1 hp. 1 second is 20 ticks. Turn off the naturalRegeneration gamerule to disable. Default: 250.

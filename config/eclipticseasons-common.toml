@@ -80,9 +80,9 @@
 #This module governs how seasonal temperature shifts affect the physical world and the player.
 [Temperature]
 	#Allow accumulated snow layers and ice to melt as the temperature rises.
-	IceAndSnowMelt = false
+	IceAndSnowMelt = true
 	#Allow natural snowfall and snow accumulation during cold periods.
-	IceAndSnow = false
+	IceAndSnow = true
 	#If enabled, water in frozen biomes follows vanilla behavior and turns into ice.
 	WaterFreezesInFrozenBiomes = true
 	#Prevents physical snow from melting in naturally snowy biomes, even during hot seasons.

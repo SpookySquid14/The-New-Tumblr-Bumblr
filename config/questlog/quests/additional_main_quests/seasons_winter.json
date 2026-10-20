@@ -1,0 +1,57 @@
+{
+  "prerequisites": [
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_start",
+          "name":"Plant Wheat Seeds"
+        }
+  ],
+  "objectives": [
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_start",
+          "name":"Craft A Broom"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_harvest",
+          "name":"Collect Powder Snow In A Cauldron"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_campfire",
+          "name":"Sit By A Campfire"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_milk",
+          "name":"Warm Up With Some Milk"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_carpet",
+          "name":"Make Some Carpet"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_cake",
+          "name":"Bake A Cake"
+        }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "eclipticseasons:greenhouse_core_container"
+    }
+  ],
+  "title": "Essence of Winter",
+  "description": "Winter is the coldest of seasons, capping off the year with freezing temperatures and poor growth. Despite this, crops like lettuce and sweetberries will be in season during this time. But now, what if you want to grow these crops, but seasons have changed, and it's no longer their time. Well, that's when a Greenhouse comes into play. Greenhouses themselves can be explained later, what I wish to tell you is how to get the Winter Essence used for them.\nThere are two main ways of obaining a Winter Essence, the simple way and the fun way. §lThe simple way is to craft a [seasonal prayer](image:tumblrbumblr:textures/quests/seasonal_prayer_scroll.png:114:71) scroll and use it on a Greenhouse Core during Winter.§r The fun way, however, is to truly embrace the nature of Winter.\nHow does one embrace Winter, I hear you ask? Well, start off by making [a broom](image:tumblrbumblr:textures/quests/broom.png:186:93) for brushing up some of that snow. Can also put out a cauldron, collect some of that nice powder snow. Don't forget to warm up by a campfire, and get some carpet at your door to shake off the snow. Warm up with a cup of milk and celebrate the season with a nice big cake. Good luck~",
+  "icon": {
+    "item": "eclipticseasons:Winter_greenhouse_essence"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

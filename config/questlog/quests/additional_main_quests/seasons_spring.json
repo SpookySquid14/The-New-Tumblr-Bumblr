@@ -1,0 +1,57 @@
+{
+  "prerequisites": [
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_start",
+          "name":"Plant Wheat Seeds"
+        }
+  ],
+  "objectives": [
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_start",
+          "name":"Plant Wheat Seeds"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_harvest",
+          "name":"Harvest Wheat"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_seed",
+          "name":"Collect Seeds From Harvest"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_feed",
+          "name":"Feed An Animal"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_bread",
+          "name":"Bake Some Bread"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_hay",
+          "name":"Make A Hay Bale"
+        }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "eclipticseasons:greenhouse_core_container"
+    }
+  ],
+  "title": "Essence of Spring",
+  "description": "Spring is a transitional period from Winter to Summer, and in the midst of it, crop growth can be at its peak after the Rain Water phase. Crops such as wheat and flax will be in season during this time. But now, what if you want to grow these crops, but seasons have changed, and it's no longer their time. Well, that's when a Greenhouse comes into play. Greenhouses themselves can be explained later, what I wish to tell you is how to get the Spring Essence used for them.\nThere are two main ways of obaining a Spring Essence, the simple way and the fun way. §lThe simple way is to craft a [seasonal prayer](image:tumblrbumblr:textures/quests/seasonal_prayer_scroll.png:114:71) scroll and use it on a Greenhouse Core during Spring.§r The fun way, however, is to truly embrace the nature of Spring.\nHow does one embrace Spring, I hear you ask? Well, you can start by planting some wheat seeds. Can also feed an animal, maybe a chicken with some more seeds, or a cow with the wheat you harvest. Once you do harvest wheat, bake yourself some bread. Oh, and haybale will aid in storage, so try making one of those. Good luck~",
+  "icon": {
+    "item": "eclipticseasons:spring_greenhouse_essence"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

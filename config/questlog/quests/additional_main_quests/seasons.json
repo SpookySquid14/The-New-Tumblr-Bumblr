@@ -1,0 +1,48 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives":[
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_start"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_start"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/fall_start"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_start"
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "eclipticseasons:calendar"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Season's Greetings",
+  "description": "The clockwork of reality stops for no-one. No, not even you are beyond it. Crops, fish, it all can vary at times, affected by the §lSeasons.§r\nSeasons will pass over in time, affecting the world in various ways. Crops will grow faster in spring, and summer can invoke heatstrokes if you're not careful. The best way of knowing what season it is would be §la Calendar, crafted with two paper, a book, and a feather.§r",
+  "icon": {
+    "item": "eclipticseasons:calendar"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

@@ -25,7 +25,7 @@
       ]
     },
     {
-      "type": "questlog:item_craft",
+      "type": "questlog:item_obtain",
       "item": "minecraft:stone_pickaxe"
     }
   ],

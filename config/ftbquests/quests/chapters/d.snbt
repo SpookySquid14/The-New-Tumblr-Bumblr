@@ -15,5 +15,15 @@
 	}]
 	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
+	quests: [{
+		id: "12854A496ACAFCDA"
+		tasks: [{
+			id: "04B7B6B883D1F79F"
+			stat: "minecraft:mob_kills"
+			type: "stat"
+			value: 1
+		}]
+		x: -7.0d
+		y: -0.5d
+	}]
 }

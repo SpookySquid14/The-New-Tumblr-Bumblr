@@ -90,7 +90,7 @@ hash = "80be96650f8b70bf59239b891571012be341085fc9df2acae494af7a8f860eab"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "5a3febd891fbed6961403ad21b32ff89e7165fdb2c5e82c43d6d5fc2d99b7cc0"
+hash = "9be0f7a6bf4f62e3425c91c7ccff18292a68fb26b77b9357302003f3ee91bbae"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -486,7 +486,7 @@ hash = "d44a28ad5ba29bd441c06aa30938bc6ccac38d844a7517a9c965c99b67657abd"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "8568f93656d883b7733d0de265b4b65bc1ed2372437d23ffcc62ccde23078486"
+hash = "756b9be2adf6b4d02e01dc9218aa58fdcf5df278e82179e6e26d2bb6e186b5b7"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
@@ -522,7 +522,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "f8b2a92449062af6c9ea93e2c5c785e3a88adcc3be2152a942a4b76a0fca9268"
+hash = "1b1ef883cb37ccebf0d830156ab2603d61847961bf292a8ac5df3a76ebae8a0d"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -738,7 +738,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "3912fd32e49cb68791e57b3ca1b6674a9537066ee96a1ea093fc254187f48694"
+hash = "5cd666c5170c55313a44602007d6d3e8920cb48c76ae751918de349af4c5ad95"
 
 [[files]]
 file = "config/clickadv.json"
@@ -802,7 +802,7 @@ hash = "d7ad6c34d30fb7d2fefe19688d09419dcde661bf71d1a03beb6c4680188b130c"
 
 [[files]]
 file = "config/configurableextramobdrops/mobdropconfig.txt"
-hash = "47db83c540fdba7220db79d96243d21ab151f6dbcd6cc20fdf6dd2ce91148a89"
+hash = "2582feb2e680d4b542f0d9e618e59dd2ec03dec4692d3b74b473173341c668ac"
 
 [[files]]
 file = "config/configured-client.properties"
@@ -1586,7 +1586,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/eclipticseasons-common.toml"
-hash = "113ec56c65877ff1ca4e256b8f1fea904b92c7c1fdb3a7f2f77ec117756bafeb"
+hash = "3c57572a63faa6f3e67179f0ed7dd03325c48434f067dc71560726bf610cfc80"
 
 [[files]]
 file = "config/eclipticseasons-mixins.toml"
@@ -1762,7 +1762,7 @@ hash = "04045396d6f57f5795a44820a0facb2f043f640b66600c6759c49d3a7f9a8f64"
 
 [[files]]
 file = "config/ezemeraldpouch-client.toml"
-hash = "5cb4f6c44fcdcd42c15ffc4ec901663f34de35a355525575ff79092778114ef4"
+hash = "a7a380840e55bb76bc9ce507c1a9406c3acf4a0dc8df70c3b7288bcfbd5d2dd0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
@@ -2393,6 +2393,10 @@ file = "config/forgeendertech/Biomes/terralith$white_mesa.cfg"
 hash = "7b16bc9c82ad26c2427fb9de35f16a07da1a4efe110f5bae70560570449dd265"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$windswept_spires.cfg"
+hash = "9f12a582f5bd434e30ed5ae29af0865d013f158523efa592c3d51d2bf78c9c2d"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$wintry_lowlands.cfg"
 hash = "f69d9e2403a3695b7a89dc13e498b9924c08b3d94cce40e1e6e20f0cb45171a2"
 
@@ -2466,7 +2470,7 @@ hash = "680fb5104e0dda7c28b0a4f8b4ec19a4b0d48dd7c0e84420f08590d61a319c51"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "e1cd56c84559d63d3f3bcca5748f4416c5d2055f88394c9f7bbde5f1635a486b"
+hash = "78498b52c85feebe30efcb28a25447aac7259f5bf7b127a1b8b1840f845ad0e5"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2490,7 +2494,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/d.snbt"
-hash = "7b9579a8f9c03aa5b555835a851b04eb00ca075d650531e4a80b131b08c0b243"
+hash = "1c790619e7438c6f191697d9bc753ec54130091e0f8b9c5377fe2adb1eaff8df"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -2850,7 +2854,7 @@ hash = "6b03f588d0bee8356f40f9c8c92be34fb67f0f307df7cd9ffbb527ed22d86e38"
 
 [[files]]
 file = "config/irons_rpg_tweaks-server.toml"
-hash = "eb12c4c54edae8e32294f3b50952c15cb0c9935f7e2c7b4ea7d332d193ff5351"
+hash = "268df0f261622633961ce0dbe38c0fbd8c4c8fd4418f49aa36fd1f7db1bec6ed"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
@@ -2906,7 +2910,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "2880de769d1557ef5214e70de3cba6ee84f334597d85a45828158f56a0630c1f"
+hash = "7ebf630914698baf5f51f8685ef0f8c2ef092c8a63d42c1bacc6128aedabe1fa"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -2954,7 +2958,7 @@ hash = "55b5cdf84c702a4655954bbc366122c754571ea15fdd055735c7ae8f4c1b5a40"
 
 [[files]]
 file = "config/jei/world/local/Backport Test/lookupHistory.json"
-hash = "5d97d6ab44c7f838980da3c291131431cb3164b49f0c8b49204d859ef2e6b53c"
+hash = "52f28bf0e69586b4dca22d4302b170b1b5116edbab43298e86c4b08ca3495c47"
 
 [[files]]
 file = "config/jei/world/local/Boss Test/lookupHistory.json"
@@ -3119,6 +3123,10 @@ hash = "ac8abd9be5693195098cabf9e351e0eaf10833f49fea828001026237900a2a34"
 [[files]]
 file = "config/jei/world/local/Nether Test/lookupHistory.json"
 hash = "456fff8b73b397851bddc6d9800ea268464fe80a2926d4835ac75d4e12848db1"
+
+[[files]]
+file = "config/jei/world/local/Playtest v2/lookupHistory.json"
+hash = "0e0c86f11a6f3db329a038ac4707c78ecec7992ad4fae58da1fa6896a64a82bc"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -3930,7 +3938,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "675f4e18e5e06721092432558a93a56b732960a14fc28c0b3193295ab355062d"
+hash = "786c5e14e92171337cefab6a6aed08035f9985dd5a46b0e86e028bb061603a30"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -4245,6 +4253,26 @@ file = "config/questlog/quests/additional_main_quests/limbo.json"
 hash = "cd8f6d38c1935762ab6a5315d77c448615fa633c7706441aefa4847c2ee19299"
 
 [[files]]
+file = "config/questlog/quests/additional_main_quests/seasons.json"
+hash = "baccaf999196434712d1c89ad7e27d82e3b4f774e0dbc7715de64745b3d673c9"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/seasons_autumn.json"
+hash = "2d8f779990c69de9246a65fe762600d3ca08c90bfc279e238c30decd304a71fd"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/seasons_spring.json"
+hash = "7d455a7cdb3b14bcaaba7c5357ac60a1c76789b385dfc711c7cac7cd2e1039d5"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/seasons_summer.json"
+hash = "eecd4d99a03bd3d138b9adaa7c07d71c01e8d2698ef942cd9c3a33400c6c99ea"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/seasons_winter.json"
+hash = "fd50d46d9a807a7147b7221dec781652b48baf9a71f4f3cbefa08489d760f87a"
+
+[[files]]
 file = "config/questlog/quests/aquamirae/campsites.json"
 hash = "ed42d9490051b10a6d4c561469ad8ff12dbfcb22a100aff9bbb5deb53e116225"
 
@@ -4430,7 +4458,7 @@ hash = "3f5781cc781286147085cc5809b6265a52e652ffcaa6334a0c0bdf4db456b0b9"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/make_furnace_and_pickaxe.json"
-hash = "217cd0591129d1c8e37caace37471799db952d9f55481ba58f46fff33b495a15"
+hash = "2e1ee4fe6b6478904b230da46199223e721c022d367aee88b7bbee3e7fa56c00"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/make_home.json"
@@ -5305,6 +5333,14 @@ file = "config/vanillabackport-common.toml"
 hash = "fe4c4ef0bcb5f73c682a2161a0fef6f8c52f60bc5455be0d43deb6463679b4d5"
 
 [[files]]
+file = "config/veinmining-client.toml"
+hash = "6fedc782177b208adbe6f7004ab89721b2c1f3c97f9eddf8f93671d22e09bb48"
+
+[[files]]
+file = "config/veinmining-server.toml"
+hash = "c7541f5ca9542c69a8d79378476f2f1d9caaa43acc5635935e5546b790469dfd"
+
+[[files]]
 file = "config/vista-client.toml"
 hash = "a0e7ab839ac3be842287e03b526407a1fa39218bd7d4cb179dd07acd01dc3f4d"
 
@@ -5430,7 +5466,7 @@ hash = "09c804ce272aa39944375ff4cad8d817b77984e8e03fdaa4ae35a38e3c1fddd2"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "d5ca6b9d36d31b8714cfd36d286460cf6f4034050811e1a1d703137c7f66c679"
+hash = "83592f99aeac170790fbaafc60220f578efb77fa798b5b9ba134a2ef5d644ed8"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -6209,6 +6245,10 @@ file = "kubejs/assets/tumblrbumblr/textures/quests/bosses.png"
 hash = "dd64fdea42bdfc3af58f4f72f443fc629198d4ae3e4b1656fca81c30232a8633"
 
 [[files]]
+file = "kubejs/assets/tumblrbumblr/textures/quests/broom.png"
+hash = "d7f77ef1b39069501e9fe658bc233bd53d3f038ad225916740d695a966ee82fb"
+
+[[files]]
 file = "kubejs/assets/tumblrbumblr/textures/quests/burning-arena.png"
 hash = "962f84ad9b23c53a0958f0e76223ed75e0bbb920b28c34493a737e8bb3b2069d"
 
@@ -6895,6 +6935,10 @@ hash = "36da0708741a2158ef7a20f22ccf2eef17dc943dc6e25346412994313cf21ade"
 [[files]]
 file = "kubejs/assets/tumblrbumblr/textures/quests/seashell_of_aquatic_filtration.png"
 hash = "054a644b3bd5a66f838b3c6a3cc9502b77aed172576f4c855922668e8edc0ab7"
+
+[[files]]
+file = "kubejs/assets/tumblrbumblr/textures/quests/seasonal_prayer_scroll.png"
+hash = "f2d280e01cf6c64219feafe39f011edbe853152cd690e568acfa1027e40b3afb"
 
 [[files]]
 file = "kubejs/assets/tumblrbumblr/textures/quests/shipping-bin.png"
@@ -8137,11 +8181,6 @@ metafile = true
 [[files]]
 file = "mods/elysium-api.pw.toml"
 hash = "7200c5fda1e0293b933b9f956e68bf4a4aa34310375d7125321273985413dae5"
-metafile = true
-
-[[files]]
-file = "mods/embeddium.pw.toml"
-hash = "db296d3756020ce2933fdcbea196efec05960cdac8845f778a40b09ada6d195b"
 metafile = true
 
 [[files]]
@@ -9397,6 +9436,11 @@ metafile = true
 [[files]]
 file = "mods/vanillabackport.pw.toml"
 hash = "89407d1c5718ed6ba9502eb9071e5c857d9886dda5507990642ba43f5b53acc4"
+metafile = true
+
+[[files]]
+file = "mods/vein-mining.pw.toml"
+hash = "1238f949ec4470c186ec5208252fa9625b24cc8d85fcf5496716f8dae60effc3"
 metafile = true
 
 [[files]]

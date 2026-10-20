@@ -1,0 +1,56 @@
+{
+  "prerequisites": [
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_start"
+        }
+  ],
+  "objectives": [
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_start",
+          "name":"Plant Melon Seeds"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_harvest",
+          "name":"Harvest Melon Blocks"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_melon_slice",
+          "name":"Chop Open A Melon"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_seed",
+          "name":"Collect Seeds From Harvest"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_glistering_melon_slice",
+          "name":"Make a Glistering Melon Slice"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_eat_glistering_melon_slice",
+          "name":"Try Eating a Glistering Melon Slice"
+        }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "eclipticseasons:greenhouse_core_container"
+    }
+  ],
+  "title": "Essence of Summer",
+  "description": "Summer is a period of time with the hottest days, hot enough that at some points, being exposed to the sun for too long might cause heatstroke. Crops such as wheat and melons will be in season during this time, reaching a peak in growth speed during Grain in Ear. But now, what if you want to grow these crops, but seasons have changed, and it's no longer their time. Well, that's when a Greenhouse comes into play. Greenhouses themselves can be explained later, what I wish to tell you is how to get the Summer Essence used for them.\nThere are two main ways of obaining a Summer Essence, the simple way and the fun way. §lThe simple way is to craft a [seasonal prayer](image:tumblrbumblr:textures/quests/seasonal_prayer_scroll.png:114:71) scroll and use it on a Greenhouse Core during Summer.§r The fun way, however, is to truly embrace the nature of Summer.\nHow does one embrace Summer, I hear you ask? Well, you can start by planting some nice melon. Once you harvest it, specifically the block, break it open and take a good old bite of the thing. Don't forget to keep some seeds for next time. You've not had true tastiness until you've eaten a glistening melon, so craft one and eat up, if you can, that is. Good luck~",
+  "icon": {
+    "item": "eclipticseasons:Summer_greenhouse_essence"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}
