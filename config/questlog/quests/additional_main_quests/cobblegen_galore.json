@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "block": "minecraft:cobblestone",
+      "required_amount": 128
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cobblegengalore:block_gen_copper"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Stonebreaker",
+  "description": "Wow, you've certainly gotten a lot of cobblestone. Do you have a generator of sorts? If so, I want to let you know there are ways of upping the production rates for such a thing. Introducing §uCobblegen Galore.§r\nCobblegen Galore introduces a variety of block generators. §uUsing one is as simple as placing the generator between two fluids, most often water and lava, and sometimes on top of another block.§r After that's done, the generator will start filling with the corresponding blocks, such as cobblestone. Because it's held in storage, the blocks can be transferred using any means such as manually right clicking or using a hopper underneath the generator.\nThere are a variety of generators, each with different speeds. For beginners, I'd recommend a copper one. It should produce blocks twice as fast as normal means.",
+  "icon": {
+    "item": "cobblegengalore:block_gen_copper"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

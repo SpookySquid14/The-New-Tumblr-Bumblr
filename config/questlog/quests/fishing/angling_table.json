@@ -3,9 +3,8 @@
     {
       "type":"questlog:stat",
       "stat": "minecraft:fish_caught",
-      "required_amount": 7,
-      "retroactive": false,
-      "name": "Catch 7 Fish"
+      "required_amount": 3,
+      "retroactive": false
     }
   ],
   "objectives": [

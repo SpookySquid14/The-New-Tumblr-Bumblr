@@ -1,5 +1,9 @@
 [
   {"version":1},
+  {"ingredient":{"id":"cobblegengalore:block_gen_copper"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cobblegengalore:block_gen_iron"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cobblegengalore:block_gen_stone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:copper_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"netherexp:treacherous_torch"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"netherexp:treacherous_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

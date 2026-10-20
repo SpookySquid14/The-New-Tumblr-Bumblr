@@ -13,7 +13,7 @@
         {
           "type": "questlog:item_obtain",
           "item": "projectvibrantjourneys:rocks",
-          "required_amount": 12
+          "required_amount": 8
         },
         {
           "type": "questlog:item_craft",
