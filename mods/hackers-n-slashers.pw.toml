@@ -1,19 +1,19 @@
-filename = 'hackersandslashers-2.0-beta2.5.jar'
+filename = 'hackersandslashers-2.0-beta3.jar'
 name = "Hackers 'n Slashers"
 side = 'server'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'hackersandslashers-2.0-beta2.5.jar'
+x-prismlauncher-version-number = 'hackersandslashers-2.0-beta3.jar'
 
 [download]
-hash = 'e7864ce079c4f74b226d56d520d3639ca98d5394'
+hash = '535e80055e06d11c0513918e9fa9522bd61f5803'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8838801
+file-id = 9346955
 project-id = 1176763
 
 [[x-prismlauncher-dependencies]]

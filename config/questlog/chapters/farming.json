@@ -1,0 +1,8 @@
+{
+  "name": "Fresh Farming",
+  "icon": {
+    "item": "minecraft:iron_hoe"
+  },
+  "default_chapter": false,
+  "hidden": false
+}

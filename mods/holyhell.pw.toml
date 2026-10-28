@@ -1,0 +1,18 @@
+filename = 'holyhell-2.0.2.jar'
+name = 'Holyhell'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'holyhell-2.0.2.jar'
+
+[download]
+hash = '33c927b315ce5b03e757f33b306e5fa2d3fac3b8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8890481
+project-id = 1285833

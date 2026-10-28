@@ -1,5 +1,11 @@
 [
   {"version":1},
+  {"ingredient":{"id":"estrogen:moth_elytra"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"moremekanismprocessing:dust_ruby"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:ruby"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tumblrbumblr:dragonsteel_upgrade_template"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"primal:placeholder_chested_snake","components":"{\"primal:snake_spawn\":{variant:0}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"moremekanismprocessing:gem_ruby"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eclipticseasons:broom"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eclipticseasons:season_sensor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eclipticseasons:paper_wind_chimes"},"type":"item_stack","bookmarkType":"INGREDIENT"},

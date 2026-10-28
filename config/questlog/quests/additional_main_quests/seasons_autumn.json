@@ -46,7 +46,7 @@
   "title": "Essence of Autumn",
   "description": "Autumn is the season of thankfulness and spooks. It is when the world cools down after Summer's drought, and chills start to creep in. Crops such as pumpkins and potatoes will be in season during this time. But now, what if you want to grow these crops, but seasons have changed, and it's no longer their time. Well, that's when a Greenhouse comes into play. Greenhouses themselves can be explained later, what I wish to tell you is how to get the Autumn Essence used for them.\nThere are two main ways of obaining a Autumn Essence, the simple way and the fun way. §lThe simple way is to craft a [seasonal prayer](image:tumblrbumblr:textures/quests/seasonal_prayer_scroll.png:114:71) scroll and use it on a Greenhouse Core during Autumn.§r The fun way, however, is to truly embrace the nature of Autumn.\nHow does one embrace Autumn, I hear you ask? Well, you can start by planting a pumpkin or two. Once you harvest it, specifically the block, grab some shears and care it up, making whatever crazy face or shape you want. Don't forget to keep some seeds for next time. Finish up the spooky preparations by turning that pumpkin into a Jack o' Lantern. Finally, sit back, relax, and munch on some nice pumpkin pie. Good luck~",
   "icon": {
-    "item": "eclipticseasons:Autumn_greenhouse_essence"
+    "item": "eclipticseasons:autumn_greenhouse_essence"
   },
   "chapter": "main",
   "sort_order": 0,

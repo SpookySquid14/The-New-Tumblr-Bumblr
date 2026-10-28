@@ -1,0 +1,25 @@
+filename = 'echo-warrior-neoforge-1.21.1-0.2.10.jar'
+name = 'Echo Warrior'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Echo Warrior 0.2.10 (NeoForge 1.21.1)'
+
+[download]
+hash = 'c414ea824a3e15b339e49ed014747c670531b82c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9333382
+project-id = 1677436
+
+[[x-prismlauncher-dependencies]]
+addonId = '661293'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'

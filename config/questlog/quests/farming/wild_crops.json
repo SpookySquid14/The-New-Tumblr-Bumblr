@@ -1,0 +1,73 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farming/hoe"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "conditions": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:carrot",
+          "required_amount": 4
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:wheat_seeds",
+          "required_amount": 4
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:potato",
+          "required_amount": 4
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:beetroot_seeds",
+          "required_amount": 4
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage_seeds",
+          "required_amount": 4
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:tomato_seeds",
+          "required_amount": 4
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:onion",
+          "required_amount": 4
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice",
+          "required_amount": 4
+        }
+      ],
+      "name":"Obtain 4 Seeds"
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "The Seeds of Our Youth",
+  "description": "We've got our hoe, next we need some seeds. Now, there are a few sources for crops. Wheat seeds can commonly be gathered by breaking tall grass; corn is found in old/abandoned houses; and carrots, beatroots, and potatoes can be §mpillaged§r borrowed from villages. However, there are also wild crops. Yes, throughout the world, you'll find wild variants of a variety of crops. These wild crops aren't consumable and will only give you seeds, but it's a great starting point. If you're wondering §lwild lettuce can be found on beaches, onions in plains and forests, tomatoes in the hot deserts and savannahs, carrots in most biomes, potatoes in forests, beetroots in beaches and deserts, and rice in rivers and swamps.§r",
+  "icon": {
+    "item": "minecraft:wheat_seeds"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

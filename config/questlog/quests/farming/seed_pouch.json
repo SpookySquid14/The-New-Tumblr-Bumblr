@@ -1,0 +1,26 @@
+{
+  "prerequisites": [
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "quark:seed_pouch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "A Sorta Seed Bank",
+  "description": "Farming with all its benefits does contain one potential issue: Seeds. Yes, with how harvesting tends to give seeds alongside its crop, it's not crazy to imagine boxes and pouches filling with seeds, and nobody wants a sack of seeds. Well, scratch that, because §lThe Seed Pouch is like a bundle for seeds and saplings, basically anything plantable, and can hold up to 10 stacks of a single type of seed.§r When used, it even acts like you're placing the seeds themselves. They'll also collect any of the seeds you pick up without your input.",
+  "icon": {
+    "item": "quark:seed_pouch"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

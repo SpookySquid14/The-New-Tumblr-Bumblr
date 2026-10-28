@@ -1,0 +1,27 @@
+{
+  "prerequisites": [
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#minecraft:hoe",
+      "name": "Obtain Hoe"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Go Get Your—Nevermind",
+  "description": "With the additions of Ecliptic Seasons and Farmer's Delight, the act of farming has elevated from simply planting seeds and waiting. Cooking, too, has been expanded upon, with new recipes and methods of cooking. But it all starts simple, with a hoe and knife.",
+  "icon": {
+    "item": "minecraft:iron_hoe"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

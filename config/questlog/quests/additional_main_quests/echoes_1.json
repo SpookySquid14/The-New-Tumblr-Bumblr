@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:amethyst_shard",
+      "required_amount": 4
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "echo_warrior:echo_compass"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Echoes Of The Past I",
+  "description": "Can you hear it? The echo of a battle long since fought. This world is rich in history, the amethyst holding special energies. Crystals of the arcane, perhaps may lead you to something special. Something like, §la new bond.§r",
+  "icon": {
+    "item": "echo_warrior:echo_compass"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

@@ -90,7 +90,7 @@ hash = "80be96650f8b70bf59239b891571012be341085fc9df2acae494af7a8f860eab"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "9be0f7a6bf4f62e3425c91c7ccff18292a68fb26b77b9357302003f3ee91bbae"
+hash = "5a3febd891fbed6961403ad21b32ff89e7165fdb2c5e82c43d6d5fc2d99b7cc0"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -426,7 +426,7 @@ hash = "abfe79685d4d74888072befedc60b4d19c641c8cf32b48f1b332f11d0aba9a6e"
 
 [[files]]
 file = "config/almostunified/debug.json"
-hash = "435ad46870d033c8652097d64c6ec592907e5ab6f1877240532a6a1743d4fca5"
+hash = "d1205702c026284a145a13a4bd5908e71d8212622e2d1836321ee658c71e70f9"
 
 [[files]]
 file = "config/almostunified/duplicates.json"
@@ -446,7 +446,7 @@ hash = "3f0d92c8abaf95a68ff79bb2ef9169fd598500070de7e5a616b755f9c5123e6f"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "960acdadccc1d9593b9a7a1f6597642da754b2ac5b94131b4ef6701327c35089"
+hash = "a504b04b7b971d82bde1c5bc7efbcccc2a8cfc3e4c0b3aa1ba975acad20b702e"
 
 [[files]]
 file = "config/almostunified/unification/materials.json.bak"
@@ -490,7 +490,7 @@ hash = "756b9be2adf6b4d02e01dc9218aa58fdcf5df278e82179e6e26d2bb6e186b5b7"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
-hash = "80760f16ca892f51ae8412f32ec74bf8f0dd219f889741fdf7e9f9414b7fae21"
+hash = "74dc2d1687ed7c5b2a50e4e4dccb287d0a183e5329f5b3728fbf53638e32a693"
 
 [[files]]
 file = "config/apothic_spawners.cfg"
@@ -506,7 +506,7 @@ hash = "5d5e5396bd96e9aec5253fd3e39dc116e23bd1a566215c75a21e8d6acb8a2030"
 
 [[files]]
 file = "config/artifacts/general.toml"
-hash = "5cc3b907d2db308dd9204cd4e87cee2ac1749855025c1129f670f5361c9ab17e"
+hash = "e68ac399ae60ea7c2b804fb43c601cf60ce0f1bda55f17a1ca2c90d026c129ca"
 
 [[files]]
 file = "config/artifacts/items.toml"
@@ -522,7 +522,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "1b1ef883cb37ccebf0d830156ab2603d61847961bf292a8ac5df3a76ebae8a0d"
+hash = "68b9242f465dc277254552dd1c7d1628518a02c0a5414e91aa987d99d9570ccc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -738,7 +738,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "5cd666c5170c55313a44602007d6d3e8920cb48c76ae751918de349af4c5ad95"
+hash = "68e3ffbfaecc8acf31ab579fd4bff71d04154e0ec8ac8ea96498ff104f2d1943"
 
 [[files]]
 file = "config/clickadv.json"
@@ -1253,6 +1253,14 @@ file = "config/cristellib/hauntedharvest/structure_toggle_config.json5"
 hash = "2b8c1850d24922a75580fc59119496a6278beaa7b4439bda571d042144e462fe"
 
 [[files]]
+file = "config/cristellib/holyhell/structure_placement_config.json5"
+hash = "e00da7b03a136bd8808d1ea88487fa81c665c6fb126e09742506654e418c3094"
+
+[[files]]
+file = "config/cristellib/holyhell/structure_toggle_config.json5"
+hash = "c6e273194101ab0f0ef77718b3777e4bfa7d45f59f2fa35a88cead91ecff96fa"
+
+[[files]]
 file = "config/cristellib/iceandfire/structure_placement_config.json5"
 hash = "01ea6dd87c5c13335669640e7983d5a80abf6fdb820b8989e8208c3f53c90cfb"
 
@@ -1577,6 +1585,14 @@ file = "config/eccentrictome-common.toml"
 hash = "8e8a9ffb2ba842f3e4885150cedf3ad378c23367099424787af6d82493245eb4"
 
 [[files]]
+file = "config/echo_warrior-bindings.json"
+hash = "9f969e21e3e93b09555eb91946435e2c24f38068410d263f5117be133c35ee25"
+
+[[files]]
+file = "config/echo_warrior-progression.json"
+hash = "bca30b41fadd9b43e97f922e8624e903f220dc41ffdf865ee339b12309121178"
+
+[[files]]
 file = "config/eclipticseasons-client.toml"
 hash = "39e58db900066be8fa3a2c2b2ba7e1e7ba882fbeb6ac91df8399dd1fcf602911"
 
@@ -1821,8 +1837,16 @@ file = "config/fdlib/test.json"
 hash = "29c354279f36049c2cda368882d498dc20d8fc9193899e42824b75f406e33ade"
 
 [[files]]
+file = "config/featurify.json"
+hash = "df4f8fa2aa3f8c0e9b43bca4cc35653db8858accac258e2aecca08944ef41eb4"
+
+[[files]]
 file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
+
+[[files]]
+file = "config/figura.json"
+hash = "774134d23c0a3e49615070e0bc38a34e031d4ca68652a4c22b88ce1d2f587060"
 
 [[files]]
 file = "config/flashback/imgui.ini"
@@ -2033,6 +2057,10 @@ file = "config/forgeendertech/Biomes/minecraft$sunflower_plains.cfg"
 hash = "1df73d019bbbd33fb4c2a8782bdfa49b1ec15864212fc602ab7e38a031af757e"
 
 [[files]]
+file = "config/forgeendertech/Biomes/minecraft$the_void.cfg"
+hash = "3f0c19e490d4740927f6009a8de040055005121c2f23de1862d1a5a7a06aa8fd"
+
+[[files]]
 file = "config/forgeendertech/Biomes/minecraft$warped_forest.cfg"
 hash = "c07eb86a09474e7ac2eb2161996bd6217ebcd24606de22b786ed1364b3463fe8"
 
@@ -2111,6 +2139,10 @@ hash = "18365d2840258c9604fdf16bb8689c59d462a69abdc1b5257b1c1b613aceec1b"
 [[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$golden_boreal_taiga.cfg"
 hash = "132e324ff13ade84e15b09ac856dfe8066ea5ab73a75df4b77bc49863030c64d"
+
+[[files]]
+file = "config/forgeendertech/Biomes/regions_unexplored$grassland.cfg"
+hash = "2cc0400342ec97d23bdccaa608826f568de7b69c953f21d0cc4181ccc6c1e06b"
 
 [[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$grassy_beach.cfg"
@@ -2353,6 +2385,10 @@ file = "config/forgeendertech/Biomes/terralith$savanna_slopes.cfg"
 hash = "5cdd62a7ca6cb57aa9d82530d932e7de99c941fbd11bb31a43a09b9c19660ae3"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$shield.cfg"
+hash = "39f1e3b1ad8bb2da061d1ed9cc526428829e7c1b1be017439df36899dfb27fae"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$skylands_spring.cfg"
 hash = "d91423233b6112fc622731fcf17844acd54e550e59a58a1cca1f0251bccf117d"
 
@@ -2466,11 +2502,11 @@ hash = "258517f918104865c079e0db35426ff1021c666e985e4608a64ce2ad3130aa82"
 
 [[files]]
 file = "config/forgeendertech/cached.dat"
-hash = "680fb5104e0dda7c28b0a4f8b4ec19a4b0d48dd7c0e84420f08590d61a319c51"
+hash = "94d4dc2229d793edd6b78e30d60724157239e616f70effa94a97cb86df27035d"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "78498b52c85feebe30efcb28a25447aac7259f5bf7b127a1b8b1840f845ad0e5"
+hash = "73d939c060f505adc67b7e63ebedb7c6e42763c16d6d41169254b67fd7158003"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2629,12 +2665,20 @@ file = "config/guideme.toml"
 hash = "86ad6c16f2290267eb51f3654ebd8410921118450617154f337bdd442af53c28"
 
 [[files]]
-file = "config/hackersandslashers-client.toml"
+file = "config/hackersandslashers-client-1.toml.bak"
 hash = "29f9c51610f4259d3005bf80d45fc1a92dda78af018fac18e86468efc62381af"
 
 [[files]]
-file = "config/hackersandslashers-server.toml"
+file = "config/hackersandslashers-client.toml"
+hash = "93075dfee5f30e5e60707c07267861e782e16e53fd591e79c93c8cc61c79827a"
+
+[[files]]
+file = "config/hackersandslashers-server-1.toml.bak"
 hash = "a42c65a27029c8c463a045a81a67338b591ce4d236e198058246244fcb50770e"
+
+[[files]]
+file = "config/hackersandslashers-server.toml"
+hash = "011774d52b978736085c658976f454ec2e79f7dac062243d8315cafa9348d79b"
 
 [[files]]
 file = "config/hackersandslashers/client.json5"
@@ -2659,6 +2703,14 @@ hash = "09558f531693a4ef0ca2d49789b79bbe06e6534cfb1260119ad0730260a1013b"
 [[files]]
 file = "config/hauntedharvest-common.toml"
 hash = "591cf43aad08bc4e7e4f8ed46c3bc90bd328263c1f3f7001f39d6176df90ec59"
+
+[[files]]
+file = "config/holyhell-client.toml"
+hash = "34ee35802b0e2d709dc94296609aa675119f7e07e8cf135b8580f277b24aa1de"
+
+[[files]]
+file = "config/holyhell-common.toml"
+hash = "3d2f7cd02550f92b697c05fcaa26d6aea67ff837e1eb9191b9a47da1ecd94e7f"
 
 [[files]]
 file = "config/horseman-client.toml"
@@ -2890,7 +2942,7 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "d7ea10bd0dfde00c0d798494dfd9b1a3ae206636b2fccc8a46bde6eeb4722029"
+hash = "8c479680147e4bd7850e639e3bd20b4c30bec2c60fdb196d1aacd9f234b1b2af"
 
 [[files]]
 file = "config/jade/sort-order.json"
@@ -2910,7 +2962,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "7ebf630914698baf5f51f8685ef0f8c2ef092c8a63d42c1bacc6128aedabe1fa"
+hash = "bedf6cd66f3c745901b0cdc6afc4e1fba15587fd8b6adc3b50e0cd433f575672"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -2941,6 +2993,10 @@ file = "config/jei/world/local/Aeronautics Playground/lookupHistory.json"
 hash = "1b5e3107eb23eb9e7dfbad0825a7e0e21c984d074f370d0f6aa9b30683333831"
 
 [[files]]
+file = "config/jei/world/local/Angel Echo Test/lookupHistory.json"
+hash = "18350371c5755b03e357a5a6d987cdcf3ea2a03449d188b7ae69a2519b6cd55a"
+
+[[files]]
 file = "config/jei/world/local/Aqua Test/lookupHistory.json"
 hash = "0083dd6adbbb6b256b59d1a0d3b489f45cdac1e6a8b087f55ace1c96b31b0506"
 
@@ -2958,7 +3014,7 @@ hash = "55b5cdf84c702a4655954bbc366122c754571ea15fdd055735c7ae8f4c1b5a40"
 
 [[files]]
 file = "config/jei/world/local/Backport Test/lookupHistory.json"
-hash = "52f28bf0e69586b4dca22d4302b170b1b5116edbab43298e86c4b08ca3495c47"
+hash = "4760eed1eea3b143d6d83d89b890e78aa787424d3625beaa11997e3ab045bf85"
 
 [[files]]
 file = "config/jei/world/local/Boss Test/lookupHistory.json"
@@ -3126,7 +3182,7 @@ hash = "456fff8b73b397851bddc6d9800ea268464fe80a2926d4835ac75d4e12848db1"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/lookupHistory.json"
-hash = "0e0c86f11a6f3db329a038ac4707c78ecec7992ad4fae58da1fa6896a64a82bc"
+hash = "324f86801cee2853cab5410eedda82158ca50668d4318ad3ab13f33ac2ab19af"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -3938,7 +3994,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "786c5e14e92171337cefab6a6aed08035f9985dd5a46b0e86e028bb061603a30"
+hash = "68ed683fb826a0f63779b46532b66af0d419df47148c483e4706693fa1e0504b"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -4062,7 +4118,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/obscuria/obscure_tooltips-client.toml"
-hash = "c76a2d42055818d2c01a6848e9e59c25b4efcc9b4f19a06e2fea4cf53f074437"
+hash = "c36aa6e5516cfcdf28286a971f6d0ca512897a4a081c86ffab4fe10c8374cf26"
 
 [[files]]
 file = "config/obscuria/pillager_caravans-common.toml"
@@ -4106,7 +4162,7 @@ hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
 
 [[files]]
 file = "config/packed_packs/preferences.properties"
-hash = "5317f154debe2e509c33367e954594d8d0987d68b37ba50eab54b27bb06f4766"
+hash = "84e32e3b2c155f5dd2aee978f3b61e5de2c07b99d7275de345bf884752c523ea"
 
 [[files]]
 file = "config/packed_packs/profiles/datapacks/Tumblr Bumblr.profile.json"
@@ -4114,7 +4170,7 @@ hash = "dd988af7a2791e5485c225961ce82193a58d9c2a2f30e09741d90659080b4280"
 
 [[files]]
 file = "config/packed_packs/profiles/resourcepacks/Tumblr Bumblr.profile.json"
-hash = "18051491ab04fcdf07a34d7e898f86aedb0ff1ab3a727485cbd0dd761e8f9abf"
+hash = "4492bf7adbcbb50da278452ec0e4a8ccfcb17ec5b46ec08826dccdd539195d57"
 
 [[files]]
 file = "config/particular-common.toml"
@@ -4205,6 +4261,10 @@ file = "config/questlog/chapters/envelope.json"
 hash = "137c2c1fe73c9f1c3c5edd4b9227d4277c3821bb391c59028cb427b69a9295fc"
 
 [[files]]
+file = "config/questlog/chapters/farming.json"
+hash = "c2c786979d5b0977dab27200f04e760859bce4519c940ff2c8da9124e2c2e56e"
+
+[[files]]
 file = "config/questlog/chapters/fishing.json"
 hash = "41e79353b7ca46328790801bebf003db812e9b77d69d28e7aeb458fe6db9c395"
 
@@ -4245,6 +4305,14 @@ file = "config/questlog/quests/additional_main_quests/dimensional_doors.json"
 hash = "6b641037aff93b6ba02d1ec23d6c765684f6ab0339feccb18dceecf3f84fe8ac"
 
 [[files]]
+file = "config/questlog/quests/additional_main_quests/echoes_1.json"
+hash = "b5391afb501b9fc93c6eda01aa1fe03bbc9cb6a18ee6a8760cce7eaf5b2acfe1"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/echoes_2.json"
+hash = "e7dbe8c481d09fd1a33b7f3c5b37acedaf8c1f1d416088211370ec0a85a25cc8"
+
+[[files]]
 file = "config/questlog/quests/additional_main_quests/honey_golem.json"
 hash = "22980df247962d0784c5d50cffc4cdc3805fde322a9d1dc4432084e684617dfb"
 
@@ -4258,7 +4326,7 @@ hash = "baccaf999196434712d1c89ad7e27d82e3b4f774e0dbc7715de64745b3d673c9"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/seasons_autumn.json"
-hash = "2d8f779990c69de9246a65fe762600d3ca08c90bfc279e238c30decd304a71fd"
+hash = "c4b73aea240f3452c26df0c6680c212e3c2bc42c018d94bbea9aef1fc0388a71"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/seasons_spring.json"
@@ -4266,11 +4334,11 @@ hash = "7d455a7cdb3b14bcaaba7c5357ac60a1c76789b385dfc711c7cac7cd2e1039d5"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/seasons_summer.json"
-hash = "eecd4d99a03bd3d138b9adaa7c07d71c01e8d2698ef942cd9c3a33400c6c99ea"
+hash = "9d41f0ea52c2b88c9924430714d8bf088f85e9be33d39aa257d0b26a9b300ca4"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/seasons_winter.json"
-hash = "fd50d46d9a807a7147b7221dec781652b48baf9a71f4f3cbefa08489d760f87a"
+hash = "c27f4324469d765dae1b1d82dd1a1c942ba8370e10a3b98d38846c0b1b6da8cf"
 
 [[files]]
 file = "config/questlog/quests/aquamirae/campsites.json"
@@ -4347,6 +4415,18 @@ hash = "e610401a47e2d79799cdb1f49431d74b127a000c12d97921cf6eac60580484d4"
 [[files]]
 file = "config/questlog/quests/envelope/using_payback_tags.json"
 hash = "cf4f719647e22cb2e0c0cf9d87fdf008cfe0ce868bfddf8410f7c54372088f6a"
+
+[[files]]
+file = "config/questlog/quests/farming/hoe.json"
+hash = "95c11bb8bf86bd2f9ff8f7fa7870d369c0e944c2e1a959b558c270a2929e29c5"
+
+[[files]]
+file = "config/questlog/quests/farming/seed_pouch.json"
+hash = "4dfce1d5ac15f572da7361dc18d2f419ccbdc033eb0d6186d53ca296271ea592"
+
+[[files]]
+file = "config/questlog/quests/farming/wild_crops.json"
+hash = "3afa61b9f7f8c278be7496ed485478629db75a36adb63912f070aea22b378f78"
 
 [[files]]
 file = "config/questlog/quests/fishing/angling_table.json"
@@ -5034,7 +5114,7 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "96ee0223df61c53ef779294a38dcb98252d9e644cc54bc483a8c3e6027f75976"
+hash = "50faffc3356cb17f5fc954267f4cf67c8f8b2641d7c4b5089c8c1e3d5c7a4dfb"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -7373,6 +7453,10 @@ file = "kubejs/data/goblintraders/goblin_trades/goblin_trader/common.json"
 hash = "591edaccf9816f0b212fd2536217975a8297980028abc7ac5b27f82c4dc439c3"
 
 [[files]]
+file = "kubejs/data/hackersandslashers/presets/gauntlet.json"
+hash = "eef3c2749f0133086fe14dc6bdd9a59036b21c44094c257a0c311fae11931884"
+
+[[files]]
 file = "kubejs/data/hackersandslashers/tags/item/axe.json"
 hash = "f15d8031c00cc23457d028b4282572c0ac4c7229627a885aa5b5b90f8fd59e98"
 
@@ -7395,6 +7479,10 @@ hash = "3927c159b0c308b0dc5d85d56c63838b682fa1854bb3f76c42e62cffa70c8749"
 [[files]]
 file = "kubejs/data/hackersandslashers/tags/item/dagger.json"
 hash = "6252f99bf4541e79013d2912ddb0bb9e10a336d5957c4de58401838420577356"
+
+[[files]]
+file = "kubejs/data/hackersandslashers/tags/item/gauntlet.json"
+hash = "fa8f1b43098a75dcb9808c31adbd4178e68b50ef54486cb3cb3df240437db44d"
 
 [[files]]
 file = "kubejs/data/hackersandslashers/tags/item/greatsword.json"
@@ -7527,6 +7615,10 @@ hash = "c4b5a3a0c6b03db27888055afadf1803b80507e3626707fdc1ca85bd7d349777"
 [[files]]
 file = "kubejs/server_scripts/gameplay/eye_loot.js"
 hash = "7db63ab1b68c144afaf381484c4830a8159f8da2e96e6a6270d13c5ed67721d2"
+
+[[files]]
+file = "kubejs/server_scripts/gameplay/loot_tables.js"
+hash = "2961b8816ba3ca3d3cd66a9e1aac3c694f5341a8c1c8ff353362dc438d3f25ba"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -8169,6 +8261,11 @@ hash = "4b6c0d834c4f908d25a962e97396694eb7790bbe3be517c7fc92b402afc705e7"
 metafile = true
 
 [[files]]
+file = "mods/echo-warrior.pw.toml"
+hash = "44cf8bdc5430a22044404b1e8376eb615cc90a21414d6d0a8596a30dd9163e92"
+metafile = true
+
+[[files]]
 file = "mods/ecliptic-seasons-multimod-patch.pw.toml"
 hash = "ed2d2ad369b4b801aedd330c00abc373efc2b94c25da0ed92323995dff01963c"
 metafile = true
@@ -8329,8 +8426,18 @@ hash = "366814c78e84cada679bc0dae52f4cd4cdc325c1dd0f07fe871436cd330860ff"
 metafile = true
 
 [[files]]
+file = "mods/featurify.pw.toml"
+hash = "a88c60dcedebb2164143ce0a0262ab28eac380bf5a01236be0bc477df9d9581f"
+metafile = true
+
+[[files]]
 file = "mods/ferritecore.pw.toml"
 hash = "b506e938d9b4128d50094cf48261a4289fd817b5f2c75e616ec24e2012b81c19"
+metafile = true
+
+[[files]]
+file = "mods/figura.pw.toml"
+hash = "800a4d7f67e3af476336f09f3bd18335d18640bc0c94193797546d02b9507476"
 metafile = true
 
 [[files]]
@@ -8440,12 +8547,17 @@ metafile = true
 
 [[files]]
 file = "mods/hackers-n-slashers.pw.toml"
-hash = "eb56190fe0f22480b255948ee166d5d2287533ec1e934b06b1f0eadec9c0e4ab"
+hash = "791f6efa8bf1128f86931204120ef2b3fe9c2f436a4a3a5c99ff3eecf8021371"
 metafile = true
 
 [[files]]
 file = "mods/haunted-harvest.pw.toml"
 hash = "5f901b137de765d7c5c9de923e856914ab26ec8f674a3d4133d7003d3df435b6"
+metafile = true
+
+[[files]]
+file = "mods/holyhell.pw.toml"
+hash = "3e7bc2917981f5ff1b7ab0826583cdce3737a0a82e874ee0812e6de14a7b0be4"
 metafile = true
 
 [[files]]

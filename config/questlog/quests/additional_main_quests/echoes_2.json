@@ -1,0 +1,48 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#echo_warrior:battlefield_relics",
+      "required_amount": 1
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "echo_warrior:test_echo_summoner"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:rotten_flesh",
+          "required_amount": 5
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "#minecraft:sulfur_cube_archetype/high_resistance",
+          "required_amount": 2,
+          "name": "Obtain Soul Sand/Soil"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Echoes Of The Past II",
+  "description": "You've found one, an echo. Wonderful, truly wonderful. Now you need to obtain a summoner to call upon it. As you do, also gather items for soul energy like rotten flesh or soul sand.\n§lLeft click the summoner with the echo to insert it, then right click with the summoner to open its menu.§r From there, you can see your echo's stats, skills, and the activity and alert settings. Clicking a skill will disable it. Once you have enough fuel in the machine, click summon to see your new ally.",
+  "icon": {
+    "item": "echo_warrior:test_echo_summoner"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}
