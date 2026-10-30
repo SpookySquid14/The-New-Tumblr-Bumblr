@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"irons_artifice:soulfire_coin_modifier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_artifice:seeking_powder_modifier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_artifice:antigravity_powder_modifier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_artifice:overcharged_powder_modifier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_artifice:blackpowder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:unluck","show_icon":true,"neoforge:cures":["milk","protected_by_totem"],"duration":600},"type":"net.minecraft.world.effect.MobEffectInstance","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:jewelcrafting_station"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:recipe","components":"{\"irons_jewelry:stored_pattern\":\"irons_jewelry:tearstone_ring\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,36 @@
+{
+  "title": "Welcome to The Village",
+  "description": "Ah, you've found a village, now have you? Excellent, true civilization, and kind ones, unlike those illagers.\nAh, but but but! I, Professor Larch, must warn you against §lcommitting crimes.§r The Thief mod adds crimes and reputation to villager communities. This sliding scale goes from hated and attacked on site to honored and pardoned from any crimes. So, you want to avoid this, right? There are numerous crimes, such as breaking blocks from crops to workstations and beds, looting belongings from chests and barrels, harming villagers and their livestock, or taking a villager's bed for yourself.\nBut do not fear, for you can also incerease your lowered reputation through gifting a villager an emerald by holding shift while interacting with them, defeating raids, and simply engaging with the community through trades.\nFinally, you can see your current reputation by holding an emerald and looking at a villager.\n\nOh, and I guess it's worth telling you that crimes will only be reported if you are §lseen§r by a villager. And also... they aren't the brightest bunch, so excuse them for reporting you opening chests you've placed down yourself.",
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+
+  "objectives": [
+  {
+    "type": "questlog:read",
+    "name": "Learn about crimes"
+  }
+  ],
+  "requirements": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "minecraft:villager",
+      "range": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "icon": {
+        "item": "minecraft:emerald"
+      },
+      "item": "minecraft:emerald",
+      "count": 3
+    }
+  ]
+}

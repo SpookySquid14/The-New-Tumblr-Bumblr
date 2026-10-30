@@ -1,3 +1,5 @@
+version = 4
+
 	[common.biome]
 		MixinBiome = true
 
@@ -104,3 +106,7 @@
 
 	[client.sound]
 		MixinMusicManager = true
+
+	[client.gui]
+		MixinCycleButtonBuilder = true
+		MixinAbstractButton = true

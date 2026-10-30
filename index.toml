@@ -90,7 +90,7 @@ hash = "80be96650f8b70bf59239b891571012be341085fc9df2acae494af7a8f860eab"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "5a3febd891fbed6961403ad21b32ff89e7165fdb2c5e82c43d6d5fc2d99b7cc0"
+hash = "9be0f7a6bf4f62e3425c91c7ccff18292a68fb26b77b9357302003f3ee91bbae"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -490,7 +490,7 @@ hash = "756b9be2adf6b4d02e01dc9218aa58fdcf5df278e82179e6e26d2bb6e186b5b7"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
-hash = "74dc2d1687ed7c5b2a50e4e4dccb287d0a183e5329f5b3728fbf53638e32a693"
+hash = "7dcf3d53174acdb68c770f145ebbc3b70a5f314675c7cc1def9da37935403189"
 
 [[files]]
 file = "config/apothic_spawners.cfg"
@@ -522,11 +522,871 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "68b9242f465dc277254552dd1c7d1628518a02c0a5414e91aa987d99d9570ccc"
+hash = "4bc58550c21d0802a1958de98d5f1f6e9de3a805566e52bd2f89a1c9317b5ae7"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
 hash = "9c98e976366f3183cf8fa5adbe8aa7b85a3db605a4436680669095367e7093f4"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/evasive.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/goliath_slayer.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/hunger_steal.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/hydro_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/hydro_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/life_recovery.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/magic_damage_crit_chance.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/magic_damage_crit_damage.json"
+hash = "c53319e27427fef88d5df7db100e255158c6f088d53b67cc4c2a7f8d0a152693"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/magic_projectile_crit_chance.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/magic_projectile_crit_damage.json"
+hash = "c53319e27427fef88d5df7db100e255158c6f088d53b67cc4c2a7f8d0a152693"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/magic_projectile_damage.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/mana_rend.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/mana_steal.json"
+hash = "6fae495b9ca027f6d8e72b5a7c2b3f52b3c5c6490b8d5bf38a7ac7679c374485"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/ritual_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/ritual_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/spell_res_penetration.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/technomancy_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/technomancy_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/aces_spell_utils/vigor_reap.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/armor_pierce.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/armor_shred.json"
+hash = "803b5a64c395b01f6efd12222624c7422cc548890c74d62f105daa670500e438"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/arrow_damage.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/arrow_velocity.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/cold_damage.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/cooldown_reduction.json"
+hash = "20fb17a4c7d63f89af4530b823b1d95c8fc10a114112f802fcf377c1b8c23128"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/crit_chance.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/crit_damage.json"
+hash = "c53319e27427fef88d5df7db100e255158c6f088d53b67cc4c2a7f8d0a152693"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/current_hp_damage.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/dodge_chance.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/draw_speed.json"
+hash = "bb3d3e9c91455de6702c80400f82cd48760dd76ea9e71498ea4939c675e3b0f4"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/experience_gained.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/fire_damage.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/ghost_health.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/healing_received.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/life_steal.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/mining_speed.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/overheal.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/projectile_damage.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/prot_pierce.json"
+hash = "a34b1473712893aa4dd1a7ae1a7a0a6faf7232e546e1c112871054694c8fed35"
+
+[[files]]
+file = "config/attributefix/apothic_attributes/prot_shred.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/apothic_enchanting/max_eterna.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/aquamirae/depths_fury.json"
+hash = "21ea576119be38b794626a118aa762be00967a86486b17063e4fb10c8050184e"
+
+[[files]]
+file = "config/attributefix/aquamirae/depths_resilience.json"
+hash = "21ea576119be38b794626a118aa762be00967a86486b17063e4fb10c8050184e"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.attack_burning_duration.json"
+hash = "2b35471191429cb7b18be98f70f23a3ea36ddf0d984a5a3f6a492ce3b3a1dba5"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.drinking_speed.json"
+hash = "ea105c9bb954b8cc9e60749b9a304a1ff80fa0c80873099c569e94c6ea5d6c67"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.eating_speed.json"
+hash = "ea105c9bb954b8cc9e60749b9a304a1ff80fa0c80873099c569e94c6ea5d6c67"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.flatulence.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.invincibility_ticks.json"
+hash = "f2b86540287515290388f49a96e00e5e9ae90abe7332b9beeb44870d0e30c206"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.mount_speed.json"
+hash = "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.movement_speed_on_snow.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.slip_resistance.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.sprinting_speed.json"
+hash = "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
+
+[[files]]
+file = "config/attributefix/artifacts/generic.sprinting_step_height.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/artifacts/player.entity_experience.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/artifacts/player.villager_reputation.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/cataclysm/additional_critical_damage.json"
+hash = "2e6ad079bdd14db3412092f91245b2cf6f73a86eecc71f17e7cb1a9c8558131e"
+
+[[files]]
+file = "config/attributefix/cataclysm/charge_time.json"
+hash = "ed4ce7e552f749258cbaf28f9d52eeb79fc26f6fd632d91e852f980ce3685343"
+
+[[files]]
+file = "config/attributefix/cataclysm/eat_speed.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/cataclysm/nature_heal.json"
+hash = "753bdbb0cff81ca77562a88ebcda6ae1c633d0042a12f2f9ec016a966c6ee6c7"
+
+[[files]]
+file = "config/attributefix/cataclysm_spellbooks/abyssal_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/cataclysm_spellbooks/abyssal_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/cataclysm_spellbooks/specified_sand_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/estrogen/boob_growing_start_time.json"
+hash = "d83976a7b1d8096dd5fec751a130f6aa54c044e9694d2ed6712b5f76620705ab"
+
+[[files]]
+file = "config/attributefix/estrogen/boob_initial_size.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/estrogen/dash_level.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/estrogen/fall_damage_resistance.json"
+hash = "eef573c49a6e5515f15cc322478ac841853433e87f2dc5feeb2d67dc52b7419b"
+
+[[files]]
+file = "config/attributefix/estrogen/show_boobs.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/goety/abyss_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/abyss_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/casting_speed.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/cooldown_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/frost_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/frost_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/geomancy_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/geomancy_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/necromancy_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/necromancy_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/nether_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/nether_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/soul_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/spell_burning.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/spell_duration.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/spell_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/spell_radius.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/spell_range.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/spell_velocity.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/storm_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/storm_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/void_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/void_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/wild_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/wild_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety/wind_discount.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/goety/wind_potency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/goety_apotheosis/burn_hex_chance.json"
+hash = "21ea576119be38b794626a118aa762be00967a86486b17063e4fb10c8050184e"
+
+[[files]]
+file = "config/attributefix/goety_apotheosis/casting_damage_reduction.json"
+hash = "21ea576119be38b794626a118aa762be00967a86486b17063e4fb10c8050184e"
+
+[[files]]
+file = "config/attributefix/goety_apotheosis/spell_armor_pierce.json"
+hash = "21ea576119be38b794626a118aa762be00967a86486b17063e4fb10c8050184e"
+
+[[files]]
+file = "config/attributefix/goety_apotheosis/spell_looting.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/armor_penetration.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/attack_reach.json"
+hash = "7151324be6808109d9794290dbf9c5c9c6b8a859425aaddf9c4f850e0248f313"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/critical_multiplier.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/energy_recharge.json"
+hash = "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/headshot_power.json"
+hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/lethality.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/posture.json"
+hash = "ac3df100b4b0adc930911d3d33276c2b7d4b0bb2dc4d909a4c60c393f82df7cd"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/riposte_power.json"
+hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/sneakiness.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/hackersandslashers/sneaky_attack_power.json"
+hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+
+[[files]]
+file = "config/attributefix/iceandfire/generic.dragon_forge_speed.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_lib/armor_pierce.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_lib/arrow_damage.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_lib/crit_damage.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_lib/dodge_chance.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_lib/experience_gained.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_lib/healing_received.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_lib/mining_speed.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_lib/projectile_damage.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/irons_rpg_tweaks/natural_regen_amount.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/irons_rpg_tweaks/natural_regen_speed.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/blood_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/blood_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/cast_time_reduction.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/casting_movespeed.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/cooldown_reduction.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/eldritch_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/eldritch_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/ender_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/ender_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/evocation_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/evocation_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/fire_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/fire_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/holy_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/holy_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/ice_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/ice_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/lightning_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/lightning_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/mana_regen.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/max_mana.json"
+hash = "d93c8a68daea4dc0cd38d7b9a29e28cc16536332528edff278fdceeeb5a636e2"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/nature_magic_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/nature_spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/spell_power.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/spell_resist.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/irons_spellbooks/summon_damage.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/lodestone/magic_damage.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/lodestone/magic_proficiency.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/lodestone/magic_resistance.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/minecolonies/mc_mob_damage.json"
+hash = "8487e75bbbf7f53dd917e68b4c9ca8ad233888f97bd32715ab1f1684cd1684c3"
+
+[[files]]
+file = "config/attributefix/minecraft/air_drag_modifier.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/minecraft/bounciness.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/minecraft/friction_modifier.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.armor.json"
+hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.armor_toughness.json"
+hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.attack_damage.json"
+hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.attack_knockback.json"
+hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.attack_speed.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.burning_time.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.explosion_knockback_resistance.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.fall_damage_multiplier.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.flying_speed.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.follow_range.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.gravity.json"
+hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.jump_strength.json"
+hash = "220b18479d9b6497fc95e3b2ffcca5014d93eca33153fab8f343151c9a553bde"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.knockback_resistance.json"
+hash = "a103b8b62d3f94cc5e16f2157f16f737532a3a77e961d4d6023e60f4bc04b9aa"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.luck.json"
+hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.max_absorption.json"
+hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.max_health.json"
+hash = "9d0ae1c8fda340e80aac17df9999ec1e9c7396a2327f63a40ea8006991201305"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.movement_efficiency.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.movement_speed.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.oxygen_bonus.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.safe_fall_distance.json"
+hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.scale.json"
+hash = "0e28210686e7f216d46ba0fee2508c263c7c39e26fb6d8380404789d3185e73a"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.step_height.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/minecraft/generic.water_movement_efficiency.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/minecraft/player.block_break_speed.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/minecraft/player.block_interaction_range.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/minecraft/player.entity_interaction_range.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/minecraft/player.mining_efficiency.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/minecraft/player.sneaking_speed.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/minecraft/player.submerged_mining_speed.json"
+hash = "f874427dd6754eff702ef41fd35649493094ddd0c79e01623a2cc9ccfe8ce8d7"
+
+[[files]]
+file = "config/attributefix/minecraft/player.sweeping_damage_ratio.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/minecraft/waypoint_receive_range.json"
+hash = "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323"
+
+[[files]]
+file = "config/attributefix/minecraft/waypoint_transmit_range.json"
+hash = "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323"
+
+[[files]]
+file = "config/attributefix/minecraft/zombie.spawn_reinforcements.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/neoforge/nametag_distance.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/neoforge/swim_speed.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/piglinproliferation/turning_speed.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/primal/reflected_damage.json"
+hash = "ecd77e3d85d7e002ab3a2369c792de4dedde231cfe5e49f19af7159e5887e313"
+
+[[files]]
+file = "config/attributefix/puffish_attributes/stamina.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/sable/player.sub_level_punch_cooldown.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/sable/player.sub_level_punch_strength.json"
+hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/shippingbin/crop_sell_multiplier.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/shippingbin/gem_sell_multiplier.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/shippingbin/meat_sell_multiplier.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/shippingbin/sell_multiplier.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/shippingbin/wood_sell_multiplier.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/spore/ballistic.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/spore/corrosives.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/spore/grinding.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/spore/laceration.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/spore/localization.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/spore/rejuvenation.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/spore/toxicity.json"
+hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+
+[[files]]
+file = "config/attributefix/twilightforest/clone_count.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/twilightforest/max_shield_strength.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/twilightforest/minion_count.json"
+hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+
+[[files]]
+file = "config/attributefix/vampirism/blood_exhaustion.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/vampirism/dbno_duration.json"
+hash = "8ed60ec671d0277ac453b0492018528812127da2bdfa7ccfdf0991af37efaf65"
+
+[[files]]
+file = "config/attributefix/vampirism/neonatal_duration.json"
+hash = "8ed60ec671d0277ac453b0492018528812127da2bdfa7ccfdf0991af37efaf65"
+
+[[files]]
+file = "config/attributefix/vampirism/sundamage.json"
+hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+
+[[files]]
+file = "config/attributefix/werewolves/bite_damage.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/werewolves/food_consumption.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/werewolves/food_gain.json"
+hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+
+[[files]]
+file = "config/attributefix/werewolves/time_regain.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
 
 [[files]]
 file = "config/azimuth-client.toml"
@@ -738,7 +1598,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "68e3ffbfaecc8acf31ab579fd4bff71d04154e0ec8ac8ea96498ff104f2d1943"
+hash = "9f56aa7b8d9777bf63a15a33999295c829a91f31addd33a47e3e7f44183b867a"
 
 [[files]]
 file = "config/clickadv.json"
@@ -1581,6 +2441,154 @@ file = "config/dynamic_fps.json"
 hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
 
 [[files]]
+file = "config/easy_npc/dialog_client.cfg"
+hash = "0808047ceff60d9a15a270a28dc44a304f2d670139f06130a43c35b606898738"
+
+[[files]]
+file = "config/easy_npc/dialog_options.cfg"
+hash = "834660a1f51fbf897d3c735914c3d6c2728a600c9b793f172c08de21b50e7ba6"
+
+[[files]]
+file = "config/easy_npc/highlight_client.cfg"
+hash = "228b44ad6b10c891ffcdf1e96d9da191c1bd6ec731cf2ad959b5aeb633f6e6ac"
+
+[[files]]
+file = "config/easy_npc/name_tag_client.cfg"
+hash = "5f480f8718eb1de2f445e1c9e4199f48452245bb9cd9a03c2c7c6257ded9a740"
+
+[[files]]
+file = "config/easy_npc/npc_base.cfg"
+hash = "e3eda713aceba9f4a817a351942db411b3f75968ac68db7ab69c05f7cd67f27d"
+
+[[files]]
+file = "config/easy_npc/preset/humanoid/egg.npc.nbt"
+hash = "d0fd4f7185c495da86a0085b442a6cbfd9844c36bbbb562bf9df1aba1dbd562b"
+
+[[files]]
+file = "config/easy_npc/remote_texture.cfg"
+hash = "706db741ac371badeebb736d71b15b96960798b452dd1d9a8b0f393050a8928e"
+
+[[files]]
+file = "config/easy_npc/render_entity_type_support.cfg"
+hash = "f9d3566ba6a77c7e11b5ce178cb7aef09dad831077a48c2970259e8f4920332f"
+
+[[files]]
+file = "config/easy_npc/security.cfg"
+hash = "ab6a409a7201dcf92a7ab8d6714e517d723983503484b6b0ed2c824606484e64"
+
+[[files]]
+file = "config/easy_npc/skin/allay/allay_template.png"
+hash = "5851df322e03f8c7d4ccd5875a7b8f38b692d6484cd9a8a34ca3ba2e51bcde1a"
+
+[[files]]
+file = "config/easy_npc/skin/cat/cat_template.png"
+hash = "c9c22851b6ce2a97d731b4e476423abcfc4911acd9e29ae157b8be5b42088364"
+
+[[files]]
+file = "config/easy_npc/skin/chicken/chicken_template.png"
+hash = "c9a5d1a53f844f32e2d530103540b4a91cfe8d53861c7b70bcae950742c50422"
+
+[[files]]
+file = "config/easy_npc/skin/creeper/creeper_template.png"
+hash = "effaa2db2b00b87505ed4e59549598106a7c63684b69e0c820c308b41eeb2385"
+
+[[files]]
+file = "config/easy_npc/skin/ender_man/ender_man_template.png"
+hash = "73579f345c51e7096168cacddf4b3e0a93b6c9880bded532a9d292c5917642a3"
+
+[[files]]
+file = "config/easy_npc/skin/fairy/fairy_template.png"
+hash = "db071fe581827f3a195df8344909bafb243cbf54c8931dc60a7785285946d1bb"
+
+[[files]]
+file = "config/easy_npc/skin/fox/fox_template.png"
+hash = "8cce109a5322cff97d82ea51c2c50d54d4486e57d48d72f20354d0e2e7aaf9a6"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid/humanoid_template.png"
+hash = "b96aee293379a6a60a0e862dc338eb6a14ea31929b4f78d9923eb6b60940106c"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png"
+hash = "1c194da6ebe3a991146b0ef04a6000451789887a62bf7ee2d8a49b50b4bec6dd"
+
+[[files]]
+file = "config/easy_npc/skin/husk/husk_template.png"
+hash = "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
+
+[[files]]
+file = "config/easy_npc/skin/illager/illager_template.png"
+hash = "d3a9f1a01c6b711bb3ca70f598f14f3cfde8017542a8a48f93f8489b514dc03c"
+
+[[files]]
+file = "config/easy_npc/skin/iron_golem/iron_golem_template.png"
+hash = "2fadcece746b8a921130968a567296e63d4dbdfd1282e21d71fbd278994a4fe6"
+
+[[files]]
+file = "config/easy_npc/skin/orc/orc_template.png"
+hash = "1469eab5ffabb32f3b8ed9965de819db03ee6b0bd950885ad88fc5c517eaf817"
+
+[[files]]
+file = "config/easy_npc/skin/pig/pig_template.png"
+hash = "e1d27259fbaab2ae6924d5fc73ed462215395f08f79ef1518005ee0f73f2a81a"
+
+[[files]]
+file = "config/easy_npc/skin/piglin/piglin_template.png"
+hash = "9d2dfd8515332c4ac529e51599ee89b8a4c359617a225d15a5147020034870a5"
+
+[[files]]
+file = "config/easy_npc/skin/skeleton/skeleton_template.png"
+hash = "aa91f44a9c36bea6c14537e4f73ab69a4b50d4406370577a7a0d63af4783a8c6"
+
+[[files]]
+file = "config/easy_npc/skin/spider/spider_template.png"
+hash = "f9f894b50e1ebf1a2ea9cede0e6b8eadb816ef951b4d4ad6a7e55ce85be3bf1e"
+
+[[files]]
+file = "config/easy_npc/skin/stray/stray_template.png"
+hash = "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
+
+[[files]]
+file = "config/easy_npc/skin/vex/vex_template.png"
+hash = "56c665b06aa06dcc111c6a7c09e02729c026350a30c98635df5f54e3d12d4bcf"
+
+[[files]]
+file = "config/easy_npc/skin/villager/villager_template.png"
+hash = "ee42acf22b0f8df770510a77e1c0988af96bb4f24e3b82a32b3364be021c760c"
+
+[[files]]
+file = "config/easy_npc/skin/villager/villager_without_hat_template.png"
+hash = "d24d599378f1fb54f343926c2d39c078c81021cab7da6337f7a688621327cac5"
+
+[[files]]
+file = "config/easy_npc/skin/witch/witch_template.png"
+hash = "ef51d0f6a893c201752ce5b12ee352651928d42497b102ba429d1b8cd25f2722"
+
+[[files]]
+file = "config/easy_npc/skin/wolf/wolf_template.png"
+hash = "47833f4690766423c63905c6950224b77867e1c30833fd9a7cdcc0d6455d743a"
+
+[[files]]
+file = "config/easy_npc/skin/zombie/zombie_template.png"
+hash = "e9a38d8b1980d1390575658004f1a8274d57e5f14afaff9a2c7dc06315d01f54"
+
+[[files]]
+file = "config/easy_npc/skin/zombie_villager/zombie_villager_template.png"
+hash = "fdeea612041dc4c5137675bfb656ff570cad4b33fffa995746f1e56290614516"
+
+[[files]]
+file = "config/easy_npc/spawner_type.cfg"
+hash = "9ec7ad90e8a461e2048f9d93c38f0a49ea450c4400d1687e0d81a4431d482ac3"
+
+[[files]]
+file = "config/easy_npc/speech_bubble_client.cfg"
+hash = "2a1af91825dcfc9d41e368ca21486afd4b90aba027b24036a25f214e4cd84a79"
+
+[[files]]
+file = "config/easy_npc/storage.cfg"
+hash = "ac5434c21ec87a1a4f46f171ad222566275207de1a0c885e5307813935ab656b"
+
+[[files]]
 file = "config/eccentrictome-common.toml"
 hash = "8e8a9ffb2ba842f3e4885150cedf3ad378c23367099424787af6d82493245eb4"
 
@@ -1593,20 +2601,28 @@ file = "config/echo_warrior-progression.json"
 hash = "bca30b41fadd9b43e97f922e8624e903f220dc41ffdf865ee339b12309121178"
 
 [[files]]
+file = "config/eclipticseasons-client-1.toml.bak"
+hash = "6c4c729ac5cc3760f80968856c29db73e5bda28bd0edfcfaef4f21cd3f7c0142"
+
+[[files]]
 file = "config/eclipticseasons-client.toml"
-hash = "39e58db900066be8fa3a2c2b2ba7e1e7ba882fbeb6ac91df8399dd1fcf602911"
+hash = "6a1f22dabf8ab22237b9838fb9f0b81e3fd7655c729382b0446cc0246c271dc4"
 
 [[files]]
 file = "config/eclipticseasons-common-1.toml.bak"
+hash = "0614b2799c03103daf03d3bdbfbcdc68f6e15827514240de9624200ee9af99a2"
+
+[[files]]
+file = "config/eclipticseasons-common-2.toml.bak"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/eclipticseasons-common.toml"
-hash = "3c57572a63faa6f3e67179f0ed7dd03325c48434f067dc71560726bf610cfc80"
+hash = "40ee70152686907bd8a02f430aee101ccf53a7b598e09d84f92dbc5e6cb47f82"
 
 [[files]]
 file = "config/eclipticseasons-mixins.toml"
-hash = "9285a9d5631e332ba69331ab4e122d48e0516eea96d48193205faf65f32566af"
+hash = "a139fbf61f0d3649779282cb10b184db14dea96d223c7d0f10fc1600f4fd2e1b"
 
 [[files]]
 file = "config/eclipticseasons-startup.toml"
@@ -1778,7 +2794,7 @@ hash = "04045396d6f57f5795a44820a0facb2f043f640b66600c6759c49d3a7f9a8f64"
 
 [[files]]
 file = "config/ezemeraldpouch-client.toml"
-hash = "a7a380840e55bb76bc9ce507c1a9406c3acf4a0dc8df70c3b7288bcfbd5d2dd0"
+hash = "338f480325d033cdb5996ee9bd8439cdd980946c9b13a794116eddae203ad447"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
@@ -2309,6 +3325,10 @@ file = "config/forgeendertech/Biomes/terralith$cave$granite_caves.cfg"
 hash = "fc5643dd4168347e68c2700ea7480e61bacc293d2f1e162a1c682bebad14eb80"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$cave$mantle_caves.cfg"
+hash = "2753ccb9b42e00443c2b93f5dfbc37ed64fdf19b6846ee91e2edd582805e7cca"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$cave$tuff_caves.cfg"
 hash = "c6e9c71c316776bbf38a72c3b0959a75fb5eb731195ec1fa3029e459f34cf367"
 
@@ -2373,6 +3393,10 @@ file = "config/forgeendertech/Biomes/terralith$rocky_shrubland.cfg"
 hash = "e8dbf07d2405efa6adbed77974f84777af61db20c47d1bc213c363da620c5c40"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$sakura_grove.cfg"
+hash = "ccb292a9cea99aded0d1fc24b8e2ebac3818538e3e315af5f8cf015b01d01dae"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$sandstone_valley.cfg"
 hash = "fbfd7372f487af352d92a31ac1aa71f50b909edd17a02e3adda2f95e109307e1"
 
@@ -2387,6 +3411,10 @@ hash = "5cdd62a7ca6cb57aa9d82530d932e7de99c941fbd11bb31a43a09b9c19660ae3"
 [[files]]
 file = "config/forgeendertech/Biomes/terralith$shield.cfg"
 hash = "39f1e3b1ad8bb2da061d1ed9cc526428829e7c1b1be017439df36899dfb27fae"
+
+[[files]]
+file = "config/forgeendertech/Biomes/terralith$skylands_autumn.cfg"
+hash = "0e59b1291e47c4a5430a8a22a55e9c8ab781cd0e0c6f2d179c23713838d6a63c"
 
 [[files]]
 file = "config/forgeendertech/Biomes/terralith$skylands_spring.cfg"
@@ -2502,11 +3530,11 @@ hash = "258517f918104865c079e0db35426ff1021c666e985e4608a64ce2ad3130aa82"
 
 [[files]]
 file = "config/forgeendertech/cached.dat"
-hash = "94d4dc2229d793edd6b78e30d60724157239e616f70effa94a97cb86df27035d"
+hash = "0eefc2096f0091520a34ead12c2c66e2e94440dcf3fae699c2f9d2c61c1a78e1"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "73d939c060f505adc67b7e63ebedb7c6e42763c16d6d41169254b67fd7158003"
+hash = "4d53b0da0bc13d138935618055a22dc8ff27e18e4dda487eab5b545be03ba4ee"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2670,7 +3698,7 @@ hash = "29f9c51610f4259d3005bf80d45fc1a92dda78af018fac18e86468efc62381af"
 
 [[files]]
 file = "config/hackersandslashers-client.toml"
-hash = "93075dfee5f30e5e60707c07267861e782e16e53fd591e79c93c8cc61c79827a"
+hash = "b072b5b1a51a4e78b1094ae707498d07672d9a4014afd7aa6b71ded83d934df6"
 
 [[files]]
 file = "config/hackersandslashers-server-1.toml.bak"
@@ -2962,7 +3990,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "bedf6cd66f3c745901b0cdc6afc4e1fba15587fd8b6adc3b50e0cd433f575672"
+hash = "2e00c020e9bae4d051e271d72b9b5f18f6d3b088ec48df45486518a548fae8b6"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -3173,6 +4201,10 @@ file = "config/jei/world/local/Miner on ship test/lookupHistory.json"
 hash = "550e39786f0bd57768e8465eaf81c8af8e76da31c0edbf17edc2873484ffb91c"
 
 [[files]]
+file = "config/jei/world/local/NPC Test/lookupHistory.json"
+hash = "9cb051ae801b7ac7f591d165aa56a710b1445f9487bacae5dbf6914fc2a5546f"
+
+[[files]]
 file = "config/jei/world/local/Nether Test 5/lookupHistory.json"
 hash = "ac8abd9be5693195098cabf9e351e0eaf10833f49fea828001026237900a2a34"
 
@@ -3181,8 +4213,12 @@ file = "config/jei/world/local/Nether Test/lookupHistory.json"
 hash = "456fff8b73b397851bddc6d9800ea268464fe80a2926d4835ac75d4e12848db1"
 
 [[files]]
+file = "config/jei/world/local/Playtest v2/bookmarks.json"
+hash = "e42e72af2a2ae29df715f10f2e7684441ab8197589def1b7cc780133fb598368"
+
+[[files]]
 file = "config/jei/world/local/Playtest v2/lookupHistory.json"
-hash = "324f86801cee2853cab5410eedda82158ca50668d4318ad3ab13f33ac2ab19af"
+hash = "4e0e5a45259694ec85bb59708251d17f6f4d97e862f30291a3d50d156f350c53"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -3279,6 +4315,10 @@ hash = "4e13148f9ac47aa4f7cc885bb09cfd2db77891fb176d838a6caf5962ca4b15e2"
 [[files]]
 file = "config/jei/world/local/Vibrant Visuals Test/lookupHistory.json"
 hash = "e1f1f4496bb83abdb945d010468f93d78784058406ce68227540444b5d828b67"
+
+[[files]]
+file = "config/jei/world/local/Village Test/lookupHistory.json"
+hash = "50edd99f11ead9f34d3d60f46c87fe595b45b113e927de82afaeaed01c68470c"
 
 [[files]]
 file = "config/jei/world/local/Villager Test 1/lookupHistory.json"
@@ -3994,7 +5034,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "68ed683fb826a0f63779b46532b66af0d419df47148c483e4706693fa1e0504b"
+hash = "7f5b658f9e9e6ae8b2ffb23de3f0f28836aef8a7d3203f745cf41dd51700b2e0"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -4162,7 +5202,7 @@ hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
 
 [[files]]
 file = "config/packed_packs/preferences.properties"
-hash = "84e32e3b2c155f5dd2aee978f3b61e5de2c07b99d7275de345bf884752c523ea"
+hash = "798f46a00fdacf1f117439aad61570c9677dfd138300e34c6315737fe9a16679"
 
 [[files]]
 file = "config/packed_packs/profiles/datapacks/Tumblr Bumblr.profile.json"
@@ -4170,7 +5210,7 @@ hash = "dd988af7a2791e5485c225961ce82193a58d9c2a2f30e09741d90659080b4280"
 
 [[files]]
 file = "config/packed_packs/profiles/resourcepacks/Tumblr Bumblr.profile.json"
-hash = "4492bf7adbcbb50da278452ec0e4a8ccfcb17ec5b46ec08826dccdd539195d57"
+hash = "393d4c59e70484a25345eda927a4679943391d3e2c3b18ef4e8e8e040b9e82e0"
 
 [[files]]
 file = "config/particular-common.toml"
@@ -4182,7 +5222,7 @@ hash = "e9cad9a3e1febd1b25416ebb56d92af8d03d2e7097b78d2bcc95c3506773033a"
 
 [[files]]
 file = "config/patchouli-client.toml"
-hash = "cc519baa9cd94a8a052285581cf06606477b1572c78df74fa89e3088641d7634"
+hash = "af6a2ac2c40095993ccdc76bb8c74dd72ed4dd216276e39f5e835a87c1ab6e27"
 
 [[files]]
 file = "config/perception.yaml"
@@ -4246,7 +5286,7 @@ hash = "e9a050a0382b61bd36b203a65bb74e8fcd371746a2f7cc911de1739e8aaa1e91"
 
 [[files]]
 file = "config/questlog-client.toml"
-hash = "d14d7ab03e104f50e3b01f65307ab51ae0901deef0e80b81d5af6004e2c4e36a"
+hash = "c93d9cc830dd159f88ffad3cc1c81102e4da2aa3c8a8f0826f9fcc92cc1f1446"
 
 [[files]]
 file = "config/questlog/chapters/aquamirae.json"
@@ -4298,7 +5338,7 @@ hash = "bfd640a788fa7350d96ac3fb92a917f3cb5c0a3ebaca6827f5965aefb930e93b"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/cobblegen_galore.json"
-hash = "160a8b63bfb4d5027db7765eaf0452537076d66872d95261928f05bd44004da0"
+hash = "d0593e9c903c6848ab7674cf09a4171e910b0e8f45b281f54aaf1704c8e7f2bc"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/dimensional_doors.json"
@@ -4319,26 +5359,6 @@ hash = "22980df247962d0784c5d50cffc4cdc3805fde322a9d1dc4432084e684617dfb"
 [[files]]
 file = "config/questlog/quests/additional_main_quests/limbo.json"
 hash = "cd8f6d38c1935762ab6a5315d77c448615fa633c7706441aefa4847c2ee19299"
-
-[[files]]
-file = "config/questlog/quests/additional_main_quests/seasons.json"
-hash = "baccaf999196434712d1c89ad7e27d82e3b4f774e0dbc7715de64745b3d673c9"
-
-[[files]]
-file = "config/questlog/quests/additional_main_quests/seasons_autumn.json"
-hash = "c4b73aea240f3452c26df0c6680c212e3c2bc42c018d94bbea9aef1fc0388a71"
-
-[[files]]
-file = "config/questlog/quests/additional_main_quests/seasons_spring.json"
-hash = "7d455a7cdb3b14bcaaba7c5357ac60a1c76789b385dfc711c7cac7cd2e1039d5"
-
-[[files]]
-file = "config/questlog/quests/additional_main_quests/seasons_summer.json"
-hash = "9d41f0ea52c2b88c9924430714d8bf088f85e9be33d39aa257d0b26a9b300ca4"
-
-[[files]]
-file = "config/questlog/quests/additional_main_quests/seasons_winter.json"
-hash = "c27f4324469d765dae1b1d82dd1a1c942ba8370e10a3b98d38846c0b1b6da8cf"
 
 [[files]]
 file = "config/questlog/quests/aquamirae/campsites.json"
@@ -4419,6 +5439,26 @@ hash = "cf4f719647e22cb2e0c0cf9d87fdf008cfe0ce868bfddf8410f7c54372088f6a"
 [[files]]
 file = "config/questlog/quests/farming/hoe.json"
 hash = "95c11bb8bf86bd2f9ff8f7fa7870d369c0e944c2e1a959b558c270a2929e29c5"
+
+[[files]]
+file = "config/questlog/quests/farming/seasons.json"
+hash = "33012bf2890399eb2ae4463047844c7aee6bd3a1088b0d03b8269ef6f1ec0bb7"
+
+[[files]]
+file = "config/questlog/quests/farming/seasons_autumn.json"
+hash = "ff1c7ddf8e47fc27b5917387249f64cf456695638aaa96976ca4dd84e8c6d943"
+
+[[files]]
+file = "config/questlog/quests/farming/seasons_spring.json"
+hash = "7255e0baf12ec13f38702d9f936bd667cff4a0d30ebf84786d17c8500e111339"
+
+[[files]]
+file = "config/questlog/quests/farming/seasons_summer.json"
+hash = "2ab50d997d3621e7bd9e90b06420d90d78dae4f4730bef43ff14b345c6ba9ed0"
+
+[[files]]
+file = "config/questlog/quests/farming/seasons_winter.json"
+hash = "c45a4c31b0279cbc16f7b3e6e8479a252f5e369dcd64fa7e94261bf9cb0616af"
 
 [[files]]
 file = "config/questlog/quests/farming/seed_pouch.json"
@@ -4502,7 +5542,7 @@ hash = "397d5ce8d69b1ee06b72951b6f98ec95c452c9211de5bc946bd3fca3536774c2"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/death.json"
-hash = "0acf0d0b7b3c1e9810c770a1afd5898ae02646740ce2da955daca978c1afdfa7"
+hash = "28b36e43bbb42e1744f819b9126656c2afccddf000c2848ac9eb651e22b2c4ff"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/eccentric_tome.json"
@@ -4547,10 +5587,6 @@ hash = "bbd0925dd2961d9b659af97425387abce71bf2bff5bc058da1b572e2467d8468"
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/make_torches.json"
 hash = "78a832ee2dee58524bb3196af3860aa6d8327a7ef94fa24db1841acf95754e06"
-
-[[files]]
-file = "config/questlog/quests/fresh_beginnings/trading_post.json"
-hash = "bdf2da853a3a7cc0b8fb39b216bcfe180b36e4a230969f069f9c279eeb77ebf4"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/waystone.json"
@@ -4861,6 +5897,18 @@ file = "config/questlog/quests/spore/enable_spore.json"
 hash = "531b2e95b0610e243e95fee7d4fbac2ed90c9cec165b87b2fe88b44e26b103d4"
 
 [[files]]
+file = "config/questlog/quests/villages/raids.json"
+hash = "369c592e60840458c012e93e35899ed09163c6844893c3866fe4c7c7d7166db6"
+
+[[files]]
+file = "config/questlog/quests/villages/thief.json"
+hash = "dc7c2ab56cb3740391166314cec2d0e416f9a8ab2581f337cca714ce6676c467"
+
+[[files]]
+file = "config/questlog/quests/villages/trading_post.json"
+hash = "4d59923116b9d465ec5939761ebe07751506e1f44ba760857c4e3607c151bfbe"
+
+[[files]]
 file = "config/railways-client.toml"
 hash = "5c75da0d115b1409c47ca63e8103819a7b9700d69693bdc482349a4306da0992"
 
@@ -5114,7 +6162,7 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "50faffc3356cb17f5fc954267f4cf67c8f8b2641d7c4b5089c8c1e3d5c7a4dfb"
+hash = "6a9562fe5297c85dadd077cae9923373e8baf39032dd1c421ef659279bf3de34"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -5542,11 +6590,11 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "09c804ce272aa39944375ff4cad8d817b77984e8e03fdaa4ae35a38e3c1fddd2"
+hash = "4dae2781c9356896fc464c54643d762559a76b74faf311eba0de242245e4beac"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "83592f99aeac170790fbaafc60220f578efb77fa798b5b9ba134a2ef5d644ed8"
+hash = "b43c58e1a03789d5c90e64c09c4e3cf44b86fc7b3855d2cf04a06d4764f166e8"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -5566,7 +6614,7 @@ hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
-hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+hash = "aaeea6b2f4468261cbd6c112e9a9e773a89979f2751e49b69a616d15fe995bb9"
 
 [[files]]
 file = "config/xaero/world-map/server_profiles/default.cfg"
@@ -7253,6 +8301,18 @@ file = "kubejs/data/cataclysm/presets/coral_bardiche.json"
 hash = "be7136a7d61c214f0a757cb692419785977b5e7e38fd066f7ba9f9b4cb1d95ca"
 
 [[files]]
+file = "kubejs/data/cataclysm/presets/gauntlet_of_bulwark.json"
+hash = "f3dbd123d4df6683c2902cddacfcfad85d81796d8c56d6e35319c7c611cc9bdf"
+
+[[files]]
+file = "kubejs/data/cataclysm/presets/gauntlet_of_guard.json"
+hash = "f3dbd123d4df6683c2902cddacfcfad85d81796d8c56d6e35319c7c611cc9bdf"
+
+[[files]]
+file = "kubejs/data/cataclysm/presets/gauntlet_of_maelstrom.json"
+hash = "f3dbd123d4df6683c2902cddacfcfad85d81796d8c56d6e35319c7c611cc9bdf"
+
+[[files]]
 file = "kubejs/data/complicated_bees/loot_table/grant_book_on_first.json"
 hash = "40538be243deaaf989989353b291eac3d978635accc8c72a344bee5dda8e5b7d"
 
@@ -7451,10 +8511,6 @@ hash = "ff70553a8409640cd8d91f882343ecfad175a8acd5fddb52e335195927da1898"
 [[files]]
 file = "kubejs/data/goblintraders/goblin_trades/goblin_trader/common.json"
 hash = "591edaccf9816f0b212fd2536217975a8297980028abc7ac5b27f82c4dc439c3"
-
-[[files]]
-file = "kubejs/data/hackersandslashers/presets/gauntlet.json"
-hash = "eef3c2749f0133086fe14dc6bdd9a59036b21c44094c257a0c311fae11931884"
 
 [[files]]
 file = "kubejs/data/hackersandslashers/tags/item/axe.json"
@@ -7669,6 +8725,10 @@ file = "kubejs/server_scripts/recipe_changes/tide_recipes.js"
 hash = "649903bfc156c8f69101bc9eddd56af4abe306ecb8d2c6cfbfb611b94f2fc750"
 
 [[files]]
+file = "kubejs/server_scripts/recipe_changes/tumblrbumblr_recipes.js"
+hash = "7f9f81094efa6cbdb19aefc4b021aedd7317bde365dbe402338213cee4693a35"
+
+[[files]]
 file = "kubejs/server_scripts/recipe_changes/waystones_recipes.js"
 hash = "e8f8763f1651a0707142c0668a283e04e8100ca04d8d86d6a08e74e4e132e2b2"
 
@@ -7807,7 +8867,7 @@ metafile = true
 
 [[files]]
 file = "mods/artifacts.pw.toml"
-hash = "f6d95ffad7d664a2d4ab8e79dbe9de55f8f8e5860a18a0f30b8c6a65abdab4a4"
+hash = "6877b5b0ff531fe51253b27e65f8dbb3feb9005302dfbc637268714667ffc1f7"
 metafile = true
 
 [[files]]
@@ -7818,6 +8878,11 @@ metafile = true
 [[files]]
 file = "mods/atlas-api.pw.toml"
 hash = "0b169d65656ff0b50b153e529f43d61773448a8144dbb3abf38eb94050ac1259"
+metafile = true
+
+[[files]]
+file = "mods/attributefix.pw.toml"
+hash = "ba0dff8819b7bfa9ede6e26a3d01c2128b73839a127fed550b196f8669e20f62"
 metafile = true
 
 [[files]]
@@ -7913,11 +8978,6 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "a3ec297f347a5d7c54a7c36f59d44ee5ced9f92d6dbea6672888422265896c98"
-metafile = true
-
-[[files]]
-file = "mods/cat-loaf.pw.toml"
-hash = "476c113c990ed745c2259e66a05c21fda787f4f4049e15e0d27ecbaf87ecf375"
 metafile = true
 
 [[files]]
@@ -8272,7 +9332,7 @@ metafile = true
 
 [[files]]
 file = "mods/ecliptic-seasons.pw.toml"
-hash = "29a29240a8377a57cff66b2756832b4aff1484c13346ae95e2df989bb2593cbf"
+hash = "ad47905ef882cc977210a8ac71a6f3389fe1409850e3bd04ca1c6415d380a95e"
 metafile = true
 
 [[files]]
@@ -8423,11 +9483,6 @@ metafile = true
 [[files]]
 file = "mods/fdlib.pw.toml"
 hash = "366814c78e84cada679bc0dae52f4cd4cdc325c1dd0f07fe871436cd330860ff"
-metafile = true
-
-[[files]]
-file = "mods/featurify.pw.toml"
-hash = "a88c60dcedebb2164143ce0a0262ab28eac380bf5a01236be0bc477df9d9581f"
 metafile = true
 
 [[files]]
@@ -9167,7 +10222,7 @@ metafile = true
 
 [[files]]
 file = "mods/questlog.pw.toml"
-hash = "bf181234b1feb448b2a121e4a84c841ee8b7dcdc3dee4596a10b981db4718de8"
+hash = "fd6336f6df1f72bfeef9ba99dddabad9ce21b7b2e41903e467c3b7a4516e0692"
 metafile = true
 
 [[files]]
@@ -9257,7 +10312,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable.pw.toml"
-hash = "2453b15db13b83990a218a8a89b63e24958fcea7ca39dce8e50848bbcc5fed45"
+hash = "c9d1f9f2e0bec4dfd10782fd3f8279ecf5ab81a6c5fdd44e7e58a5b8fad93c74"
 metafile = true
 
 [[files]]
@@ -9593,6 +10648,11 @@ metafile = true
 [[files]]
 file = "mods/wither-reincarnated.pw.toml"
 hash = "b0f121bf0505016e0a9059c9867f4fa782375ce99d98b00503f912a244351388"
+metafile = true
+
+[[files]]
+file = "mods/withered-dragon.pw.toml"
+hash = "e8c8a90323d7d82930e86d5587899034bcae7c365f7e064cce445ac9d2e902fa"
 metafile = true
 
 [[files]]
@@ -10133,6 +11193,10 @@ hash = "c916eee0b86f98c1b9a32268fa4f06857e512b9b60e786fab4b88be2a40c863e"
 [[files]]
 file = "resourcepacks/Quest-log-more-like-quest-BOOK.zip"
 hash = "7daab72cf603a079b70b4c84a42647ab7dfb3dc68aada2aa33bee96cbbf40052"
+
+[[files]]
+file = "resourcepacks/Rotten_Creature_x_Fresh_Animation_Fix_1.0.2.zip"
+hash = "b52358f2b3ff0068fc8142feefd32ffe17ee044f74d5d34310253fee59264a58"
 
 [[files]]
 file = "resourcepacks/Silent Updated.zip"

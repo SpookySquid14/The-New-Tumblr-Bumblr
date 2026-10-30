@@ -2,7 +2,7 @@
   "prerequisites": [
     {
       "type": "questlog:item_obtain",
-      "block": "minecraft:cobblestone",
+      "item": "minecraft:cobblestone",
       "required_amount": 128
     }
   ],

@@ -1,0 +1,38 @@
+{
+  "title": "Bug Spray",
+  "description": "You've met with a terrible fate, haven't you? Cursed by those horrible illagers, the stench of their magic weighs potent upon you. If I, Professor Larch, were in your shoes, I'd avoid entering any villager rich areas, unless you wish for a §lraid§r to begin.\nDuring a raid, you will have to fight against waves of various illagers, protecting what you can. There are typically around 5 waves of enemies, each stronger than the last, and more waves may be present depending on your level of Bad Omen. If you're struggling to locate the vermin, ringing a village bell will highlight any current raiders.\nWinning a raid has its rewards, however. Villagers with shower you with gifts. Along with a boost in reputation, they may also give you a discount on their goods for some time. So the question is: what will you do?",
+  "icon": {
+    "texture": "minecraft:textures/mob_effect/bad_omen.png"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+
+  "objectives": [
+  {
+    "type": "questlog:stat",
+    "stat": "minecraft:raid_win",
+    "required_amount": "1",
+    "name": "Win a Raid"
+  }
+  ],
+  "requirements": [
+        {
+  "type": "questlog:effect_added",
+  "effect": "minecraft:bad_omen"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "name": "3 Emeralds",
+      "icon": {
+        "item": "minecraft:emerald"
+      },
+      "item": "minecraft:emerald",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+filename = 'witheredragon-1.3.4CE.jar'
+name = 'Ice And Fire: Withered Dragon'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'witheredragon-1.3.4CE.jar'
+
+[download]
+hash = '25e40b5c7e5858fa39a841b25a5eac73d450c621'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9005869
+project-id = 1702110
+
+[[x-prismlauncher-dependencies]]
+addonId = '1040076'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1072905'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1010827'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '280510'
+type = 'REQUIRED'

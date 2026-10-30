@@ -10,7 +10,7 @@
 	#Vertical offset of the energy bar relative to screen bottom.
 	# Default: -48
 	# Range: -2000 ~ 2000
-	energy_bar_offset_y = -48
+	energy_bar_offset_y = -40
 
 [Visuals]
 	enable_custom_damage_flash = true
