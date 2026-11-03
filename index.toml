@@ -490,7 +490,7 @@ hash = "756b9be2adf6b4d02e01dc9218aa58fdcf5df278e82179e6e26d2bb6e186b5b7"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
-hash = "7dcf3d53174acdb68c770f145ebbc3b70a5f314675c7cc1def9da37935403189"
+hash = "6b589a2bb9089911fc4f83e494b3e3fb6a9dd014c86706ead1c4a47e31153d63"
 
 [[files]]
 file = "config/apothic_spawners.cfg"
@@ -522,7 +522,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "4bc58550c21d0802a1958de98d5f1f6e9de3a805566e52bd2f89a1c9317b5ae7"
+hash = "0976e1ab2abbc137b17ec320ba7635a15729c52478c1ef4102e74872f2f70a52"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1277,6 +1277,34 @@ file = "config/attributefix/neoforge/swim_speed.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
 
 [[files]]
+file = "config/attributefix/parcool/parcool.breakfall.damage_reduction.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/parcool/parcool.fast_run.speed.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/parcool/parcool.fast_swim.speed.json"
+hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+
+[[files]]
+file = "config/attributefix/parcool/parcool.horizontal_wall_run.duration.json"
+hash = "fead7637d9e24d53ba947a7260fdbb1b8d7da59e0d46a480e2a5fb9bf2d4aeb1"
+
+[[files]]
+file = "config/attributefix/parcool/parcool.max_stamina.json"
+hash = "d37dde338083f765be5fa9b84913b04d8ac41d763aaac4bc95106b2c7ce4493b"
+
+[[files]]
+file = "config/attributefix/parcool/parcool.slide_down.deceleration.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+
+[[files]]
+file = "config/attributefix/parcool/parcool.stamina_recovery.json"
+hash = "d4c312ec02ced94397ca0be68037fe2cc1f4e231e437b27411a7d2d6224cd0ba"
+
+[[files]]
 file = "config/attributefix/piglinproliferation/turning_speed.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
 
@@ -1557,6 +1585,10 @@ file = "config/c2me.toml"
 hash = "efdfabb00894c90d3a50a7d9d9582d091dd5b6dfcf01e0befcc38f3d421b00f4"
 
 [[files]]
+file = "config/cameraoverhaul.toml"
+hash = "196509ebc58f7989c5059063e15056656cce9aa3bfcf0a894bc25db3a6765d9a"
+
+[[files]]
 file = "config/carryon-client.toml"
 hash = "c3cbcb17ade590daf230373d51457732bc8d9dd1039f7947b6bf564e38df1d9c"
 
@@ -1598,7 +1630,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "9f56aa7b8d9777bf63a15a33999295c829a91f31addd33a47e3e7f44183b867a"
+hash = "3838071117fd0b4a545d91748f38018d26127cca9b1c965fbff5a481215d966b"
 
 [[files]]
 file = "config/clickadv.json"
@@ -2253,6 +2285,14 @@ file = "config/cristellib/mr_yggdrasil_structure/structure_toggle_config.json5"
 hash = "376bfeac1c6c93f64328da69f5698c4b08d93b2a4d44267c7869208c61512709"
 
 [[files]]
+file = "config/cristellib/mythsandlegends/structure_placement_config.json5"
+hash = "6f121f44c1626883ea37862ba4e256ffe573a2d99218197900bf0dd5b36fe25d"
+
+[[files]]
+file = "config/cristellib/mythsandlegends/structure_toggle_config.json5"
+hash = "2b24d11ef808e04736d9dafb0f5e189776d71e36b909ca4f533ea32f718b4e19"
+
+[[files]]
 file = "config/cristellib/netherexp/structure_placement_config.json5"
 hash = "2276d09037ad4517bf521ed29bcdd4a412aa92767acd6bd9935d292bcc296378"
 
@@ -2709,6 +2749,14 @@ file = "config/enhancedcelestials2core-mixins.properties"
 hash = "188f59de0598973abd6255886c285da7191829e67292fb959fc1a83a45ff388f"
 
 [[files]]
+file = "config/enhancedequipmentdisplay-common.toml"
+hash = "32f43026f356151e75b7148d95ef8c0c601daf43f1bb8bb75cb8251e92413565"
+
+[[files]]
+file = "config/enhancedequipmentdisplay/visuals.json"
+hash = "e8fc6d45be735803b73deadbfbcbb56cbf022ce83d9ae668f52e4e07b8d4249f"
+
+[[files]]
 file = "config/entity_model_features.json"
 hash = "c633e3370aa256a71ab45aec68683a2ec4b29b6c5c2dfd430f9788a854ccf920"
 
@@ -2939,6 +2987,10 @@ hash = "992ba58865c293196bb1b3e5c2806e264b7f17ce67c4afbbe9e2d461f45bf414"
 [[files]]
 file = "config/forgeendertech/Biomes/enderscape$veiled_woodlands.cfg"
 hash = "dec02340dfb4a7f13f22c611e8b083d8edb3d3c9acafb3eba763990f3be66012"
+
+[[files]]
+file = "config/forgeendertech/Biomes/enderscape$void_sky_islands.cfg"
+hash = "4d21f2fcba0b76995bb032cd151bad4fe823230308d9d53f0856dfef14a03f4f"
 
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$badlands.cfg"
@@ -3293,6 +3345,10 @@ file = "config/forgeendertech/Biomes/regions_unexplored$windswept_maple_forest.c
 hash = "492e6e670c4abb94145f8d871d20a8ace6e91688ccb0130931391da24809e583"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terrablender$deferred_placeholder.cfg"
+hash = "c26845a58af5a8affaa7312a3bfbd8511e5ce4dbbe4422a529447c44719a85d9"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$alpha_islands.cfg"
 hash = "bbdbbf632b0c3114643df2eef5c941be39d5544cd3bc1f456d0a865c8f1e7265"
 
@@ -3534,7 +3590,7 @@ hash = "0eefc2096f0091520a34ead12c2c66e2e94440dcf3fae699c2f9d2c61c1a78e1"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "4d53b0da0bc13d138935618055a22dc8ff27e18e4dda487eab5b545be03ba4ee"
+hash = "199e163857b59dec58582f62daf9a610975c023bd0ba193b0b1a8b274b359f91"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -3990,7 +4046,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "2e00c020e9bae4d051e271d72b9b5f18f6d3b088ec48df45486518a548fae8b6"
+hash = "8eb882b2df2e09463354eefe6cdea667125ad4430aa8a9d8e9eefe2a960321a7"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -4014,7 +4070,7 @@ hash = "4eb3a3eb280558bdd2665fb4792d32551cb6dddc468776e66afc1c3ea981781e"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
-hash = "b2b955496b4d8d3ba5629f7f84d9f2a4abfcc34f80fa1448f8b79ca9c4181d54"
+hash = "1cf04689170876d0192b04dcc866af25d94e2a73d19430cab2442c15e9caa65f"
 
 [[files]]
 file = "config/jei/world/local/Aeronautics Playground/lookupHistory.json"
@@ -4179,6 +4235,14 @@ hash = "f6a29234383c6133be4a4676bad1dd0f315b18c3a45561807b9a0dc078c437b3"
 [[files]]
 file = "config/jei/world/local/Integration Test 1/lookupHistory.json"
 hash = "3a5ed1e73a6cf5a0c57076feca17a603c0445f56bf7c26dbcc27c5a6a168e3b0"
+
+[[files]]
+file = "config/jei/world/local/Interaction Test 2/lookupHistory.json"
+hash = "2f8542d9979c4a23f72c1f6048eb0e0263a6a9ee8cc204b6a082279d9383861e"
+
+[[files]]
+file = "config/jei/world/local/Interaction Test/lookupHistory.json"
+hash = "a99245c34eb959a7a17869df58bc1dd86e8b72f8e19840e467b701c7906ae527"
 
 [[files]]
 file = "config/jei/world/local/JEI Test/lookupHistory.json"
@@ -5041,6 +5105,10 @@ file = "config/mynethersdelight-common.toml"
 hash = "b14b41c59a13a72079bcb505ab560dd43dfe19247c165867d7fd5dc9f515dafe"
 
 [[files]]
+file = "config/mythsandlegends-common.toml"
+hash = "c4212b71910ab434f3351914c0b45507da434adf0fa96b1ec37f8af830092d3b"
+
+[[files]]
 file = "config/naturalist-client.toml"
 hash = "8b0cc3d54025bbbf4a551a83d8b59147e788b2273c2fcf6ba825e4927ad5c35d"
 
@@ -5211,6 +5279,18 @@ hash = "dd988af7a2791e5485c225961ce82193a58d9c2a2f30e09741d90659080b4280"
 [[files]]
 file = "config/packed_packs/profiles/resourcepacks/Tumblr Bumblr.profile.json"
 hash = "393d4c59e70484a25345eda927a4679943391d3e2c3b18ef4e8e8e040b9e82e0"
+
+[[files]]
+file = "config/parcool-animation.toml"
+hash = "829150d9786555e244a5655fd17fe1e1f6d503476d651b01b1ac5a738d2d8279"
+
+[[files]]
+file = "config/parcool-client.toml"
+hash = "8507b7016f0dd7e1dfe24fa36e8cf86bafb28cf114ea29840a4ee0f0860ed337"
+
+[[files]]
+file = "config/parcool-server.toml"
+hash = "432cc66916ca328161ff869aea92cfaf02242edad4ab066fe5368fc1382d40c2"
 
 [[files]]
 file = "config/particular-common.toml"
@@ -5925,6 +6005,10 @@ file = "config/raised.json"
 hash = "3d07247984955ab36290f7bd6dcfb5511c780595e694153df7b80776d2d1b026"
 
 [[files]]
+file = "config/realcamera.json"
+hash = "ee63ef51bcc96195ad3571cbcfda5fbd5208dbba2caf1b3d7b89172682224ff0"
+
+[[files]]
 file = "config/reeses_sodium_options.json"
 hash = "aa3795f531fa1f5c8a2537a4100a92f6e6788d22b03e6f0335633fef8f9a939d"
 
@@ -6081,6 +6165,14 @@ file = "config/sky_aesthetics.json"
 hash = "19558d4070f194719cf66046f52cc226b402ae37e2ad5b016ea22d96a17ded50"
 
 [[files]]
+file = "config/sleepingoverhaul-client.toml"
+hash = "ace8f3d43bef8079da0efa8fdcb1f04c60c51944d69bb17b0ed3190bea09be51"
+
+[[files]]
+file = "config/sleepingoverhaul-server.toml"
+hash = "0d34518661c3547d70b31c5806f2f3dfca69a1e9ed0fa9cfa9b507b89b01a773"
+
+[[files]]
 file = "config/smarterfarmers-common.toml"
 hash = "b7b176461c4484b267d5aaab7f1e4b6cae9990b499313dcce84e7f32f109396e"
 
@@ -6162,7 +6254,7 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "6a9562fe5297c85dadd077cae9923373e8baf39032dd1c421ef659279bf3de34"
+hash = "7389879b6c4f781cd2832b6d4160382bfbf0851e052670b9bb2e23db3f945b05"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -8976,6 +9068,11 @@ hash = "8e1f7ab7e11a3deade5210c83bc125ec129fd3740fc5fbdcebab2234c0b3060d"
 metafile = true
 
 [[files]]
+file = "mods/cameraoverhaul.pw.toml"
+hash = "0f2ed3cbf27a3b86269c5cadf6a84151f5c35fc9a0cc3cbdcad0fafed7157461"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "a3ec297f347a5d7c54a7c36f59d44ee5ced9f92d6dbea6672888422265896c98"
 metafile = true
@@ -9113,11 +9210,6 @@ metafile = true
 [[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "bd4b5d8e3409332a5e54341673eafa571b9642b686517aade9b3e0a11e6285c6"
-metafile = true
-
-[[files]]
-file = "mods/crawl-on-demand.pw.toml"
-hash = "a0ecc29f0b458998fe4dd47fed1ea5e5100ff3034007419117e4e359848c2133"
 metafile = true
 
 [[files]]
@@ -9393,6 +9485,11 @@ metafile = true
 [[files]]
 file = "mods/enhanced-celestials-2-default-lunar-events.pw.toml"
 hash = "35b9d5e3a17309425d88a2f3f28b69ed96e00dbee303385bbec5e982b131f9ba"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-equipment-display.pw.toml"
+hash = "198aa5dacf054c140dfbd25a8e1350fea99b24bacff6741de06a24dabf0057fa"
 metafile = true
 
 [[files]]
@@ -10031,6 +10128,11 @@ hash = "66e57bff4b6991a833d671a39dd64b3a1ef0544023842adfa8ead2a9eaf3ece3"
 metafile = true
 
 [[files]]
+file = "mods/myths-n-legends.pw.toml"
+hash = "753b3d2c843f0c5aaef2e2a3b70da590a685015ab3a97f1bd8485242f6c4387a"
+metafile = true
+
+[[files]]
 file = "mods/naturalist.pw.toml"
 hash = "a2f6d68f3e2f5f84b24324d6695dd23459a66e0261baccdd2d2e852dc852c16e"
 metafile = true
@@ -10093,6 +10195,11 @@ metafile = true
 [[files]]
 file = "mods/pandas-falling-trees.pw.toml"
 hash = "66dc9ab4219828bab96159fb7afaba7b95d7f9f323cb79394af34426ff8201ef"
+metafile = true
+
+[[files]]
+file = "mods/parcool.pw.toml"
+hash = "ce91fc347e7ed5fbd055fc0ea019dfa6869e826396c6158e018f3231a9fcc08a"
 metafile = true
 
 [[files]]
