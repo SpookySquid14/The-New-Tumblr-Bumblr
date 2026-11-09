@@ -1,0 +1,41 @@
+filename = 'fieldguide-1.23.0-1.21.1-neoforge.jar'
+name = 'Field Guide'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Field Guide NeoForge 1.21.1 - 1.23.0'
+
+[download]
+hash = 'b566998a89d1609c3871a22a924e2011f973db05'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9360465
+project-id = 1470590
+
+[[x-prismlauncher-dependencies]]
+addonId = '1101501'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '667299'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1245453'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '580555'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '324717'
+type = 'OPTIONAL'

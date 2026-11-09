@@ -1,4 +1,11 @@
 [
   {"version":1},
-  {"ingredient":{"id":"parcool:parcool_guide"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"irons_spellbooks:twilight_gale","components":"{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:volt_strike\",index:0,level:5,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:moonstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:antler"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:fur"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:rat","components":"{\"minecraft:bucket_entity_data\":{Variant:\"naturalist:black\"},\"minecraft:custom_data\":{Variant:\"naturalist:black\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:ant"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:whistle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:knapsack"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

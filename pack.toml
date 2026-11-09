@@ -1,12 +1,12 @@
 name = "The New(er) Tumblr Bumblr"
 author = "SpookiestOfSquid"
-version = "1.21.1-0.7.0"
+version = "1.21.1-0.7.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5279ebf012c110be25648182a300ba2898fbf5b14fd7dcb034afc1f5e9895c5f"
+hash = "d9fc2b2f9634456e347ef38acd411836c4b590637f1032da50fa6c37a34b27ac"
 
 [versions]
 minecraft = "1.21.1"

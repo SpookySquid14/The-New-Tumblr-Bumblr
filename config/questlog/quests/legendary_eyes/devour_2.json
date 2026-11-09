@@ -1,0 +1,33 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:legendary_eyes/devour_1"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:entity_kill",
+      "entity": "dog:devourer_head",
+      "name": "Slay the Devourer Of Gods"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "levels": true,
+      "name": "Prepare"
+    }
+  ],
+  "title": "The Beginning",
+  "description": "It's time to finish this. Prepare yourself, for this fight will certainly be unlike any other you have experienced.",
+  "icon": {
+    "item": "dog:cosmic_worm"
+  },
+  "chapter": "legendary_eyes",
+  "sort_order": -2,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

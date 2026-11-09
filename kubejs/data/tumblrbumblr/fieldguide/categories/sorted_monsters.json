@@ -1,0 +1,63 @@
+{
+  "target_category": "fieldguide:monsters",
+  "contents": [
+    {
+      "type": "auto_populate",
+      "strategy": "monsters",
+      "unlock": {
+        "unlocked_by_default": false
+      }
+    }
+  ],
+  "replace": true,
+  "group_by": [
+    "@minecraft",
+    "@aquamirae",
+    "@artifacts",
+    "@cataclysm",
+    "@creeperoverhaul",
+    "@darkerdepths",
+    "@echo_warrior",
+    "@endermanoverhaul",
+    "@estrogen",
+    "@fdbosses",
+    "@goblin_traders",
+    "@goety",
+    "@goety_cataclysm",
+    "@goety_hostility",
+    "@golemoverhaul",
+    "@guardvillagers",
+    "@holyhell",
+    "@iceandfire",
+    "@witheredragon",
+    "@icys-better-horses",
+    "@irons_artifice",
+    "@irons_spellbooks",
+    "@cataclysm_spellbooks",
+    "@darkermagic",
+    "@minecolonies",
+    "@mowziesmobs",
+    "@mythsandlegends",
+    "@naturalist",
+    "@occultism",
+    "@primal",
+    "@quark",
+    "@rottencreatures",
+    "@supplementaries",
+    "@tide",
+    "@vampirism",
+    "@werewolves",
+    "@yagm",
+    "@yungscavebiomes",
+    "@netherexp",
+    "@netherman",
+    "@piglinproliferation",
+    "@deeperdarker",
+    "@twilightforest",
+    "@ender_trigon",
+    "@enderscape",
+    "@ad_astra",
+    "@eyesinthedarkness",
+    "@spore"
+  ]
+}

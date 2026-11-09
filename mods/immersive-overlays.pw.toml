@@ -1,0 +1,21 @@
+filename = 'immersiveoverlays-1.8.6+1.21.1-neoforge.jar'
+name = 'Immersive Overlays'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Immersive Overlays 1.8.6 for 1.21.1 NeoForge'
+
+[download]
+hash = 'ba95b3e0ee11d8fa18404ca4c2c6872c28b1ebac'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9269137
+project-id = 1245453
+
+[[x-prismlauncher-dependencies]]
+addonId = '669659'
+type = 'EMBEDDED'

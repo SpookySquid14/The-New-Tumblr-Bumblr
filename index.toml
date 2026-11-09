@@ -522,7 +522,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "0976e1ab2abbc137b17ec320ba7635a15729c52478c1ef4102e74872f2f70a52"
+hash = "3362bd8d99eb195525773c1567ebf815efc2afd016c9038a57f59337ca2c65bf"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1630,7 +1630,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "3838071117fd0b4a545d91748f38018d26127cca9b1c965fbff5a481215d966b"
+hash = "08bd5c4403d202d4ec5f0739e8e498953cfbfa69eaf2f9d33eaf4f4ac0899373"
 
 [[files]]
 file = "config/clickadv.json"
@@ -2089,6 +2089,14 @@ file = "config/cristellib/envelope/structure_toggle_config.json5"
 hash = "447d309b8a2e51bab45b726f867ae6392812adc95d4b2d15dd786f54f3c31aa9"
 
 [[files]]
+file = "config/cristellib/ers/structure_placement_config.json5"
+hash = "2a17dedde462e9f257e4ea4e2216faf06b016e92dc82a2f01568921d170e03b5"
+
+[[files]]
+file = "config/cristellib/ers/structure_toggle_config.json5"
+hash = "133fad3699569b7b04c5aa5c219e5ba6b96f4c86baae73631694ee590451aab7"
+
+[[files]]
 file = "config/cristellib/explorify/structure_placement_config.json5"
 hash = "a246410de17822748dbb20b11773c9fab60484bdc5fb924c0785a39c486f2a92"
 
@@ -2465,6 +2473,14 @@ file = "config/ding.toml"
 hash = "a926afee796b6ebf85d8400b47151794c262e64381ed47326c4a1619a21c79b7"
 
 [[files]]
+file = "config/dog-client.toml"
+hash = "1f304f00e88ea776896bc9f6afc920adcc5bf7d0bafc55b80ec5ac97ff68c27d"
+
+[[files]]
+file = "config/dog-common.toml"
+hash = "442fdad1842957551fb726772e10f2b35070c4ca00422b8c5b04638bd270b506"
+
+[[files]]
 file = "config/dragonfight.json"
 hash = "db2e19762d710e17b5655224ae41662bbc25e4ab4ec5158cd4aff6e0019ae097"
 
@@ -2766,7 +2782,7 @@ hash = "bd66edf9d1a72cd717bbe9b17b41ffd16963b089493e5ddae3d3ad69153105ba"
 
 [[files]]
 file = "config/entityculling.json"
-hash = "da3a6b66ff3080d9597269b0e762073fb2813f29e6f895f16febb19011ed3263"
+hash = "c5145a22d228b76751abaa818adcf1a86add27c618df10c251eaf9060de9ebdf"
 
 [[files]]
 file = "config/envelope-client.toml"
@@ -2779,6 +2795,14 @@ hash = "02a1a53ce16cfe14a5830763382c8b7e4aa32a887f2bee31798e3ade5b962333"
 [[files]]
 file = "config/envelope-server.toml"
 hash = "ee0e5e767eea31215a53e89d53e0c33a3f32f63ce1eb6efb42d3875c0a6c705a"
+
+[[files]]
+file = "config/ers-client-v2.toml"
+hash = "b9f15c95ae6e7772cb25bf589bbbf9f3c1b2c2d48facf348b2735163a1a4b156"
+
+[[files]]
+file = "config/ers-server.toml"
+hash = "b7142990fd63c9b8935dd420355931b2f5b797b7534cfaabdb7b969770a4607a"
 
 [[files]]
 file = "config/estrogen/client.json5"
@@ -2909,6 +2933,14 @@ file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
+file = "config/fieldguide-client.json"
+hash = "713f1151e2b8e9f8a8495b2386e22d6dc2babcb179a3ac14f9c2f4aa30afa35c"
+
+[[files]]
+file = "config/fieldguide-server.json"
+hash = "4f35b23622166c5e5899166ec270e05828f9cd41125ed1d03a9376840986bb42"
+
+[[files]]
 file = "config/figura.json"
 hash = "774134d23c0a3e49615070e0bc38a34e031d4ca68652a4c22b88ce1d2f587060"
 
@@ -2949,6 +2981,10 @@ file = "config/forgeendertech/Biomes/ad_astra$orbit.cfg"
 hash = "c6f7eef750fd29dc1a1cc85e1417a19c23a62d51b6f379421e7a4c53986ec9a2"
 
 [[files]]
+file = "config/forgeendertech/Biomes/ad_astra$venus_wastelands.cfg"
+hash = "e2d97cfef280caede871865d5304a7832ea86908d3f1f30b9a4acc9629b61654"
+
+[[files]]
 file = "config/forgeendertech/Biomes/ae2$spatial_storage.cfg"
 hash = "acca102608284cb654149d94e04702652835c54c73c94eb993110de64b2ab294"
 
@@ -2987,6 +3023,10 @@ hash = "992ba58865c293196bb1b3e5c2806e264b7f17ce67c4afbbe9e2d461f45bf414"
 [[files]]
 file = "config/forgeendertech/Biomes/enderscape$veiled_woodlands.cfg"
 hash = "dec02340dfb4a7f13f22c611e8b083d8edb3d3c9acafb3eba763990f3be66012"
+
+[[files]]
+file = "config/forgeendertech/Biomes/enderscape$void_skies.cfg"
+hash = "fdcc290599e3d730bc9248efd9ddef29b066da6bdb3073d8860a5aa228826938"
 
 [[files]]
 file = "config/forgeendertech/Biomes/enderscape$void_sky_islands.cfg"
@@ -3149,6 +3189,10 @@ file = "config/forgeendertech/Biomes/minecraft$wooded_badlands.cfg"
 hash = "c2ddb98e408a84edce859335375818c4ebf9761bfc59c51075cdbd961153635a"
 
 [[files]]
+file = "config/forgeendertech/Biomes/qliphoth_awakening_dimensions$malkuth_biome.cfg"
+hash = "925f61741b8c91004eb06921338ff240485d5151b346879575e6cb6c5041b8a4"
+
+[[files]]
 file = "config/forgeendertech/Biomes/quark$glimmering_weald.cfg"
 hash = "1c465dfb4288265c028acccd4e717005e613230ce04dc8b064a748020a0a9827"
 
@@ -3227,6 +3271,10 @@ hash = "a398202541deab9df1b9b67e439307485c9343386c3f81f6e2e594040c6f4e51"
 [[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$hyacinth_deeps.cfg"
 hash = "869e1c5925640cec4b9108bbb99d8b1bd157e59f55ae1e4253f4e4703348ee4d"
+
+[[files]]
+file = "config/forgeendertech/Biomes/regions_unexplored$icy_heights.cfg"
+hash = "cf546d1f48ffd3390034d5473fefc3a0114401a2ae3b94f86916fdf09cc0c6de"
 
 [[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$infernal_holt.cfg"
@@ -3549,6 +3597,10 @@ file = "config/forgeendertech/Biomes/twilightforest$glacier.cfg"
 hash = "3277cecbe648c80e1b57168448e07bb41cf5557bc22e7a3101127d5c4bb2cec9"
 
 [[files]]
+file = "config/forgeendertech/Biomes/twilightforest$highlands.cfg"
+hash = "32b52c034430704ae52d5c9087826689f72bc3e14e083fef1dc908e0809fec92"
+
+[[files]]
 file = "config/forgeendertech/Biomes/twilightforest$highlands_underground.cfg"
 hash = "8a6b50436e682ddcd113fbe0e4c9de7ad4b1faf469dd70de394b7a0d2bae1f88"
 
@@ -3586,11 +3638,11 @@ hash = "258517f918104865c079e0db35426ff1021c666e985e4608a64ce2ad3130aa82"
 
 [[files]]
 file = "config/forgeendertech/cached.dat"
-hash = "0eefc2096f0091520a34ead12c2c66e2e94440dcf3fae699c2f9d2c61c1a78e1"
+hash = "16cfd779eb455f5b0ec0db5d4d579c6a10c4b7f2021fcaeebd27b7d41c85ce66"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "199e163857b59dec58582f62daf9a610975c023bd0ba193b0b1a8b274b359f91"
+hash = "8abfe2251eb858fb983217f3fd5fc27a1f1491163cd0e3392c3bc04b8870e34a"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -3917,6 +3969,10 @@ file = "config/immersiveengineering-startup.toml"
 hash = "776cf15a4474e30ac7bdf944f44d0dca25851efad95b8d8055f3d3de29aad705"
 
 [[files]]
+file = "config/immersiveoverlays.json"
+hash = "3826b8194178be63494585a155157030b568798ef3751109ae9148ba30171fbb"
+
+[[files]]
 file = "config/immersiveui.yaml"
 hash = "2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6"
 
@@ -4009,6 +4065,10 @@ file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
 hash = "c221069ed60b80ff6ee27e48bdc1a168a1198c8577ea30a149ad78477a8fc9cd"
 
 [[files]]
+file = "config/item_descriptions.toml"
+hash = "d05c00c22283d85c24b70b0f1dcb6b9405501b691ea13a8fafe693cb508d8e8c"
+
+[[files]]
 file = "config/itemborders.toml"
 hash = "9a60e24ef1750d5e193721a2a8913079a2bcc027a4250c03d1b2d6242d9003b1"
 
@@ -4026,11 +4086,11 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "8c479680147e4bd7850e639e3bd20b4c30bec2c60fdb196d1aacd9f234b1b2af"
+hash = "6668ca88e92b8f0216c88fcc4786e1d4909c93ecb9a9298e68a174a23eb1764a"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "d13f8b2e5981e014328f454efd9e4199463aeabf47f5ec5d07832113accedf52"
+hash = "4bcd5cc3b9973c6a22e0dffd45ba13ce12fa95c22d6a98d4312a41fab017a4a7"
 
 [[files]]
 file = "config/jeed-client.toml"
@@ -4046,7 +4106,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "8eb882b2df2e09463354eefe6cdea667125ad4430aa8a9d8e9eefe2a960321a7"
+hash = "affd744c0e74b6d4e43866577f277dcdbb09575dd28eb3565245b22fd5dafb96"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -4185,6 +4245,10 @@ file = "config/jei/world/local/FTB Quest Test/lookupHistory.json"
 hash = "5e77f57d19f02a8eb3c49d9986204217d5af956ab04d353901f332825631086f"
 
 [[files]]
+file = "config/jei/world/local/Field Guide Test/lookupHistory.json"
+hash = "66428af5ef85112aaaa8f615df3d98277aea94fc2f93e9e002cab5d194678e75"
+
+[[files]]
 file = "config/jei/world/local/Fish/lookupHistory.json"
 hash = "9281b8ccb2c863d96f599018dcd79cf64a2285dd1616e098f61c5f54bf2c7beb"
 
@@ -4238,7 +4302,7 @@ hash = "3a5ed1e73a6cf5a0c57076feca17a603c0445f56bf7c26dbcc27c5a6a168e3b0"
 
 [[files]]
 file = "config/jei/world/local/Interaction Test 2/lookupHistory.json"
-hash = "2f8542d9979c4a23f72c1f6048eb0e0263a6a9ee8cc204b6a082279d9383861e"
+hash = "1b999cd97bad4467029b90dfdaaea3a54da22c5b710fe619e661556e83b8ad90"
 
 [[files]]
 file = "config/jei/world/local/Interaction Test/lookupHistory.json"
@@ -5098,7 +5162,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "7f5b658f9e9e6ae8b2ffb23de3f0f28836aef8a7d3203f745cf41dd51700b2e0"
+hash = "2607dc2600b08b6ec08552d0798651c49eff3e8261518f6ca4d5ed46a858c351"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5366,7 +5430,7 @@ hash = "e9a050a0382b61bd36b203a65bb74e8fcd371746a2f7cc911de1739e8aaa1e91"
 
 [[files]]
 file = "config/questlog-client.toml"
-hash = "c93d9cc830dd159f88ffad3cc1c81102e4da2aa3c8a8f0826f9fcc92cc1f1446"
+hash = "bc99d6241a26d56a88b3aa74e20a7d6ff00ede12d3d4b4ea2c52a9301c3f3d47"
 
 [[files]]
 file = "config/questlog/chapters/aquamirae.json"
@@ -5433,8 +5497,8 @@ file = "config/questlog/quests/additional_main_quests/echoes_2.json"
 hash = "e7dbe8c481d09fd1a33b7f3c5b37acedaf8c1f1d416088211370ec0a85a25cc8"
 
 [[files]]
-file = "config/questlog/quests/additional_main_quests/honey_golem.json"
-hash = "22980df247962d0784c5d50cffc4cdc3805fde322a9d1dc4432084e684617dfb"
+file = "config/questlog/quests/additional_main_quests/field_guide.json"
+hash = "78b96d539372b29b6fb4db736273932c6a52d49bb07a49318b316c5d62849dd2"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/limbo.json"
@@ -5751,6 +5815,14 @@ hash = "ff4d87d014c482e6d0cfdc5ac82cbdc8db46612a82bd6ab6af019a3cd4938935"
 [[files]]
 file = "config/questlog/quests/legendary_eyes/base_quest.json"
 hash = "835676dad41400deb4a1adbc538c5ae2cdacc65e6d969b1924c0f05ea114499c"
+
+[[files]]
+file = "config/questlog/quests/legendary_eyes/devour_1.json"
+hash = "c1ee42ceadc01e358b3daa72cfb4c05d41e3f37b50161037fcbe2de4faae48c9"
+
+[[files]]
+file = "config/questlog/quests/legendary_eyes/devour_2.json"
+hash = "3ea744f1516537264fca100820b189dae487955e61eee8deb4ad9d932413023d"
 
 [[files]]
 file = "config/questlog/quests/legendary_eyes/kill_chesed_1.json"
@@ -6254,7 +6326,7 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "7389879b6c4f781cd2832b6d4160382bfbf0851e052670b9bb2e23db3f945b05"
+hash = "10d56816dd412be527c1cd830bf802e8c0c76227e5277aaefbd2ff9f32d8060b"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -6282,7 +6354,7 @@ hash = "f8f1818ba5c8887bd01973839f9a413c1232cc1a1c4be7e5c72250ff2af042e7"
 
 [[files]]
 file = "config/spore-common.toml"
-hash = "c16a836f37e821f406d02fafd78642a3f58170a3c6fbfc1e81a065bec04ef163"
+hash = "28f34b9ab10a9bf98acf37eedfb448ec772398ed746362a1cc7a67cf8cdb810f"
 
 [[files]]
 file = "config/spore-startup.toml"
@@ -6847,6 +6919,10 @@ hash = "32a0288dacef75468338602f0c8e77b2bb7f0c1db183cefc5d3b3a0b36bdb617"
 [[files]]
 file = "kubejs/assets/fdbosses/lang/en_us.json"
 hash = "350e0ff604a6aff836e970da0de5857d261f835a6fbb6e5a168add778d55bf6c"
+
+[[files]]
+file = "kubejs/assets/fieldguide/lang/en_us.json"
+hash = "56f3dc1cc6c963920c13559886156f3247883b36d7b9b4eb994f1ff93b3e3287"
 
 [[files]]
 file = "kubejs/assets/ftbquests/lang/en_us.json"
@@ -8561,6 +8637,10 @@ file = "kubejs/data/fdbosses/loot_table/entities/malkuth.json"
 hash = "2585eab6c990ea4f3e14427b6483cdc6c593b60dd2765ce019212b6c2f343491"
 
 [[files]]
+file = "kubejs/data/fieldguide/fieldguide/categories/plants.json"
+hash = "a1da9814b54343802abeb3490863c65e548c093104bf6ff49007ba5a95a97c47"
+
+[[files]]
 file = "kubejs/data/gateways/gateways/eternal_nether_invasion.json"
 hash = "390c3a3bc90a1c51c89001d9e6a928050f5ad8f204d5bc9867ec65c3036b3a28"
 
@@ -8751,6 +8831,18 @@ hash = "aac0c705c8b1f0422799dad98c3962a8d037a887e722cb3588227c37a906f392"
 [[files]]
 file = "kubejs/data/tumblrbumblr/curios/slots/bundle.json"
 hash = "77e115400f53acfe6fa84211310828475339aee160eb56a6f27874554c0bc4ec"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/fieldguide/categories/sorted_animals.json"
+hash = "0a38f9921330968794d4f9db65ac5b595d6c56aa141db7d4235394581c689af3"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/fieldguide/categories/sorted_bosses.json"
+hash = "9a3a0e060bec2783c60bb437a7f6b74ad0aa94a5a7d4d778978fa91f9a90ca4e"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/fieldguide/categories/sorted_monsters.json"
+hash = "d15fc5d0278e42c006248bf217afb28db0eca08feaae01f64e6cb4fe8dcac766"
 
 [[files]]
 file = "kubejs/server_scripts/gameplay/curios_slots.js"
@@ -9068,11 +9160,6 @@ hash = "8e1f7ab7e11a3deade5210c83bc125ec129fd3740fc5fbdcebab2234c0b3060d"
 metafile = true
 
 [[files]]
-file = "mods/cameraoverhaul.pw.toml"
-hash = "0f2ed3cbf27a3b86269c5cadf6a84151f5c35fc9a0cc3cbdcad0fafed7157461"
-metafile = true
-
-[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "a3ec297f347a5d7c54a7c36f59d44ee5ced9f92d6dbea6672888422265896c98"
 metafile = true
@@ -9210,6 +9297,11 @@ metafile = true
 [[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "bd4b5d8e3409332a5e54341673eafa571b9642b686517aade9b3e0a11e6285c6"
+metafile = true
+
+[[files]]
+file = "mods/crawl-on-demand.pw.toml"
+hash = "a0ecc29f0b458998fe4dd47fed1ea5e5100ff3034007419117e4e359848c2133"
 metafile = true
 
 [[files]]
@@ -9380,6 +9472,11 @@ metafile = true
 [[files]]
 file = "mods/dnt-stronghold-overhaul.pw.toml"
 hash = "621ad58b8ab4c07221bd4c67018ee19819dbc2b436ad90669af9fb7eed85459a"
+metafile = true
+
+[[files]]
+file = "mods/dog.pw.toml"
+hash = "f2f671a926f6bb9c2e4e624739da0e7cbc92dddb336115713f1bb1324be66d8e"
 metafile = true
 
 [[files]]
@@ -9588,6 +9685,11 @@ hash = "b506e938d9b4128d50094cf48261a4289fd817b5f2c75e616ec24e2012b81c19"
 metafile = true
 
 [[files]]
+file = "mods/field-guide.pw.toml"
+hash = "c19e4014f07eeb49c11c022a87caba130645c397d3597463e797c95b460159f1"
+metafile = true
+
+[[files]]
 file = "mods/figura.pw.toml"
 hash = "800a4d7f67e3af476336f09f3bd18335d18640bc0c94193797546d02b9507476"
 metafile = true
@@ -9758,6 +9860,11 @@ hash = "939aa8f02924121b9ca1eceb69c4c8e957f482b2190cca38c02e4ed293ea6c84"
 metafile = true
 
 [[files]]
+file = "mods/immersive-overlays.pw.toml"
+hash = "b0aaf037d6667f21b88d4d005b6d09be13bf4abf872fda897a8e252f38153e5a"
+metafile = true
+
+[[files]]
 file = "mods/immersive-paintings.pw.toml"
 hash = "6b767ba1d31aa22e0c81af4078c089fcd358c43e8d57dcd7184dd589659bb66f"
 metafile = true
@@ -9820,6 +9927,11 @@ metafile = true
 [[files]]
 file = "mods/item-borders.pw.toml"
 hash = "7233c25285ce81df64cdfa410be412f08b35f5e03332ad98573b948e16d27454"
+metafile = true
+
+[[files]]
+file = "mods/item-descriptions.pw.toml"
+hash = "814e95079ed2b2d57c6c5791441864de274210c5f6e376cf8588b91a3675c91e"
 metafile = true
 
 [[files]]
@@ -10109,7 +10221,7 @@ metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "adba76fb4a62ac9eece500a5e217cfaa8a6e80dcdea03299fd0cd31ba090a2ee"
+hash = "289d117a0454c223e2d6223986f655244cf9f4571db8cf07e2119342e43befca"
 metafile = true
 
 [[files]]
@@ -10195,11 +10307,6 @@ metafile = true
 [[files]]
 file = "mods/pandas-falling-trees.pw.toml"
 hash = "66dc9ab4219828bab96159fb7afaba7b95d7f9f323cb79394af34426ff8201ef"
-metafile = true
-
-[[files]]
-file = "mods/parcool.pw.toml"
-hash = "ce91fc347e7ed5fbd055fc0ea019dfa6869e826396c6158e018f3231a9fcc08a"
 metafile = true
 
 [[files]]
@@ -10420,11 +10527,6 @@ metafile = true
 [[files]]
 file = "mods/sable.pw.toml"
 hash = "c9d1f9f2e0bec4dfd10782fd3f8279ecf5ab81a6c5fdd44e7e58a5b8fad93c74"
-metafile = true
-
-[[files]]
-file = "mods/savage-ender-dragon.pw.toml"
-hash = "5f91425cbd0e988ac88a17d8bc590c67918e8137f1b2e28e7472c954b1498153"
 metafile = true
 
 [[files]]
@@ -11300,6 +11402,10 @@ hash = "c916eee0b86f98c1b9a32268fa4f06857e512b9b60e786fab4b88be2a40c863e"
 [[files]]
 file = "resourcepacks/Quest-log-more-like-quest-BOOK.zip"
 hash = "7daab72cf603a079b70b4c84a42647ab7dfb3dc68aada2aa33bee96cbbf40052"
+
+[[files]]
+file = "resourcepacks/Reanimated ML v1.1-1.21.1.zip"
+hash = "cebdea708871661186b020b3f689d5fff3eca772fa90d6c271f569e62fffdce2"
 
 [[files]]
 file = "resourcepacks/Rotten_Creature_x_Fresh_Animation_Fix_1.0.2.zip"

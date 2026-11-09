@@ -18,7 +18,14 @@
     "cinematiccataclysm:ignis_cutscene",
     "cinematiccataclysm:leviathan_cutscene",
     "cinematiccataclysm:maledictus_cutscene",
-    "cinematiccataclysm:scylla_cutscene"
+    "cinematiccataclysm:scylla_cutscene",
+    "dog:devourer_head",
+    "dog:devourer_segment",
+    "dog:devourer_tail",
+    "dog:draconic_soul_fragment",
+    "dog:cosmic_worm_ritual",
+    "dog:fireball",
+    "dog:laser_volley"
   ],
   "tracingDistance": 128,
   "debugMode": false,

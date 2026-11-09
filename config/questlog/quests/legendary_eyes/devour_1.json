@@ -1,0 +1,33 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "minecraft:end/kill_dragon"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "dog:cosmic_worm",
+      "name": "Combine the Soul Fragment with a Nether Star and Echo Shard"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "levels": true,
+      "name": "Prepare"
+    }
+  ],
+  "title": "The Beginning",
+  "description": "Well done. Truly, well done. You have slain the Ender Dragon, smited a wicked god from its pedestal. But we both saw what happened, didn't we? It would appear our work is not yet complete.\nThat fragment that fell, it broke free when the god of The End was slain, yes? Perhaps we should combine it with the souls of the other dimensions. The Nether and The Otherside, §la Nether Star and Echo Shard.§r\nGather them.",
+  "icon": {
+    "item": "dog:draconic_soul_fragment"
+  },
+  "chapter": "legendary_eyes",
+  "sort_order": -2,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

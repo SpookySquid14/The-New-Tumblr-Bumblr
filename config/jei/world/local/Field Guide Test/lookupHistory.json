@@ -1,0 +1,18 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"mythsandlegends:tainted_bell"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mythsandlegends:spirit_suppressing_bell"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"endermanoverhaul:tiny_skull"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dog:cosmic_worm"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:framed_glass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:mining_fatigue","show_icon":true,"neoforge:cures":["milk","protected_by_totem"],"duration":600},"type":"net.minecraft.world.effect.MobEffectInstance","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:ant_hill"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:queen_ant"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:snail","components":"{\"minecraft:bucket_entity_data\":{Color:0},\"minecraft:custom_data\":{Color:0}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:snail_shell","components":"{\"minecraft:custom_data\":{Color:0}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:tooth"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:rat","components":"{\"minecraft:bucket_entity_data\":{Variant:\"naturalist:brown\"},\"minecraft:custom_data\":{Variant:\"naturalist:brown\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:morsel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mynethersdelight:burnt_roll"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fieldguide:page"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
