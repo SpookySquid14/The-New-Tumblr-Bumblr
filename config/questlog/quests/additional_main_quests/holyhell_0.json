@@ -1,0 +1,47 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:visit_structure",
+      "structure": "holyhell:church"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_structure",
+      "structure": "holyhell:church"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:command",
+      "command": "/tellraw @s \"Fili mi, qui hanc sanctam ecclesiam ingressus es. Rogo te ut me sequaris in via recta.\"",
+      "auto_claim": true
+    },
+    {
+      "type": "questlog:command",
+      "command": "/tellraw @s \"My child, who has entered this holy church. I ask thou to follow me on the righteous path.\"",
+      "auto_claim": true
+    },
+    {
+      "type": "questlog:command",
+      "command": "/tellraw @s \"Intra domum Dei, participationem divinam participa, et probationes quae cum ea veniunt.\"",
+      "auto_claim": true
+    },
+    {
+      "type": "questlog:command",
+      "command": "/tellraw @s \"Enter the house of God, participate in the divine communion, and the trials that come with it.\"",
+      "auto_claim": true
+    }
+  ],
+  "title": "Holyhell Setup",
+  "description": "You've made it somewhere very, very interesting. Indeed, dimensional doors are gateways to a variety of different puzzles and challenges. Upon entering, you have a few options. Go further in, explore the pocket in space and time, or turn back, leaving the dimension through the same door you entered. You may encounter more doors inside these pocket dimensions, but do not worry. An oak door will always represent where you had come from.",
+  "icon": {
+    "item": "holyhell:saint_eye"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": false,
+  "hidden": true
+}

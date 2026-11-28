@@ -1,25 +1,37 @@
-filename = 'yagm-1.21.1-0.1.3-NEOFORGE.jar'
+filename = 'yagm-1.21.1-0.3.3-NEOFORGE.jar'
 name = 'Yet Another Gravestone Mod'
 side = 'server'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'yagm-1.21.1-0.1.3-NEOFORGE.jar'
+x-prismlauncher-version-number = 'yagm-1.21.1-0.3.3-NEOFORGE.jar'
 
 [download]
-hash = '7aa721ff85e8cd83cf3fb034fd8062b197ac0f76'
+hash = '87de0df3073f091affcded06201f22e9a9325259'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8978337
+file-id = 9627864
 project-id = 1559657
+
+[[x-prismlauncher-dependencies]]
+addonId = '916747'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '938917'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1312371'
+type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '419699'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '916747'
-type = 'REQUIRED'
+addonId = '309927'
+type = 'OPTIONAL'

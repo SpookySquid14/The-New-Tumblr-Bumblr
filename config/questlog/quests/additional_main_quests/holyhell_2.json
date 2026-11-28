@@ -1,0 +1,44 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:additional_main_quests/holyhell_1"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:entity_tame",
+          "entity": "holyhell:bab_one"
+        },
+        {
+          "type": "questlog:entity_tame",
+          "entity": "holyhell:bab_two"
+        },
+        {
+          "type": "questlog:entity_tame",
+          "entity": "holyhell:bab_three"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Lamb of God",
+  "description": "Fili mi, tentationes quae ante te erant transisti et superasti. Tibi do The Bab.\nMy child, thou has past the trials before thee and survived. To thou, I give The Bab.\nGratiam eius lacrimis sanctis acquire, adiuva incrementum eius duas earum simul iungendo.\nEarn its favor with Saint's Tears, aid in its growth by combining two of them together.",
+  "icon": {
+    "item": "holyhell:saint_eye"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": false
+}

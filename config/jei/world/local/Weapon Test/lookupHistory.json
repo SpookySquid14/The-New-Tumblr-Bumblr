@@ -1,0 +1,16 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"ec_ad:sculk_bow","components":"{\"minecraft:enchantments\":{levels:{\"minecraft:infinity\":1,\"minecraft:piercing\":3,\"minecraft:power\":5,\"minecraft:punch\":4}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ec_ad:sculk_toxin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ec_ad:sculk_bow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ec_ad:sculkraptor_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ec_ad:raw_amber_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ec_ad:amber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ec_ad:obsidian_horn"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ec_ad:theri_claw_gold","components":"{\"minecraft:attribute_modifiers\":{modifiers:[{amount:2.0d,id:\"minecraft:base_attack_damage\",operation:\"add_value\",slot:\"mainhand\",type:\"minecraft:generic.attack_damage\"},{amount:-2.4000000953674316d,id:\"minecraft:base_attack_speed\",operation:\"add_value\",slot:\"mainhand\",type:\"minecraft:generic.attack_speed\"}]}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ec_ad:guidebook"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"goetyhostility:wildfire_statue"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"exposure:photograph_frame"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"exposure:glass_photograph_frame"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"holyhell:holy_shield"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,4 +1,4 @@
 [
   {"version":2},
-  {"ingredient":{"id":"minecraft:feather"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"goety:cursed_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

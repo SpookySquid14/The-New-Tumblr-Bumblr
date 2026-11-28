@@ -1,6 +1,6 @@
 {
   "config_version": "2.0.34",
-  "config_datetime": "2026-09-18_10-00-05",
+  "config_datetime": "2026-11-26_22-02-52",
   "general": {
     "disable_all_structures": false,
     "prevent_structure_overlap": true,
@@ -122,6 +122,30 @@
       "max_distance_from_world_center": 0
     },
     {
+      "name": "cataclysm_dimension:frosted_prison",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "cataclysm_dimension:ruined_citadel",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "cataclysm_dimension:soul_black_smith",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
+      "name": "cataclysm_dimension:sunken_city",
+      "override_global_distance_from_world_center": true,
+      "min_distance_from_world_center": 0,
+      "max_distance_from_world_center": 0
+    },
+    {
       "name": "fdbosses:chesed_arena",
       "override_global_distance_from_world_center": true,
       "min_distance_from_world_center": 0,
@@ -153,6 +177,32 @@
     }
   ],
   "structure_sets": [
+    {
+      "name": "betterarcheology:fossil_sites",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "betterarcheology:underwater_ruins",
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "holyhell:chapel",
+      "spacing": 45,
+      "separation": 15,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "holyhell:church",
+      "spacing": 58,
+      "separation": 12,
+      "override_global_spacing_and_separation_modifier": true
+    },
+    {
+      "name": "holyhell:ossuary",
+      "spacing": 37,
+      "separation": 12,
+      "override_global_spacing_and_separation_modifier": true
+    },
     {
       "name": "underground_village:underground_village",
       "frequency": 0.3

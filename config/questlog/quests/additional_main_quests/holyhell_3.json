@@ -1,0 +1,43 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:additional_main_quests/holyhell_1"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "holyhell:evangelist_helmet"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "holyhell:evangelist_chestplate"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "holyhell:evangelist_leggings"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "holyhell:evangelist_boots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Soldier of God",
+  "description": "Fili mi, rogo te ut nomen meum induas, ut in nomine Dei procedas. Arma Evangelistae fabricare, benedictionem meam accipe, nullificatio perfecta omnium qui tibi nocere possint.\nMy child, I ask of thou to don mine name, to go forward in the name of God. Craft the Evangelist Armor, gain my blessing, complete nullification of any that may harm thou.",
+  "icon": {
+    "item": "holyhell:evangelist_helmet"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": false
+}

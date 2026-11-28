@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"holyhell:paranoia","show_icon":true,"neoforge:cures":["protected_by_totem","milk"],"duration":600},"type":"net.minecraft.world.effect.MobEffectInstance","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"holyhell:holy_grail"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"holyhell:holy_shield"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"holyhell:saint_eye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"holyhell:holy_tear"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"holyhell:angelic_vision","show_icon":true,"neoforge:cures":["protected_by_totem","milk"],"duration":600},"type":"net.minecraft.world.effect.MobEffectInstance","bookmarkType":"INGREDIENT"}
+]

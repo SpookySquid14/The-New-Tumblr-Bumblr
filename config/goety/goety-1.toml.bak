@@ -59,6 +59,8 @@
 	bossMusic = true
 	#Players camera can shake. Default: true
 	cameraShake = true
+	#Show how much soul energy is added or removed on the Soul Energy Bar, Default: true
+	showChange = true
 
 ["Mod Compatibility"]
 	#If enabled, Ender Dragon's Fireballs will leave clouds that damages even undead and will not hit itself. Default: false
@@ -71,6 +73,8 @@
 	cataclysmVoidStone = true
 	#If there's a Block of Lapis Lazuli below, Lava interacting with water will generate Ominous Stone. Default: true
 	ominousStoneGenerator = true
+	#Change Soul Fire behavior to give Soul Burn effect instead of simply burning entities. Default: true
+	soulFireBurn = true
 
 [Blocks]
 	#Add mobs that Hook Bells don't work on. 
@@ -151,10 +155,6 @@
 	# Default: 16
 	# Range: > 0
 	ominousIdolLimit = 16
-	#The maximum number of living Wargs owned by one player, Default: 3
-	# Default: 3
-	# Range: > 0
-	wargLimit = 3
 	#How many ticks until Void Frames returns back to Locked State after being used, Default: 24000
 	# Default: 24000
 	# Range: > 0
@@ -167,10 +167,6 @@
 	sarcophagusSleep = true
 	#Whether non-undead sleepers receive debuffs without a cushion.
 	sarcophagusUndead = true
-	#The maximum number of living Cerberuses owned by one player, Default: 1
-	# Default: 1
-	# Range: > 0
-	cerberusLimit = 1
 
 ["Soul Taken"]
 	#Multiplies the amount of Souls taken by this amount, Default: 2

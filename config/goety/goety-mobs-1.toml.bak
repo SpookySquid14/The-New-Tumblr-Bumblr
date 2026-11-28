@@ -93,6 +93,8 @@
 			windCallerServantTexture = true
 			#If Storm Caster Servants have custom textures, Default: true
 			stormCasterServantTexture = true
+			#If Enchanter Servants have custom textures, Default: true
+			enchanterServantTexture = true
 
 		[Textures."Summoned Mobs"."Raider Servants"]
 			#If Ripper Servants have custom textures, Default: true
@@ -261,6 +263,10 @@
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
 		zombieServantChickenJockeyChance = 0.05
+		#Whether Zombie Vindicators, when summoned as hostile and without owner, will convert into their hostile counterpart, Default: true
+		zombieVindicatorHostileConvert = true
+		#Whether Skeleton Pillagers, when summoned as hostile and without owner, will convert into their hostile counterpart, Default: true
+		skeletonPillagerHostileConvert = true
 
 	[Servants."Water Servants"]
 		#Whether Water Servants can heal if summoned while wearing Abyss Robe, Default: true
@@ -391,6 +397,8 @@
 		wildfireBlazingHelm = true
 		#Whether Wildfire's summons have limited lifespans, Default: true
 		wildfireSummonsLife = true
+		#Whether owned Hurricane Servants drop Hurricane Cores, Default: true
+		hurricaneServantCore = true
 
 	[Servants."Void Servants"]
 		#Whether Void Servants can heal if summoned while wearing Nether Robe, Default: true
@@ -945,6 +953,10 @@
 		# Default: 50
 		# Range: 0 ~ 100
 		apostleNetherDamageReduction = 50
+		#How much damage caused by Smite enchantment is reduced, by percentage, on the Apostle, setting to 100 will make them immune to Smite enchanted attacks, Default: 25
+		# Default: 25
+		# Range: 0 ~ 100
+		apostleSmiteDamageReduction = 25
 
 	[Misc.Damned]
 		#Whether Damned shoot indicator is enabled. Default: true

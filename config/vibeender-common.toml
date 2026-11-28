@@ -1,0 +1,144 @@
+[general]
+	#Master switch. false = vanilla Ender Dragon fight.
+	enabled = true
+	#Don't change. Used to upgrade old config files to new balance values.
+	# Default: 1
+	# Range: 1 ~ 100
+	configVersion = 6
+	#Health of the normal-looking dragon in phase 1 (vanilla is 200). Low on purpose: it's the fake-out.
+	# Default: 40.0
+	# Range: 1.0 ~ 1024.0
+	phase1Health = 40.0
+	#Blocks from the center of the End island that count as 'in the fight' (for scaling and rewards).
+	# Default: 150
+	# Range: 16 ~ 1000
+	arenaRadius = 150
+	#Players who die in the arena while The Vibe Ender fight is on keep their items and XP.
+	keepInventoryInFight = true
+	#If no player is in the arena for this many seconds, The Vibe Ender turns back into the normal phase 1 dragon.
+	# Default: 120
+	# Range: 10 ~ 86400
+	resetSeconds = 120
+	#Block /kill on the dragon. Use /kill the_vibe_ender_bones_override instead.
+	blockKillCommand = true
+
+[vibe_ender]
+	#Base health of The Vibe Ender for one player before scaling.
+	# Default: 1000.0
+	# Range: 50.0 ~ 1000000.0
+	baseHealth = 1000.0
+	#Extra health per additional player in the arena, as a fraction of base (0.7 = +70% each).
+	# Default: 0.7
+	# Range: 0.0 ~ 10.0
+	healthPerExtraPlayer = 0.7
+	#When players show up in very strong armor / weapons (Mystical Agriculture etc), The Vibe Ender hits harder (up to 2x). It does NOT get more health.
+	gearScaling = true
+	#Gear score cap (3 = its damage goes up to 2x).
+	# Default: 3.0
+	# Range: 1.0 ~ 20.0
+	maxGearMultiplier = 3.0
+	#The Vibe Ender's armor. Keep it low: the per-hit cap already stops one-shot weapons.
+	# Default: 4.0
+	# Range: 0.0 ~ 30.0
+	armor = 4.0
+	# Default: 0.0
+	# Range: 0.0 ~ 20.0
+	armorToughness = 0.0
+	#Hits anywhere but the head do this fraction of full damage (vanilla dragon: about 0.25).
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	bodyHitDamage = 0.8
+	#Normal hits do this fraction of their damage. The real damage comes when it's Broken.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	normalHitDamage = 0.35
+	#Damage multiplier while it's Broken (knocked out of the sky: reared up with its heart exposed).
+	# Default: 1.5
+	# Range: 0.1 ~ 20.0
+	brokenDamage = 1.5
+	#How long it stays Broken on the ground.
+	# Default: 10
+	# Range: 2 ~ 120
+	brokenSeconds = 10
+	#Storm Anchors: shortest wait in seconds before the storm charges another one (Rage: 60%).
+	# Default: 8
+	# Range: 2 ~ 600
+	anchorChargeMinSeconds = 8
+	#Storm Anchors: longest wait in seconds.
+	# Default: 14
+	# Range: 2 ~ 600
+	anchorChargeMaxSeconds = 14
+	#How many Storm Anchor chains have to be on it at once to rip it out of the sky.
+	# Default: 2
+	# Range: 1 ~ 4
+	chainsToCrash = 2
+	#Broken lasts this much longer when chains pulled it down (1.4 = 40% longer).
+	# Default: 1.4
+	# Range: 1.0 ~ 5.0
+	chainBrokenBonus = 1.4
+	#Each wing has its own health: this fraction of the dragon's max health (so it scales with players).
+	#Every hit on a wing (sword, arrow, anything) takes its full damage off that wing.
+	#A torn-off wing falls to the ground, it crashes, and it fights on foot until the wing grows back.
+	# Default: 0.08
+	# Range: 0.001 ~ 1.0
+	wingHealthFraction = 0.08
+	#Hits on a wing still hurt the dragon, but only this fraction of what the same hit on its body would do
+	#(0.6 = 60%). The wing itself takes the full hit on its own health.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	wingHitBodyDamage = 0.6
+	#Seconds for a torn-off wing to grow back (counted from when it's torn off; the 'Wing Regrowing' bar fills).
+	#Until then it's stuck on the ground fighting on foot.
+	# Default: 40
+	# Range: 5 ~ 600
+	wingRegrowSeconds = 40
+	#Extra multiplier on normal hits while it's Exhausted on the ground (head down, panting).
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	exhaustedDamageMultiplier = 2.0
+	#Most damage a single hit can do to The Vibe Ender. Stops one-shot super weapons.
+	# Default: 25.0
+	# Range: 1.0 ~ 100000.0
+	damageCapPerHit = 25.0
+	#Phase 2 (Storm) starts below this fraction of health: sweeps, rings, void rain, perching.
+	# Default: 0.66
+	# Range: 0.0 ~ 1.0
+	stormPhaseBelow = 0.66
+	#Phase 3 (Rage) starts below this fraction of health: faster attacks, combos, double dives.
+	# Default: 0.33
+	# Range: 0.0 ~ 1.0
+	enrageBelow = 0.33
+
+[attacks]
+	#Multiplier on the dragon's wing/head/charge hits and breath.
+	# Default: 2.0
+	# Range: 0.0 ~ 50.0
+	hitMultiplier = 2.0
+	#Fraction of the player's armor protection ignored by its hits (0.5 = armor only works half as well).
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	armorPierce = 0.5
+	#Damage from a teal lightning strike (ignores armor).
+	# Default: 10.0
+	# Range: 0.0 ~ 1000.0
+	strikeDamage = 10.0
+	#Damage from the Skull Dive shockwave (ignores armor).
+	# Default: 12.0
+	# Range: 0.0 ~ 1000.0
+	shockwaveDamage = 12.0
+	#Ticks between special attacks (20 = 1 second). Enraged uses 60% of this.
+	# Default: 160
+	# Range: 20 ~ 2400
+	attackCooldown = 160
+	#Grounding Roar (knocks fliers down): shortest wait in seconds before it can roar again. Rage uses 2/3.
+	# Default: 45
+	# Range: 5 ~ 3600
+	groundingRoarMinSeconds = 45
+	#Grounding Roar: longest wait in seconds. The actual wait is random between min and max.
+	# Default: 100
+	# Range: 5 ~ 3600
+	groundingRoarMaxSeconds = 100
+	#Someone has to be flying at least this long before the roar can happen.
+	# Default: 12
+	# Range: 0 ~ 600
+	groundingRoarAfterFlyingSeconds = 12

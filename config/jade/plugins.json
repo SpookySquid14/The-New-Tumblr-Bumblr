@@ -52,17 +52,18 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "oasis": {
-    "gender": true
-  },
   "apothic_spawners": {
     "spawner": true
   },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
   "immersiveengineering": {
     "multiblock_icon": true
-  },
-  "pet_home": {
-    "collar_tag": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -75,11 +76,37 @@
     "block_properties": false,
     "mod_name": true
   },
+  "apotheosis": {
+    "adventure": true
+  },
+  "unlitcampfire": {
+    "campfireinfo": true
+  },
+  "redomesticate": {
+    "collar_tag": true,
+    "pet_owner": true
+  },
   "complicated_bees": {
     "show_cycle_ticks": false,
     "apiary_errors": true,
     "show_errors": true,
     "bee_nest_type": true
+  },
+  "occultism": {
+    "foliot": true,
+    "sacrificial": true
+  },
+  "iceandfire": {
+    "dragon_egg_entity": true,
+    "multipart": true,
+    "dragon": true,
+    "dragon_egg_block": true
+  },
+  "apothic_enchanting": {
+    "ench": true
+  },
+  "balm": {
+    "jade": true
   },
   "ae2": {
     "part_icon": true,
@@ -101,6 +128,10 @@
     "snowy_status": true,
     "crop.shift_hint": true
   },
+  "exposure": {
+    "lightroom": true,
+    "photograph_frame": true
+  },
   "mekanism": {
     "chemical": true,
     "remove_builtin": true,
@@ -111,8 +142,20 @@
   "quark": {
     "oretoise_eating_cooldown": true
   },
+  "twilightforest": {
+    "drying_rack": true,
+    "chiseled_bookshelf_spawner": true,
+    "quest_ram_wool": true
+  },
+  "supplementaries": {
+    "hat_stand": true
+  },
   "waystones": {
     "waystone": true
+  },
+  "item_descriptions": {
+    "block_descriptions": true,
+    "entity_descriptions": true
   },
   "goety": {
     "block_owner": true,
@@ -125,56 +168,7 @@
     "villager_profession": true,
     "train_to": true,
     "summon_lifespan": true,
-    "trainable": true
-  },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
-  },
-  "ers": {
-    "hatch": true,
-    "age": true,
-    "food": true
-  },
-  "apotheosis": {
-    "adventure": true
-  },
-  "unlitcampfire": {
-    "campfireinfo": true
-  },
-  "occultism": {
-    "foliot": true,
-    "sacrificial": true
-  },
-  "iceandfire": {
-    "dragon_egg_entity": true,
-    "multipart": true,
-    "dragon": true,
-    "dragon_egg_block": true
-  },
-  "apothic_enchanting": {
-    "ench": true
-  },
-  "balm": {
-    "jade": true
-  },
-  "exposure": {
-    "lightroom": true,
-    "photograph_frame": true
-  },
-  "twilightforest": {
-    "drying_rack": true,
-    "chiseled_bookshelf_spawner": true,
-    "quest_ram_wool": true
-  },
-  "supplementaries": {
-    "hat_stand": true
-  },
-  "item_descriptions": {
-    "block_descriptions": true,
-    "entity_descriptions": true
+    "trainable": true,
+    "extra_servant": true
   }
 }

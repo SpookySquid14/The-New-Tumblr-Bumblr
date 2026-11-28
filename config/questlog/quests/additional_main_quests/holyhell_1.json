@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:additional_main_quests/holyhell_0"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:entity_kill",
+      "entity": "holyhell:angel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Trials of God",
+  "description": "Fili mi, bene fecisti ut huc pervenires. Unum a te peto. Communionem participa, tentationes quas ponit sustine.\nMy child, you have done well to make it here. I ask of thou one thing. Partake in communion, face the trials it sets.",
+  "icon": {
+    "item": "holyhell:saint_eye"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": false
+}
