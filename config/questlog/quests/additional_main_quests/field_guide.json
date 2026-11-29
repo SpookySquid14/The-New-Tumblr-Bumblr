@@ -1,8 +1,8 @@
 {
   "prerequisites": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:fresh_beginnings/make_crafting_table"
+      "type": "questlog:advancement",
+      "advancement": "fieldguide:first_discovery"
     }
   ],
   "objectives": [

@@ -90,7 +90,7 @@ hash = "80be96650f8b70bf59239b891571012be341085fc9df2acae494af7a8f860eab"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "9be0f7a6bf4f62e3425c91c7ccff18292a68fb26b77b9357302003f3ee91bbae"
+hash = "5a3febd891fbed6961403ad21b32ff89e7165fdb2c5e82c43d6d5fc2d99b7cc0"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -526,7 +526,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "a916fc2b05abc7cd7c59a880cf172392446c9b5fe1d25594f6b126308037a096"
+hash = "c36b31fe6c431feeb0d218439678758244bbc9a1fedb59a01512eba70590f1fe"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1770,7 +1770,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "1ef2fd519d2bdbb29e203f52ef5616debcdc2f1b95be7eec219dc5e81a750a6f"
+hash = "94c69b74814a5c85156e141f3ee83b1e95b54d9e6410b796f3f4ff818a2d7be4"
 
 [[files]]
 file = "config/clickadv.json"
@@ -3090,7 +3090,7 @@ hash = "713f1151e2b8e9f8a8495b2386e22d6dc2babcb179a3ac14f9c2f4aa30afa35c"
 
 [[files]]
 file = "config/fieldguide-server.json"
-hash = "690ef3ebbf2612f3e1c826ea742766e29a27ccff1d1bdc218c68a09937559c33"
+hash = "121c0c50fbbca6fab268ff36aead69690051374402c20f3f62165dd0bf0230e8"
 
 [[files]]
 file = "config/figura.json"
@@ -3207,6 +3207,10 @@ hash = "622a6b6c3f375173d0e1aa0345a2e887c8350e49b1770cbff7e145e991db0b95"
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$dark_forest.cfg"
 hash = "d3af8b2cd817619d699e1909c7bc0c991810bc3452a7216a36b141c433aa0ab5"
+
+[[files]]
+file = "config/forgeendertech/Biomes/minecraft$deep_cold_ocean.cfg"
+hash = "9a019b6dbaad8083ab5269d0f57aef28689b5ccec054e4ad694f57c70c57bdba"
 
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$deep_frozen_ocean.cfg"
@@ -3585,6 +3589,10 @@ file = "config/forgeendertech/Biomes/terralith$ancient_sands.cfg"
 hash = "4a1e7e4aa548103be8cb6b3446fb520e8c02efa9262a0a223563c795fc7c5995"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$basalt_cliffs.cfg"
+hash = "b202047db90ea8d1c92d315496def07885ea82f38a34738a0dc5e2edd0feb6eb"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$blooming_valley.cfg"
 hash = "96d7840b3ba43f927468b3a8faaa9e40cf4f842e039f4cf530341b32cfe1f6a4"
 
@@ -3826,7 +3834,7 @@ hash = "8fed2f0bbc88257424baef632ab2dc69f0e9e50e8e0c735ce9e9706d66965463"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "36d8d2537662946fb8dcfa792903db1795245465a33e45501796102626f0650e"
+hash = "d13005d419102f639b7873d09970cf81106dc44bcd52885e6f056e6ffbf4c125"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4310,7 +4318,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "8dd6dcf995509624b8ffa9b08fe25de20b4d2bbe83e6ea365eae8cd88a7b55b7"
+hash = "a847e8a36e78d791b3f59b9602350f7b2d02a1b976ad654d8d432e67191109bf"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -4334,11 +4342,15 @@ hash = "4eb3a3eb280558bdd2665fb4792d32551cb6dddc468776e66afc1c3ea981781e"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
-hash = "1cf04689170876d0192b04dcc866af25d94e2a73d19430cab2442c15e9caa65f"
+hash = "284ed0e19ff0a27032d4e69964875c649997b808c0e16afae61480b26f9b5e6d"
 
 [[files]]
 file = "config/jei/world/local/Aeronautics Playground/lookupHistory.json"
 hash = "1b5e3107eb23eb9e7dfbad0825a7e0e21c984d074f370d0f6aa9b30683333831"
+
+[[files]]
+file = "config/jei/world/local/Affix Test/lookupHistory.json"
+hash = "ab7629c1c1d91407a8535caff980a93e9e44c7b6e68e03509d6c5679c0d66587"
 
 [[files]]
 file = "config/jei/world/local/Angel Echo Test/lookupHistory.json"
@@ -4550,11 +4562,11 @@ hash = "456fff8b73b397851bddc6d9800ea268464fe80a2926d4835ac75d4e12848db1"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/bookmarks.json"
-hash = "9d7d12939d60f43cbe804f0dfc52b52903b45b0c3ac244ba6de7c8963140d832"
+hash = "7d22c2da18a98bbca7093a82bad366fb7fcf4f1e44941de1d2d04a33d81fde1a"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/lookupHistory.json"
-hash = "b2d7eeac72bb5a097093edba476ee3f472a669fc2c6e32e16fdb9aa57c2e925c"
+hash = "16b573d2b46ec2559eeaa3aec5ad0aa2fed854b8b0fcb6e0e87ca3029d3523fb"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -4666,7 +4678,7 @@ hash = "5ab65e52d14bc20d4e71cb1ae0536c1daeb44d925163e269ed51b0592d1d2b10"
 
 [[files]]
 file = "config/jei/world/local/Weapon Test/lookupHistory.json"
-hash = "e55e5953e4b82a0e557c9bca8a3ef4f11ad7e16acc42cffc054a982c246189d3"
+hash = "a96be3c4512ccb3596ea903f3c66c6b1d01211ee0fa8eded5a217af62f0a51ea"
 
 [[files]]
 file = "config/jei/world/local/Wither Test/lookupHistory.json"
@@ -5374,7 +5386,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "38f0807a211a66ce646a10263ddc171fe41d2c8fa421a7238f68d805df2211c5"
+hash = "9b31d3814979e9cef99110c109967b73f7f53668e7f95ddb3f513b823689ac4a"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5558,7 +5570,7 @@ hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
 
 [[files]]
 file = "config/packed_packs/preferences.properties"
-hash = "82d3e33c884084c314c3a3a3102625b1e4a4c5d78c2e54f9e5a4c72204a80ffd"
+hash = "d14b035a112173a776530c926bf04d3789e89c20f0d2ad13d1efafd736483f37"
 
 [[files]]
 file = "config/packed_packs/profiles/datapacks/Tumblr Bumblr.profile.json"
@@ -5566,7 +5578,7 @@ hash = "dd988af7a2791e5485c225961ce82193a58d9c2a2f30e09741d90659080b4280"
 
 [[files]]
 file = "config/packed_packs/profiles/resourcepacks/Tumblr Bumblr.profile.json"
-hash = "393d4c59e70484a25345eda927a4679943391d3e2c3b18ef4e8e8e040b9e82e0"
+hash = "d193b3b49a5682634e8e9ee18fafbd7a6edf7f4fe1ce7bb67f333456f65ed8c0"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -5654,7 +5666,7 @@ hash = "013ea912e47cc8b99ad76ec56ba142a7d67dae45e0fc7dccb61f5796704a2308"
 
 [[files]]
 file = "config/questlog-client.toml"
-hash = "bc99d6241a26d56a88b3aa74e20a7d6ff00ede12d3d4b4ea2c52a9301c3f3d47"
+hash = "af4176db100f155d09f7e576ae3c42929e3d6aeb3d54863ab33e8b0fdb88b733"
 
 [[files]]
 file = "config/questlog/chapters/aquamirae.json"
@@ -5705,6 +5717,10 @@ file = "config/questlog/chapters/spore.json"
 hash = "bfd640a788fa7350d96ac3fb92a917f3cb5c0a3ebaca6827f5965aefb930e93b"
 
 [[files]]
+file = "config/questlog/quests/additional_main_quests/affixes.json"
+hash = "ce2061b8144e8a1e6d5ced984d6ce40fe54f52954ff8f29dbfb24d021b69e9d0"
+
+[[files]]
 file = "config/questlog/quests/additional_main_quests/cobblegen_galore.json"
 hash = "d0593e9c903c6848ab7674cf09a4171e910b0e8f45b281f54aaf1704c8e7f2bc"
 
@@ -5722,7 +5738,7 @@ hash = "e7dbe8c481d09fd1a33b7f3c5b37acedaf8c1f1d416088211370ec0a85a25cc8"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/field_guide.json"
-hash = "78b96d539372b29b6fb4db736273932c6a52d49bb07a49318b316c5d62849dd2"
+hash = "bc3640ca277545b1c53143b040436fc283dd73c21da1d8b331945e0a10d9ee55"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/holyhell_0.json"
@@ -5743,6 +5759,10 @@ hash = "6a2f92d54c8b70a768abc34d17dbe46fa429192ea2619fd1e540f93b5ccbe71b"
 [[files]]
 file = "config/questlog/quests/additional_main_quests/limbo.json"
 hash = "cd8f6d38c1935762ab6a5315d77c448615fa633c7706441aefa4847c2ee19299"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/world_tiers.json"
+hash = "16015e571b533588b58f804c893ac50c5b2a35c49d5ea738e0fdb5ca2538eb92"
 
 [[files]]
 file = "config/questlog/quests/aquamirae/campsites.json"
@@ -8937,6 +8957,10 @@ file = "kubejs/data/goblintraders/goblin_trades/goblin_trader/common.json"
 hash = "591edaccf9816f0b212fd2536217975a8297980028abc7ac5b27f82c4dc439c3"
 
 [[files]]
+file = "kubejs/data/goety/presets/dark_wand.json"
+hash = "c8777b3d2db30d1637640d2e383948db227a516b1249ef557ca214ec9a39c697"
+
+[[files]]
 file = "kubejs/data/hackersandslashers/tags/item/axe.json"
 hash = "f15d8031c00cc23457d028b4282572c0ac4c7229627a885aa5b5b90f8fd59e98"
 
@@ -10532,11 +10556,6 @@ hash = "ed69133a967aa3a5b32c0d2c5b3036b4fed3a93161ce0f85073b985cb6842743"
 metafile = true
 
 [[files]]
-file = "mods/nukateams-gun-lib.pw.toml"
-hash = "eba089d372c4d8bf294f8de724554eccb343c7bf03245458faa8ae50c366f8f8"
-metafile = true
-
-[[files]]
 file = "mods/observable.pw.toml"
 hash = "93cfbaf78ca37167ad8419694578991635edaff729b90451e8d389be6429dddd"
 metafile = true
@@ -11217,6 +11236,61 @@ hash = "54863d6a9a3f0293a7f54c152f1de3b7b063c9336d139ea05f362829e23d67f9"
 metafile = true
 
 [[files]]
+file = "resourcepacks/.index/als-3d-potions.pw.toml"
+hash = "a91894a4df14fa230048a9db819cdfe71db44354b4e4fc8c88e4c5086532b6b2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-3d-totem.pw.toml"
+hash = "8e0cae311663793b59286f1fffced814113fbb3b394fc3a4ff5553d18ff67ba7"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-advanced-armory.pw.toml"
+hash = "5d0cf91b75338a6073893f036db56455d24950a94e5d20db8b516bf8f81e171f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-armor-stands-revamped.pw.toml"
+hash = "7e01b99756627b1ad2244fed0d25233401114d43dc2ac479a65b40e042d16672"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-ghasts-revamped-x-fresh-animations.pw.toml"
+hash = "fe0206b314e0875cae1b19ca9ae2436db294f7443c087c2d68a82f8b0b14e3c4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-ghasts-revamped.pw.toml"
+hash = "1623a91b3df5bcc1bb8cb3c49bfbcae6bfa023c6132e84e58d3fc89ed7dfea2a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-piglins-revamped-x-fresh-animations.pw.toml"
+hash = "a3ffcd7886cf197b7513a9c1e999369b1e22b47c093cc150f90aac3379a93a5d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-piglins-revamped.pw.toml"
+hash = "7d1ec5ac7e157b8cf6130a72be10561bfecb339e37490d07cdef5a77e2771a7e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-warden-revamped.pw.toml"
+hash = "1167907320411a9d231c05177801023919e29b74ec1e9ffa374cac7c15e6b3c0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-zombies-revamped-x-fresh-animations.pw.toml"
+hash = "34281cdf45ae5fe449c9d51a6c8c2c1d05b16116478674fb22f908366f0192e1"
+metafile = true
+
+[[files]]
+file = "resourcepacks/.index/als-zombies-revamped.pw.toml"
+hash = "426a4b3a39875c1af62f5899f32fc69a8f3b97532dd4edee139bab3e993568cf"
+metafile = true
+
+[[files]]
 file = "resourcepacks/.index/better-mana-bar-for-irons-spells-n-spellbooks.pw.toml"
 hash = "f840bc5b49ac246316100c1d86be1393ae609968752f0115ccfe087d3acf7bc0"
 metafile = true
@@ -11279,6 +11353,50 @@ metafile = true
 [[files]]
 file = "resourcepacks/4.7 FA Illager Mod Compats.zip"
 hash = "1742715bb4a92b372f09ebb973ba1b1d63325922e74e12ad88b96c372bd19099"
+
+[[files]]
+file = "resourcepacks/AL's 3D Potions 1.1.1.zip"
+hash = "999c47cf7abeff11fcf5c0e259ad51dc2ca7188612b93d240b363ff1c2cfa4f6"
+
+[[files]]
+file = "resourcepacks/AL's 3D Totem 1.0.1.zip"
+hash = "62fb3f3f75d156617435360b9ad75eef8a1c11ec95e6e3d1788050dc25a2404b"
+
+[[files]]
+file = "resourcepacks/AL's Advanced Armory.zip"
+hash = "d8e203bb0ec5ecf1a6924e2f9e29779210726525d111f7190ebe7f3b386431f3"
+
+[[files]]
+file = "resourcepacks/AL's Armor Stands Revamped.zip"
+hash = "55f5e3d077d2ab82c9044ba915594a7d2fb4c55d7d81e23933f0e3750eafdeab"
+
+[[files]]
+file = "resourcepacks/AL's Ghasts Revamped 1.1.zip"
+hash = "29e80585b19d081ee155d4581dd2acfda94b2c60f6ab5e4863fa1af053c62f0c"
+
+[[files]]
+file = "resourcepacks/AL's Ghasts Revamped+FA 1.1.zip"
+hash = "3e337cd8166fa837eaf5a23f4d70cd7d19b448795f01122c6ebc018a7421c123"
+
+[[files]]
+file = "resourcepacks/AL's Piglins Revamped 1.2.zip"
+hash = "3a03579def3ece9c23af7c3604a0171bac19675f62e3c7e1e12fe504bdd0d729"
+
+[[files]]
+file = "resourcepacks/AL's Piglins Revamped+FA 1.2.zip"
+hash = "e7a410477d9475c1acebf36a29679af5dccec03eacfa8be3a362b9a321156248"
+
+[[files]]
+file = "resourcepacks/AL's Zombies Revamped 1.7.1.zip"
+hash = "b58f8efd37e2ed6ba664d00934e3df7a7aa73d50b03b6e3b69b62ac63e157100"
+
+[[files]]
+file = "resourcepacks/AL's Zombies Revamped+FA 1.4.1.zip"
+hash = "899a03e30e7e509c2f0be5368b114eb34068e7fe479f02ea09b6b566e6900aa5"
+
+[[files]]
+file = "resourcepacks/AL-s-Warden-Revamped.zip"
+hash = "903a97322fb62fc160d9a5786b272793630144431bd8098b6c3bbf22e5584fd3"
 
 [[files]]
 file = "resourcepacks/Better Fitting XP Mana Bar for Iron's Spells 'n Spellbooks.zip"
@@ -11627,6 +11745,10 @@ hash = "c037a7cfa347260baffd2a1270624e9746c6a01ab75dc40f594542d8fca33f49"
 [[files]]
 file = "resourcepacks/Gentler Weather Sounds 2.3.0.zip"
 hash = "c7ee65dddc99706b71ebae16354894a6c0ed0f287c9f0106c5316f5d2fe68ebb"
+
+[[files]]
+file = "resourcepacks/Gs-ReDraco-CE-1.21.1-v8.zip"
+hash = "02a29cfd26e33438810cf93594c935486d19ac3c7b2ab40af9bfde8c67231d9e"
 
 [[files]]
 file = "resourcepacks/IAF-DE4THR4SH-Dragonsteel-Weaponry-V-3.5-[1.20.X].zip"

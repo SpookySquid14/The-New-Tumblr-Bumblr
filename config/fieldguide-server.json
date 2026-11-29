@@ -17,7 +17,7 @@
   "spyglassScanDistance": 64.0,
   "enableSpyglassDiscovery": false,
   "enableNakedEyeScanning": true,
-  "nakedEyeScanDistance": 16.0,
+  "nakedEyeScanDistance": 32.0,
   "enableNakedEyeDiscovery": false,
   "nakedEyeDiscoveryDistance": 8.0,
   "enableFieldGuideScanning": false,

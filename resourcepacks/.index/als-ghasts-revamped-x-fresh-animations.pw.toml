@@ -1,0 +1,18 @@
+filename = "AL's Ghasts Revamped+FA 1.1.zip"
+name = "AL's Ghasts Revamped x Fresh Animations"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "AL's Ghasts Revamped+FA 1.1"
+
+[download]
+hash = '0ebe832205b008d3793859d5c22a2111f10be720'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7587959
+project-id = 1426185

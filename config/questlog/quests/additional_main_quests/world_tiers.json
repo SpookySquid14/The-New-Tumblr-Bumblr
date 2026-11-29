@@ -1,0 +1,35 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "apotheosis:progression/haven"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "apotheosis:progression/frontier",
+      "name": "Reach Frontier World Difficulty"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    },
+    {
+      "type": "questlog:item",
+      "item": {"id": "patchouli:guide_book", "count": 1, "components": {"patchouli:book": "apotheosis:apoth_chronicle"}}
+    }
+  ],
+  "title": "Tiers To Strength",
+  "description": "Apotheosis is a mod that adds an rpg-like progression system through unique traits and upgraded mechanics such as enchanting. It can become very strong. Yes, very strong indeed. But that strength must be searched for, sought after.\nTo start your journey, §lopen the World Tier menu with its keybind (Default: ctrl+T)§r and select the Haven tier. As you go up in tiers, you will be able to find and create stronger equipment, but your foes will also grow in power.\nYou can hover over other tiers to see what must be done. In this case, seek to reach Frontier level by obtaining a full set of affixed armor and weapons. In doing so, you will open the gates for further power.",
+  "icon": {
+    "item": "minecraft:iron_sword"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

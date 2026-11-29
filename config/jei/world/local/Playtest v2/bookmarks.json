@@ -1,4 +1,5 @@
 [
   {"version":2},
-  {"ingredient":{"id":"goety:cursed_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"goety:cursed_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"apotheosis:salvaging_table","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
 ]

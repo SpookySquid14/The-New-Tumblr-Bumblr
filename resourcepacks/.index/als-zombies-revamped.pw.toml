@@ -1,0 +1,18 @@
+filename = "AL's Zombies Revamped 1.7.1.zip"
+name = "AL's Zombies Revamped"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.8', '1.21.9', '1.21.10' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "AL's Zombies Revamped 1.7.1"
+
+[download]
+hash = '9e8559e4e65d854aa4e10280a3d2f484b4e9429e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7249033
+project-id = 884697

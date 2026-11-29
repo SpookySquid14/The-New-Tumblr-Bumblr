@@ -1,5 +1,9 @@
 [
   {"version":1},
+  {"ingredient":{"id":"iceandfire:dread_shard"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"iceandfire:dragonarmor_netherite_neck"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"iceandfire:dragonarmor_dragon_steel_lightning_tail"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"iceandfire:dragonarmor_silver_neck"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"ec_ad:sculk_bow","components":"{\"minecraft:enchantments\":{levels:{\"minecraft:infinity\":1,\"minecraft:piercing\":3,\"minecraft:power\":5,\"minecraft:punch\":4}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"ec_ad:sculk_toxin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"ec_ad:sculk_bow"},"type":"item_stack","bookmarkType":"INGREDIENT"},

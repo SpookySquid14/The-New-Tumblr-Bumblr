@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "apotheosis:progression/haven"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Learn about Affixes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Affix to This",
+  "description": "You've obtained a rather unique item. Indeed, you have obtained an affixed item.\nAffixes are an element from Apotheosis which §lgrant items unique abilities.§r These can come in a variety of forms, such as increased jump height or longer reach with tools. They can be found in chests, dropped by special mobs, or reforged in a Reforging Table.",
+  "icon": {
+    "item": "minecraft:oak_sapling"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

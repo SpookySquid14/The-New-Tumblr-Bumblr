@@ -1,0 +1,146 @@
+{
+    "weaponStyle": "STAFF",
+    "attributes": {
+        "hackersandslashers:critical_multiplier": 1.3
+    },
+    "parryParticle": "hackersandslashers:trail_parry",
+    "handling": {
+        "weight": 0.5,
+        "weapon_inertia_tilt": 2,
+        "hand_inertia_tilt": 0.1,
+        "momentum_speed": 0.5,
+        "sway_amplitude": 0.2,
+        "sway_speed": 1,
+        "crouch_drop": -2.0
+    },
+    "hitboxData": {
+        "hitboxStart": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "hitboxEnd": [
+            0.0,
+            1.2,
+            0.0
+        ],
+        "visuals": {
+            "trailStart": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "trailEnd": [
+                0.0,
+                1.2,
+                0.0
+            ]
+        }
+    },
+    "stances": {
+        "onIdle": {
+            "third_person": "hackersandslashers:hns_staff_idle",
+            "first_person": "hackersandslashers:hns_staff_idle_fp"
+        },
+        "onDash": "hackersandslashers:hns_one_handed_dash",
+        "onWalk": "hackersandslashers:hns_staff_walk",
+        "onSprint": "hackersandslashers:hns_staff_sprint",
+        "onParry": "hackersandslashers:hns_staff_parry",
+        "onBash": "hackersandslashers:bash",
+        "oneHanded": {},
+        "dualHanded": {},
+        "onRoll": "hackersandslashers:roll_front",
+        "twoHanded": {},
+        "mounted": {
+            "onIdle": "hackersandslashers:two_handed_mounted_idle",
+            "onWalk": "hackersandslashers:two_handed_mounted_walk",
+            "onSprint": "hackersandslashers:two_handed_mounted_sprint"
+        },
+        "onAirDash": "hackersandslashers:hns_one_handed_dash",
+        "onAirRoll": "hackersandslashers:roll_front"
+    },
+    "moveset": {
+        "hackersandslashers:hns_weapon_grapple_attack_event": {
+            "oneHanded": [],
+            "dualHanded": []
+        },
+        "hackersandslashers:hns_weapon_jump_attack_event": {
+            "oneHanded": [
+                {
+                    "attack": "hackersandslashers:hnsattack_one_handed_mace_slam",
+                    "damage_multiplier": 1.5,
+                    "haste": 1.0,
+                    "used_hand": "BOTH",
+                    "trailParticle": "hackersandslashers:trail_slash_pole",
+                    "sounds": {
+                        "swing": [
+                            {
+                                "sound": "hackersandslashers:staff_swing2",
+                                "pitch": 1.0,
+                                "volume": 1.0
+                            }
+                        ],
+                        "impact": [
+                            {
+                                "sound": "hackersandslashers:impact",
+                                "pitch": 1.0,
+                                "volume": 1.0
+                            }
+                        ]
+                    }
+                }
+            ],
+            "dualHanded": []
+        },
+        "hackersandslashers:hns_weapon_attack_event": {
+            "oneHanded": [
+                {
+                    "attack": "hackersandslashers:hnsattack_one_handed_trident_thrust",
+                    "damage_multiplier": "1",
+                    "haste": "1.25",
+                    "trailParticle": "hackersandslashers:trail_thrust",
+                    "onPowerAttack": {
+                        "energyCost": 2.0,
+                        "attack": "hackersandslashers:hnsattack_one_handed_trident_strong_thrust",
+                        "haste": "1.75",
+                        "trailParticle": "hackersandslashers:trail_thrust",
+                        "charge_animation": "hackersandslashers:charge_generic_oh",
+                        "used_hand": "RIGHT",
+                        "damage_multiplier": 2
+                    },
+                    "sounds": {
+                        "impact": [
+                            {
+                                "sound": "hackersandslashers:impact",
+                                "pitch": 1.0,
+                                "volume": 1.0
+                            }
+                        ]
+                    }
+                }
+            ],
+            "dualHanded": []
+        },
+        "hackersandslashers:hns_weapon_mounted_attack_event": {
+            "oneHanded": [
+                {
+                    "attack": "hackersandslashers:hnsattack_one_handed_mounted_leftswing",
+                    "damage_multiplier": "1.0",
+                    "haste": "0.8",
+                    "trailParticle": "hackersandslashers:trail_slash",
+                    "sounds": {
+                        "impact": [
+                            {
+                                "sound": "hackersandslashers:impact",
+                                "pitch": 1.0,
+                                "volume": 1.0
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    "handedness": "TWO_HANDED",
+    "itemCategory": "WEAPON"
+}

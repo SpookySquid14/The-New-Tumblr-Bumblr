@@ -1,0 +1,18 @@
+filename = "AL's 3D Totem 1.0.1.zip"
+name = "AL's 3D Totem"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "AL's 3D Totem 1.0.1"
+
+[download]
+hash = '37f0e756cbe706c3fb7b2da053eeed3dbc042ab7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7445365
+project-id = 1217290
