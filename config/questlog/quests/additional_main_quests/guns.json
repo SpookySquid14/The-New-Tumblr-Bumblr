@@ -1,0 +1,36 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:gunpowder"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#irons_artifice:guns",
+      "name": "Craft a Gun"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "irons_artifice:bullet",
+      "required_amount": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "You like guns?",
+  "description": "Guns. What is there not to love? Loud, flashy, and so so fun. Now, you've likely obtained some gunpowder, so let me, Professor Larch, tell you about §ifirearms§r.\nTo start, you will want blackpowder. Despite what I've said, it's not required to use gunpowder in crafting it. Some charcoal will do nicely, but adding in some gunpowder and redstone will net you much more than simple charcoal. Now, you'll want to combine that blackpowder with wood and iron, perhaps some mechanical components, and you'll have yourself a brand spanking new gun. Make sure to nab yourself some bullets as well.",
+  "icon": {
+    "item": "irons_artifice:blackpowder"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

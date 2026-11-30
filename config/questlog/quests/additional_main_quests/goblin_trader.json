@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "goblintraders:goblin_trader",
+      "range": 5
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Learn about The Goblin Trader"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Goblin Time",
+  "description": "Met the Goblin Trader, have you? Yes, this little fella can be found deep in the caves underground. I, Professor Larch, have interacted with him once or twice, and I must say, he is quite handy. Though his trades are random, you'll often see trades of raw materials to double their value, and most notably, scrolls to the nearest waystone. Quite handy when you're lost deep in the mines.",
+  "icon": {
+    "item": "minecraft:apple"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

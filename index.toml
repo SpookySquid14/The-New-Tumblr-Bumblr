@@ -526,7 +526,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "c36b31fe6c431feeb0d218439678758244bbc9a1fedb59a01512eba70590f1fe"
+hash = "ccd039a97b8efb4b8ea86fae3df91c0328b95d16069c9f7830482ecb219a4e3e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1770,7 +1770,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "94c69b74814a5c85156e141f3ee83b1e95b54d9e6410b796f3f4ff818a2d7be4"
+hash = "4d3bb5c896cd80d331c13c65fa891add8ad045c97c224914d9065ba4846b9a85"
 
 [[files]]
 file = "config/clickadv.json"
@@ -3333,6 +3333,10 @@ file = "config/forgeendertech/Biomes/minecraft$the_void.cfg"
 hash = "3f0c19e490d4740927f6009a8de040055005121c2f23de1862d1a5a7a06aa8fd"
 
 [[files]]
+file = "config/forgeendertech/Biomes/minecraft$warm_ocean.cfg"
+hash = "3da054b6dac57a1d0caf0334f22a0db685f6d68d2f32c916b87b69a9131642c8"
+
+[[files]]
 file = "config/forgeendertech/Biomes/minecraft$warped_forest.cfg"
 hash = "c07eb86a09474e7ac2eb2161996bd6217ebcd24606de22b786ed1364b3463fe8"
 
@@ -3661,6 +3665,10 @@ file = "config/forgeendertech/Biomes/terralith$lush_desert.cfg"
 hash = "74a3ee4eebbc0d5c3c127166e7c9539f67a49f843af5e039a3796f20e87881e9"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$moonlight_valley.cfg"
+hash = "03178ce45c69d5cd322596c429edf59fa5271330f99a3042bdfd643d6ae8c6e1"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$orchid_swamp.cfg"
 hash = "7ff4406be9ce4ab6d858c3b4fc0d42da66822d833adc652b1b49a20b546c0913"
 
@@ -3834,7 +3842,7 @@ hash = "8fed2f0bbc88257424baef632ab2dc69f0e9e50e8e0c735ce9e9706d66965463"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "d13005d419102f639b7873d09970cf81106dc44bcd52885e6f056e6ffbf4c125"
+hash = "7870515630c6def17c06679b3b6dfb4627c7b73c91a848ea32e272eece8843e4"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4350,7 +4358,7 @@ hash = "1b5e3107eb23eb9e7dfbad0825a7e0e21c984d074f370d0f6aa9b30683333831"
 
 [[files]]
 file = "config/jei/world/local/Affix Test/lookupHistory.json"
-hash = "ab7629c1c1d91407a8535caff980a93e9e44c7b6e68e03509d6c5679c0d66587"
+hash = "89c37ceb35812284116d6a34e2bef5f052d9e9fb8f47000ee42fba1ac2cc9f52"
 
 [[files]]
 file = "config/jei/world/local/Angel Echo Test/lookupHistory.json"
@@ -5386,7 +5394,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "9b31d3814979e9cef99110c109967b73f7f53668e7f95ddb3f513b823689ac4a"
+hash = "01a9f0ac961753080d187f065d0a9e449affe3eccaa0ec4e6524836bbef80ad3"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5741,6 +5749,18 @@ file = "config/questlog/quests/additional_main_quests/field_guide.json"
 hash = "bc3640ca277545b1c53143b040436fc283dd73c21da1d8b331945e0a10d9ee55"
 
 [[files]]
+file = "config/questlog/quests/additional_main_quests/gems.json"
+hash = "afe36349651b351005027bebb094b2090352cf335dd1f686d9da50d0d2435db6"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/goblin_trader.json"
+hash = "52cb9f359aeb57768e2c2d4701d548b20587155e8d8ea58dc5fc8efe0b05b7bc"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/guns.json"
+hash = "aeca83f8ac7bbc96c6460f3d95e320daf1eddfebd712fc7433d17596f4977feb"
+
+[[files]]
 file = "config/questlog/quests/additional_main_quests/holyhell_0.json"
 hash = "acead673765da78d4d09cc506552d4d4abaa9e950100c184f43aff204badc42f"
 
@@ -5759,6 +5779,10 @@ hash = "6a2f92d54c8b70a768abc34d17dbe46fa429192ea2619fd1e540f93b5ccbe71b"
 [[files]]
 file = "config/questlog/quests/additional_main_quests/limbo.json"
 hash = "cd8f6d38c1935762ab6a5315d77c448615fa633c7706441aefa4847c2ee19299"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/salvaging.json"
+hash = "a185895b8d1009c8714f6fafcb1e9b0df96eb514ea437b449f44d7bb01177e0e"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/world_tiers.json"

@@ -1,0 +1,35 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:gem"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:gem_dust",
+      "required_amount": 2
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:salvaging_table"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Shiny~",
+  "description": "You've gotten your hands on a real gem, haven't you? Like, literally, hahaha. Gems can be found in many places, and can be put slotted into any items with empty sockets, a special type of Affix.\nTo slot in a gem, combine the gem and the item with a socket in a smithing table. Hovering over the gem, you'll see what effects the gem will do in various types of items, such as armor, tools, and weapons.\nNow, gems can notably be crushed. Their dust will be a key crafting component in the future. To begin, you'll want to drop an anvil on any gem of your choosing. This will net you 1 bit of gem dust. For convenience and efficiency, I recommend you crush a second gem and use the dust to craft a §lSalvaging Table§r. This will let you not only break down gems into more dust than an anvil would net you, but affixed items as well, letting you obtain their rarity materials.",
+  "icon": {
+    "item": "apotheosis:gem"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

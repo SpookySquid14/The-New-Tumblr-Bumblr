@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:salvaging_table"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#apotheosis:rarity_materials",
+      "required_amount": 6,
+      "name": "Obtain Rarity Materials"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Core Components",
+  "description": "You've made yourself a salvaging table, have you? Excellent, now you can break down affixed items and gems to their rarity materials. Rarity materials are important to the progression of Apothic tools, armor, and weapons, so be sure to stock up.",
+  "icon": {
+    "item": "apotheosis:salvaging_table"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}
