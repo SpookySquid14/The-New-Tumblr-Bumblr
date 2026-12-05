@@ -1,0 +1,34 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:gem"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:gem_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:gem_cutting_table"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "24 Karrot Magic",
+  "description": "Now, you've crushed a gem, potentially gotten yourself a Salvaging Table to expedite the process. It's time that I, Professor Larch, tell you how to §limprove§r your gems. Yes, §lwith a Gem Cutting Table, you can combine gems and rarity materials to increase the strength of a gem.§r\nThe process is as simple as slotting your gem in the center of the gui, then placing an identical one at the top, some gem dust at the bottom left, and rarity materials on the bottom right. If you want to find out the exact amount required, check JEI (Default: R while hovering over an item) for more information.",
+  "icon": {
+    "item": "apotheosis:gem_cutting_table"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

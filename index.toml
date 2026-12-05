@@ -90,7 +90,7 @@ hash = "80be96650f8b70bf59239b891571012be341085fc9df2acae494af7a8f860eab"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "5a3febd891fbed6961403ad21b32ff89e7165fdb2c5e82c43d6d5fc2d99b7cc0"
+hash = "9be0f7a6bf4f62e3425c91c7ccff18292a68fb26b77b9357302003f3ee91bbae"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -526,7 +526,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "ccd039a97b8efb4b8ea86fae3df91c0328b95d16069c9f7830482ecb219a4e3e"
+hash = "bc44fdf3398f21eeb448fc5edc07e6144cdaf1c2f60936db47ed83e441fbf0f9"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1770,7 +1770,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "4d3bb5c896cd80d331c13c65fa891add8ad045c97c224914d9065ba4846b9a85"
+hash = "63b2cac1f1d82a8b05c4c909fc36ec4dea8a7c57b8ae02edb75f074c5c8291bf"
 
 [[files]]
 file = "config/clickadv.json"
@@ -3521,6 +3521,10 @@ file = "config/forgeendertech/Biomes/regions_unexplored$rocky_reef.cfg"
 hash = "535eed93dd2386be36a9de764fb2dfb6430e57a8f69b26bcc15510b89193407c"
 
 [[files]]
+file = "config/forgeendertech/Biomes/regions_unexplored$saguaro_desert.cfg"
+hash = "ffb16f02c24a410b32c236bed8950ac3ac62eb659e92c94b302db07066228b4e"
+
+[[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$scorching_caves.cfg"
 hash = "9003cf6435be1effc08c2ab54fdc1753b122eee67d8b249d3d41b08c30c9a50e"
 
@@ -3757,6 +3761,10 @@ file = "config/forgeendertech/Biomes/terralith$warm_river.cfg"
 hash = "9d35c425455ce91729cb54db1eecd30dd01e1e01f51029b381d953256c06745f"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$white_cliffs.cfg"
+hash = "dd40cfa1ff2190c7b9b83163d126c9a8c55066c04c41705cad5d6deef06f6cef"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$white_mesa.cfg"
 hash = "7b16bc9c82ad26c2427fb9de35f16a07da1a4efe110f5bae70560570449dd265"
 
@@ -3838,11 +3846,11 @@ hash = "258517f918104865c079e0db35426ff1021c666e985e4608a64ce2ad3130aa82"
 
 [[files]]
 file = "config/forgeendertech/cached.dat"
-hash = "8fed2f0bbc88257424baef632ab2dc69f0e9e50e8e0c735ce9e9706d66965463"
+hash = "e76d796f672cc6ea86ce4f378375326cfc77d9bc7b7c74df3fa9450a1529ddef"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "7870515630c6def17c06679b3b6dfb4627c7b73c91a848ea32e272eece8843e4"
+hash = "0829ee275574b4f1c5bc659f74f004cc48e5079b756a8ff8b76e588d30eea363"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4326,7 +4334,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "a847e8a36e78d791b3f59b9602350f7b2d02a1b976ad654d8d432e67191109bf"
+hash = "93d7edaa5894122069f65951a1f42cc01befa4b0f6612ee36ce44ff15ac7ec3f"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -4358,7 +4366,7 @@ hash = "1b5e3107eb23eb9e7dfbad0825a7e0e21c984d074f370d0f6aa9b30683333831"
 
 [[files]]
 file = "config/jei/world/local/Affix Test/lookupHistory.json"
-hash = "89c37ceb35812284116d6a34e2bef5f052d9e9fb8f47000ee42fba1ac2cc9f52"
+hash = "437b638bd73ee0b1233f341cc34dbb01a77f7d0408a7fa6e425d1be69630d24f"
 
 [[files]]
 file = "config/jei/world/local/Angel Echo Test/lookupHistory.json"
@@ -4574,7 +4582,7 @@ hash = "7d22c2da18a98bbca7093a82bad366fb7fcf4f1e44941de1d2d04a33d81fde1a"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/lookupHistory.json"
-hash = "16b573d2b46ec2559eeaa3aec5ad0aa2fed854b8b0fcb6e0e87ca3029d3523fb"
+hash = "bcabbbda5f42e3d43cc90f0e7fc7014290ce7c3e700eef2b46d90a3dbe526dea"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -4663,6 +4671,10 @@ hash = "d31b74f991ac9a10c04350206d8330ae3f24a49c4b363548faee20d44ff8b1ad"
 [[files]]
 file = "config/jei/world/local/Unified Test/lookupHistory.json"
 hash = "680ff352a625644ec14366899cca256306bfda18253aa5fc6fb72b9daad23af8"
+
+[[files]]
+file = "config/jei/world/local/Vampire Test/lookupHistory.json"
+hash = "ad4d68dfd1833906e94e4703e964fc402b27d5fdd471c65c0e4f4d8929704608"
 
 [[files]]
 file = "config/jei/world/local/Vampire food test/lookupHistory.json"
@@ -5394,7 +5406,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "01a9f0ac961753080d187f065d0a9e449affe3eccaa0ec4e6524836bbef80ad3"
+hash = "406e0c13edc559757d03f7903fa61c30d214fe4c7ebb504aba1c300283a5f72d"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5410,7 +5422,7 @@ hash = "8b0cc3d54025bbbf4a551a83d8b59147e788b2273c2fcf6ba825e4927ad5c35d"
 
 [[files]]
 file = "config/naturalist-server.toml"
-hash = "b0a11f9fa0636e2852345241f28d8992f19c00b6103979d0c87ec17fc8efce14"
+hash = "ffd35b59deac7b7dfe1eabba14bba692101dd184d31f62a23f85602fa1892d5b"
 
 [[files]]
 file = "config/naturescompass-client.toml"
@@ -5578,7 +5590,7 @@ hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
 
 [[files]]
 file = "config/packed_packs/preferences.properties"
-hash = "d14b035a112173a776530c926bf04d3789e89c20f0d2ad13d1efafd736483f37"
+hash = "6722c299cf6f555e1f19d4bde42e6bcf6c30e0e3b64e2802de1f61ce9c40da3b"
 
 [[files]]
 file = "config/packed_packs/profiles/datapacks/Tumblr Bumblr.profile.json"
@@ -5586,7 +5598,7 @@ hash = "dd988af7a2791e5485c225961ce82193a58d9c2a2f30e09741d90659080b4280"
 
 [[files]]
 file = "config/packed_packs/profiles/resourcepacks/Tumblr Bumblr.profile.json"
-hash = "d193b3b49a5682634e8e9ee18fafbd7a6edf7f4fe1ce7bb67f333456f65ed8c0"
+hash = "077a0647139c9925480f438ac625293ab2b3709d50f0b0e3b73b5e27b721cb82"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -5729,6 +5741,10 @@ file = "config/questlog/quests/additional_main_quests/affixes.json"
 hash = "ce2061b8144e8a1e6d5ced984d6ce40fe54f52954ff8f29dbfb24d021b69e9d0"
 
 [[files]]
+file = "config/questlog/quests/additional_main_quests/augmentation.json"
+hash = "b4172ac4a46361baa6d5b12c647c091f12910d6c7c86461a3e586e8c914940df"
+
+[[files]]
 file = "config/questlog/quests/additional_main_quests/cobblegen_galore.json"
 hash = "d0593e9c903c6848ab7674cf09a4171e910b0e8f45b281f54aaf1704c8e7f2bc"
 
@@ -5750,7 +5766,15 @@ hash = "bc3640ca277545b1c53143b040436fc283dd73c21da1d8b331945e0a10d9ee55"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/gems.json"
-hash = "afe36349651b351005027bebb094b2090352cf335dd1f686d9da50d0d2435db6"
+hash = "afe70e481d94abb5245fdd783adb0900edbf1f8009bc9ccf6fc7ea64b64088cb"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/gems_case.json"
+hash = "a892dec4c7977ace1ddbd7c84d7a51dc926b381a18ec6b9091fbab3fae26afea"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/gems_cutting.json"
+hash = "7cd27713ff7e831e0407109b722b4f503907a7ccbf5edea5f511af9171df4998"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/goblin_trader.json"
@@ -5781,8 +5805,16 @@ file = "config/questlog/quests/additional_main_quests/limbo.json"
 hash = "cd8f6d38c1935762ab6a5315d77c448615fa633c7706441aefa4847c2ee19299"
 
 [[files]]
+file = "config/questlog/quests/additional_main_quests/reforging_1.json"
+hash = "ab21643bf1a43a361f00e6d547cd62fc92dffb7c92ccc5ec024150ab35684c2a"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/reforging_2.json"
+hash = "96e13c7e0741705fa028f8717abc399aef8e2ea9308bbb131f48537660f7e250"
+
+[[files]]
 file = "config/questlog/quests/additional_main_quests/salvaging.json"
-hash = "a185895b8d1009c8714f6fafcb1e9b0df96eb514ea437b449f44d7bb01177e0e"
+hash = "51ab1ce937e5852d44ff04341478f1f8257e1ae2e481e28aa0ce85715298b24a"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/world_tiers.json"
@@ -6338,7 +6370,7 @@ hash = "369c592e60840458c012e93e35899ed09163c6844893c3866fe4c7c7d7166db6"
 
 [[files]]
 file = "config/questlog/quests/villages/thief.json"
-hash = "dc7c2ab56cb3740391166314cec2d0e416f9a8ab2581f337cca714ce6676c467"
+hash = "33478ddac4c005b2ce73a0376678d7f0512acb054b0b0b343325d7e0ec54c920"
 
 [[files]]
 file = "config/questlog/quests/villages/trading_post.json"
@@ -6978,7 +7010,7 @@ hash = "fd94db2ae0c2ad513a714f91986d82a978e64c56a2c469aee05e0b9dc3cf4909"
 
 [[files]]
 file = "config/werewolves-common.toml"
-hash = "160ecade5d7b31e6286f625b8e12518b958dc22c4625a71a4b2f5d6d92c59211"
+hash = "4771e58801941104326785c4fee456a180ecae7b0176982fa5e6269f6cf3cb77"
 
 [[files]]
 file = "config/werewolves-server.toml"
@@ -7218,7 +7250,7 @@ hash = "350e0ff604a6aff836e970da0de5857d261f835a6fbb6e5a168add778d55bf6c"
 
 [[files]]
 file = "kubejs/assets/fieldguide/lang/en_us.json"
-hash = "56f3dc1cc6c963920c13559886156f3247883b36d7b9b4eb994f1ff93b3e3287"
+hash = "02770cc274d2f0fc57e972e662b10ade2dd466a68daded8056d4b8bd3abb970a"
 
 [[files]]
 file = "kubejs/assets/ftbquests/lang/en_us.json"
@@ -9143,6 +9175,46 @@ hash = "9a3a0e060bec2783c60bb437a7f6b74ad0aa94a5a7d4d778978fa91f9a90ca4e"
 [[files]]
 file = "kubejs/data/tumblrbumblr/fieldguide/categories/sorted_monsters.json"
 hash = "d15fc5d0278e42c006248bf217afb28db0eca08feaae01f64e6cb4fe8dcac766"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/goblin_trader/common.json"
+hash = "662ea3de296035394e52451a275f2a58f2f1962380f24cb66f9e405468e466dd"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/goblin_trader/epic.json"
+hash = "1fb67ec512888d4cb305b382789fcf347fbe7821d304b785745d41420a6208d0"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/goblin_trader/legendary.json"
+hash = "1fb67ec512888d4cb305b382789fcf347fbe7821d304b785745d41420a6208d0"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/goblin_trader/rare.json"
+hash = "560fe439e92efeb2e515acdac6a5f801cd9321a14a41c02e7381b0be991309a7"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/goblin_trader/uncommon.json"
+hash = "1fb67ec512888d4cb305b382789fcf347fbe7821d304b785745d41420a6208d0"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/vein_goblin_trader/common.json"
+hash = "814708c3471eb0b88fc3ff8f5a895726baa66d8445373a96de239b9fe0d4bf36"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/vein_goblin_trader/epic.json"
+hash = "1fb67ec512888d4cb305b382789fcf347fbe7821d304b785745d41420a6208d0"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/vein_goblin_trader/legendary.json"
+hash = "1fb67ec512888d4cb305b382789fcf347fbe7821d304b785745d41420a6208d0"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/vein_goblin_trader/rare.json"
+hash = "1fb67ec512888d4cb305b382789fcf347fbe7821d304b785745d41420a6208d0"
+
+[[files]]
+file = "kubejs/data/tumblrbumblr/goblin_trades/vein_goblin_trader/uncommon.json"
+hash = "1fb67ec512888d4cb305b382789fcf347fbe7821d304b785745d41420a6208d0"
 
 [[files]]
 file = "kubejs/server_scripts/gameplay/curios_slots.js"
@@ -11423,6 +11495,206 @@ file = "resourcepacks/AL-s-Warden-Revamped.zip"
 hash = "903a97322fb62fc160d9a5786b272793630144431bd8098b6c3bbf22e5584fd3"
 
 [[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/chainmail_boots.png"
+hash = "4463b307e1c82f0ad3084a85bb3c19839dccf49ffc21cc72a7985d6bd9a03380"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/chainmail_chestplate.png"
+hash = "e3d99e399aa2273938a116a61a0ec0e7957d0ec839b4dd554aa0b6e2f03edcc2"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/chainmail_helmet.png"
+hash = "f4adaebf0eb991718492181e5f7dc7ede854e9a8d62b5cf16f944f83a2bf62e5"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/chainmail_leggings.png"
+hash = "6106a9e1fb84a79a62b121d86c866c96cba6880bff1314569c2748993986cf3b"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/copper_boots.png"
+hash = "0d698d382b3c5c7f21d1d8d5f8ee2d6180c7bc05158cdb7ba27b072126eec636"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/copper_chestplate.png"
+hash = "e78b03864768c82ada68f87067d64b35ccd02dc898805840e9776f0ebc2094b5"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/copper_helmet.png"
+hash = "ce020d6e983772c1d6ada0dc1022a75a30cd9b1b8fb4a9f0499ce6bf37729287"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/copper_leggings.png"
+hash = "260645481e3532bf256b6cb2c03ede665672c8da0c395d0d475fcab3cd11880a"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/diamond_boots.png"
+hash = "69fefa302abd1a6b455ddec3554033cf08f1a82a9a2181b7042f0ef9c2bb8c5a"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/diamond_chestplate.png"
+hash = "967060c04a9b5d4aec96c2afcafac64140cc0b399b21b93c6256227dc9d6ba79"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/diamond_helmet.png"
+hash = "93acd946120401e9b1a672b5b2e286c2d73212c019e8ff69b4fd832ced766777"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/diamond_leggings.png"
+hash = "ebedb23cd087b5c5afa529c1a5d77df6dd89cf200aad947443c88ebd4b4cbb1b"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/golden_boots.png"
+hash = "805bbb6d9769a5c5962e4f05f57135d91418e629b427dcc32073684f00712350"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/golden_chestplate.png"
+hash = "0989f22f25a0fc2ebf21c55fa26e09a1c9bb0b8039dc993864b788d404d2ad3c"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/golden_helmet.png"
+hash = "1ccd3aaa36dbb21e4f471966d540f5d573cec97375cbeceaa1a670a9786e5aeb"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/golden_leggings.png"
+hash = "819b71ef9e655cdbaf99a963c71d97d1d6c989b74aab7f3efeec95314551a409"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/iron_boots.png"
+hash = "092dda23738efd7ac1c07fa25408326113fb0d25ba51ab409eb259053240f425"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/iron_chestplate.png"
+hash = "4f17dd781e7990ababc145d7749b3fd25dbee840bd948dca6a9c01b841bb6954"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/iron_helmet.png"
+hash = "04996fdb9e53ccfa946c8fb840f50a9eac39bc39e1ec75e524fbbf813c00f611"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/iron_leggings.png"
+hash = "d11dd293c368e91b9f9fb888449d665c9882fe4837e65e75417a9526a51addfe"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/leather_boots.png"
+hash = "07532cb30e92c0233fdcbfa2f12e5b962e8b03f51c551a470c8a73a9059350ef"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/leather_boots_overlay.png"
+hash = "e21c515a3bcb2b4d31818518cc4a45e004674239c36c04cfe1620d60da3d6b86"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/leather_chestplate.png"
+hash = "250864686470fa649637984cb3d36d8b333c920d6ee64383f87feaa3784a9891"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/leather_helmet.png"
+hash = "01d560cdf69ba9777ddc9e96b90520f9e8356a15206151dcd1ce6a89b1efcb4d"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/leather_helmet_overlay.png"
+hash = "704229164c8d7bf5f76da100bdcb8fbe3b6f1d814959f7542810d2ffc43cca83"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/leather_leggings.png"
+hash = "66f9f2afc398c38071d5f58bc24b069c4459fa3e87789bc108c5cab2406db47c"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/leather_leggings_overlay.png"
+hash = "2dae6015cb1f7c6111f6aeae3b55f4e7dd971d1e9df4adcf7e3285a970627106"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/netherite_boots.png"
+hash = "32011108a9e4bd14b8810c44ae9e0114fcad7274dfbd97b6f461bcb8c028b490"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/netherite_chestplate.png"
+hash = "639713f7d9424f9d33055e3cdfbf3ca1b636b6125b803b381b9ec8483e73b7cc"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/netherite_helmet.png"
+hash = "25fea642d7451631c5f3223f940753d1ea3501368ee6b9987f5b40e03db101e4"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/netherite_leggings.png"
+hash = "72f2c90cac8ee30b994d56f8f4a5ac855f64a31e22ab3ca6d69cfe725ac3c154"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/item/turtle_helmet.png"
+hash = "0e178a0c477e486bbca03a202d2c0e14ce8c3881cecc7626c73fda2d3d92d902"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/chainmail_layer_1.png"
+hash = "557f03f1298b57a0b27d0b011d18654d7d62b001f485b5c9557bf8c2693a26b0"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/chainmail_layer_2.png"
+hash = "79fabcebe5c752cf1e827d382ac01989bde50d990de0f3e92959296098f73a26"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/copper_layer_1.png"
+hash = "961795a2b8aef4f09d2b42cfc7bb4be28acf9ff5288b016e95373fe6d195f396"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/copper_layer_2.png"
+hash = "edc13b9e69a0f05a42aa645300a8b379db07a9aa734b24108d63d672ece72aa1"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/diamond_layer_1.png"
+hash = "b3a85d519d180011f7d5ff216cf59fb4108236884d73402de943ba7b524de224"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/diamond_layer_2.png"
+hash = "e95bf40f5e832681878234b3f5745c4c1cdc70a9f38a75b3b47b886beecbe14a"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/gold_layer_1.png"
+hash = "e637e380147d30902aa9dac3bc134ff0a9d21721375215183bc3c35092d9d903"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/gold_layer_2.png"
+hash = "48b6dabdc6ce09a5980b63b21743302c859cdcc1f86cea8bfe7dc2cb54ad70ef"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/iron_layer_1.png"
+hash = "f8ad0267b5bc3bc3eb89a6da2a122f69808d87b7faa36f7726913f24b4ac409c"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/iron_layer_2.png"
+hash = "175f81daf0209478683fb9c9fce718f98bc799bee0e6f0809886be535c1f7e14"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/leather_layer_1.png"
+hash = "1b1ea7f6ecd96bea0856bc446a7f3c4ecd75deafe9be15973de9c3482d00e67c"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/leather_layer_1_overlay.png"
+hash = "4c8e9fdda17bd948eefbf399195b5f3622f8ee498301f6e31f974179b17351ab"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/leather_layer_2.png"
+hash = "fa8bba947d75d95fb0643e8244d920515dc835e766de29ed2363b30cf694e533"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/leather_layer_2_overlay.png"
+hash = "898aa33e1dc0baea45802ab03977acc3a7e60d1f2c28d7cdf204a091dec0d9c7"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/netherite_layer_1.png"
+hash = "241a6093bf70f72e089475a4a8d8e12dc0e109c7d0e7e73286dc32ed2f197e5a"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/netherite_layer_2.png"
+hash = "7bcd984b9cbf5f7e620f56828e95e6f75142759ea1bc35d5679f2622d38e8d4f"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/assets/minecraft/textures/models/armor/turtle_layer_1.png"
+hash = "10db2519cfdfb9e151e91bca9632610bd6dd1941a6b63eb2aa76c4e346672194"
+
+[[files]]
+file = "resourcepacks/Al's Armory Backport/pack.mcmeta"
+hash = "0617eecb89a6354136411dec40ffcb50756edb0f5aa96723bcf246eb243e968b"
+
+[[files]]
 file = "resourcepacks/Better Fitting XP Mana Bar for Iron's Spells 'n Spellbooks.zip"
 hash = "a73bcf7ec24494c1dc20ed612c22d0739b08923325d74d2c664b0fb200b28f7a"
 
@@ -11825,6 +12097,558 @@ hash = "b991537dd86f7dee818d8d059b8beb21d17d606ae797865e0c71b8cc9918c1de"
 [[files]]
 file = "resourcepacks/Stay True 1.21.5.zip"
 hash = "c61397d8e9d1f15e069f718c0bd61c5c347be1f3e18603ea576dccb570302c82"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/chorus_fence_post.json"
+hash = "aed23dd64ef52ed633cfbb8ddc1c91bb66ad3fd5193372f35186f3de5eb4ac1d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/corrupted_chorus_fence_post.json"
+hash = "2897f7df0fa2e2295b958aa476f2344d57458afd65c8b74b8eec8f637a618b1c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/haunted_fence_post.json"
+hash = "da9f277453b69e78c2cae37633d2e7182713e943380fdb93fd71a7fbb1de75a8"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/marsh_fence_post.json"
+hash = "6f178122da49004b1b44dfb1ca5f591d62b6cffd95eb23929bbf16c8276c6580"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/pine_fence_post.json"
+hash = "3cf9de434894efa1048835e94edb23458b124f57e8d891614bd8b66838d710ef"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/rotten_fence_post.json"
+hash = "52d8302415b0350c2bc8b7682d5c6feb0bace1e2807512fee0192c9408df7d5c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/steep_fence_post.json"
+hash = "fb3b17af9c3e3f17cd2e5e3ddf53b96910fda0ed8b19fc14dea92c1371932327"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/weathered_dark_oak_fence_post.json"
+hash = "20295f1362ac7fe5224970f6ed4c5dab1fe702c33b88c5413d4726c0ab254412"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/weathered_oak_fence_post.json"
+hash = "248438e1cfaf625ffa581f5a1352c2b252ecc81c45718c6ab0bfb3266d4fbada"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/models/block/windswept_fence_post.json"
+hash = "d4ffebe56ad93bcb7344a59c9b06dd744660e26ddb8f78156a2938df21839d91"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/blooming_chorus_wood.png"
+hash = "9f21eb2c21a29593152cc53f14c58d365a2d56e8bdedc1db0a534219475c04b1"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/blossoming_chorus_wood.png"
+hash = "1b52911a8f9574b8d0c56e37b69eee85073dda8765b49033ae55e24c8245f604"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/chorus_fence.png"
+hash = "514cf00fd14346f550a9733ccb6ee92ba2a812fe6f187181cc1d2f7ce7e845e3"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/chorus_log.png"
+hash = "f16c4afc4110693d9cd8494d597e72896344605454b35d25710e718152ad1465"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/corrupt_chorus_fence.png"
+hash = "50e12a8cb1b3d4834f7dc756ece7ac05c76c51bbe9974fdaa32e5f8b60456229"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/corrupt_chorus_log.png"
+hash = "861d4d0fec25415691ebf1e37f82ff9fd91ca3a8ac29694895965c3458d74ede"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/haunted_fence.png"
+hash = "cce966c15fbd5bf11dd89e5fe49566cea2f9384d6cbf619b2f10ebd4ccfc5794"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/haunted_log.png"
+hash = "b1079b4ed125f71c17adcf2294fe32aa8b030281c46a37b3b7c8417b4b21856a"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/marsh_fence.png"
+hash = "0d5dfde000ffa2a76ed262150d9771aa29ac9040a2e28962e06dfb932a7939e0"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/marsh_log.png"
+hash = "f7a7dbadec8d0b9d4ca36553a0290354262b57f84d83c4cda9edc01da832b10b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/pine_fence.png"
+hash = "e19b610ebe266fb3944f32d2600e9ec7118151d9a1e406d35261271e6d3225ee"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/pine_log.png"
+hash = "2f4b1313cd9512601dec246f75c4ac4fa58555579156d55dc0a5449d89d8dbee"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/rotten_fence.png"
+hash = "7d8dc5f931893eeff728bf578ab00d528bc29177ab85928a9e06ddc3a4004a71"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/rotten_log.png"
+hash = "fb99b03de61544c1ce22466d6a027db3dd7169603a56dc2c4b2b1d1a841ecc28"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/steep_fence.png"
+hash = "76129f80312b7b937dc793da8a7057272740090cabd1bc78e2f36a2fc3e85109"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/steep_log.png"
+hash = "2056357b2e593159c4b87de5514129e2f7c62a08c46a87d4d1c35d0cc2106e92"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/stripped_haunted_log.png"
+hash = "64ec33995119746d149f8b43e7c0690202f10a2f4fa203cf05e5a2ff5e1e8e00"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/stripped_marsh_log.png"
+hash = "432111cc6fd59254522c583d729306e8b1a2750bde790cef1f1fa4806a16f38b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/stripped_pine_log.png"
+hash = "f52e6b46741c6e9ed9fd0850dbd86e15be2920d1042a28f0c0a651df735fa9e0"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/stripped_rotten_log.png"
+hash = "c51e4fa187b62dc37d3354015f2f78bab9f60d5ac0b465942755cf50eb7ed0f6"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/stripped_windswept_log.png"
+hash = "dfe5242770c5f465fb13dd094506ac3e4787fe634d9dac687599395b5f5adb5c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/studded_steep_log.png"
+hash = "1bde4b2664453632a1d67c911090701768ef672ab835d1906d11c403ea9c1034"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/weathered_dark_oak_fence.png"
+hash = "33a171f37b2d0e0496c41d2e1be69f7d2ca434dd050463897aef3db5121e7c74"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/weathered_oak_fence.png"
+hash = "224dd1e7fc44537abbc57ff1df9ff4710f083fdfcf23c4608bb7e5a7b0bdf725"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/windswept_fence.png"
+hash = "59529f764dc8cc6a785d4d91d5d30e022eacaa4e3e461e4b19fb348ca8da4282"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/goety/textures/block/windswept_log.png"
+hash = "70004965f915a3f319ad05b3af94e942ed5f17bbfdfde7415891fe2b92316a8e"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/acacia.png"
+hash = "b11c92ef9ebcabf7cfd9d09651bf402a71734bb7886442d68fd5e8ebab8800cb"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/birch.png"
+hash = "555166996434cecbc0dd337f912721fe9201fa53c879f4459a586229d30bc5be"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/dark_oak.png"
+hash = "220b5875c412e99f75954ecbd0e7b7f43dc3fa355c07daa73af8462d3197e343"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/exist/acacia_log.png"
+hash = "b9da249c7c51391f99d515521f1604dabbcca2ceb40b4c346823ef511a97af8b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/exist/birch_log.png"
+hash = "e3f74ac70a4cb1bdcce6876983f092133874acf7737f17ccae5b8280f9e17575"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/exist/dark_oak_log.png"
+hash = "f33cbc5e0db04991738197d82d399b32523c816493c76cb7c2cc81460940d04f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/exist/jungle_log.png"
+hash = "c0449e039ae59711021eb02222d6edda22bf3fd655a51d8e9119af259222acea"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/exist/mangrove_log.png"
+hash = "b68cced46428868a0735b5bc3f78a494313cdc64b88c9ab3b7e9c5a5ebdc1576"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/exist/oak_log.png"
+hash = "c4cd96004d4808cc50345c167e414cbdaf8043d8847f4259c7643530cd365a41"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/exist/spruce_log.png"
+hash = "80a5e8d415b39f4b5b171d15aa48cd9fbb86a7459db7780383ca62f2b0b0640f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/jungle.png"
+hash = "c3759790fd93ee6e5e61f6ad9ebb37743c07a669d9efe8a8cd0e83f64948d178"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/mangrove.png"
+hash = "bda0eca154bd39f6cd1e8a24a3759a0188a2ca1fb47feaaaa5bb4d7ff49182f6"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/oak.png"
+hash = "5a3d3e771c148de732030fe332cb4ec4ae9fc94fea1adcf60eb7ae8b491dd00e"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/primal/textures/block/hollow_log/spruce.png"
+hash = "269e3a0557d284704ee04aafcfadd61cb9cf4ec57d063f4ab63a25d6c8a8e2c9"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/baobab_fence_post.json"
+hash = "f06e35bc14ea1096ecd27cb5057e851ccdaeb860a258d3f05b2f795cfec1e252"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/blackwood_fence_post.json"
+hash = "e25a0bbf83f4461e6d1d10df4ec73830414cf4b2778bde8b9d0f478bf195f82f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/brimwood_fence_post.json"
+hash = "5831646e96e3610653b937b3590b99e484a446e9b986d32b0de9b6e7db89ff3f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/cobalt_fence_post.json"
+hash = "218f926c5f40b3205d77459b3b9f426ce566003e61b551eafeaad0e0cc9b42ec"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/cypress_fence_post.json"
+hash = "2dd5537c435ab3e2848fe0bb07ef5f8d996dfd5457c1770de59cbd80efd10645"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/dead_fence_post.json"
+hash = "388b941062074616415d09fdfbafa863a396f45a945bc8e639181c39e269d699"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/eucalyptus_fence_post.json"
+hash = "bcef73b2fae774df44f8c7e4f2a83a414b58fcb13ad82728cff0aa0a3b5a6f82"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/joshua_fence_post.json"
+hash = "886dbbc6b6d49b4d552c20c08184d74cd637fde601d7131b66a80bbe3bdfd1fa"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/kapok_fence_post.json"
+hash = "ed2f1f022daeee4eb3bd785371f7df954c149476df532d2c4657460109d652bd"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/larch_fence_post.json"
+hash = "237489974fab51094f18dc94364cb044c87bdab733d229d228596513e4ff43c6"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/magnolia_fence_post.json"
+hash = "4e4b731df90afbba3f2eb6e24dedb21cb003a9dc1e1c391e92ff7a5e190ee3ec"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/maple_fence_post.json"
+hash = "f61ea62486bb9b3aab4138e4b11345bdc28d297b451b0b99622d62741dee1864"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/palm_fence_post.json"
+hash = "b66c6b1f83027e2e49c5e8abd72b74e7dfa4b25f02ca87e2eaa291420d78cdac"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/pine_fence_post.json"
+hash = "56605e8910d04b7c408eea9873978342fd1cfb0d28c2f9a4dcd10be4e11d2916"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/redwood_fence_post.json"
+hash = "8323f06a4b34f44c5494e95760dfb7b389b9953f6b8eca016aa6a480bd371c94"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/socotra_fence_post.json"
+hash = "02968fea1221a1ac4c3f1775172b5ab4f45b03359b8887014bb2f33cdf9359a5"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/willow_fence_post.json"
+hash = "1d23a07cf2941a9e9f1859352fc42b15f7dc92f66914d6ee90da43bb2290a79b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/models/block/wisteria_fence_post.json"
+hash = "510a8ee9e0d758b764d86a74ba7284bed30187556f2411362fa9211e7e3cfbaf"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/ashen_log.png"
+hash = "afc60e96ba3d99aa509d39fc5ebd5cd8218295684d579736254f05e42093cdc7"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/baobab_fence.png"
+hash = "6d663820085de8cad222055bfd31079984369e5c2302de1a4cb39451c2bc12cd"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/baobab_log.png"
+hash = "92eedf96eea371fde99624dde3b7b388675f6b465b3aa3e5470586fdd19ead42"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/blackwood_fence.png"
+hash = "e5faa988e1deafbc7f6310ad4f470b4fdb8ed87c81fbe51900b0bd7ce09d0bc1"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/blackwood_log.png"
+hash = "5c67c87f5be598f7a786bb3f9c9f7e69130d8f796b2fd6a4e0192b6d7d65ed0a"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/brimwood_fence.png"
+hash = "a1f932bd2118d7f09c2e376320d337fc7d1616011790e5f54c4d624b78a5350c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/brimwood_fence.png.mcmeta"
+hash = "c89e4ebe0147fcd5e23c83c612ebf6ed321a15e37c60b86837e99b938d29db3f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/brimwood_log.png"
+hash = "a8a9584b1d3db32c1b4469badaacd89e8e8b52c5abaf021674b268791f8a242e"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/brimwood_log_magma.png"
+hash = "9cd352d26a7b78fb41e2615e416caab4b71491011e26a7deedf67bb4d5bf4f3b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/brimwood_log_magma.png.mcmeta"
+hash = "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/brimwood_log_transition.png"
+hash = "2e4a74e489534a7ceb348e8e7cf3b812f7e64023774a61e1dcb450b330b40553"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/brimwood_log_transition.png.mcmeta"
+hash = "eff55807164fe4f0db2f60ab8a75f03b75489abb0a3c89598e84a65db429ddb3"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/cobalt_fence.png"
+hash = "793fdf3ad73919c216c7cbfdbe04bbbede3561b9cd231ab106053db346e131fc"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/cobalt_log.png"
+hash = "66c5dfa9ac5dcbae4893f0073a532541c9771c9f69052558950389ebabeffd7a"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/cypress_fence.png"
+hash = "3aafd90f6b02975c3560f024f01116104449aab16786af60d78af144ea98ee33"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/cypress_log.png"
+hash = "0d2e7e22ece3778c0dcef01991cde2d113d94d61b0a02be97f9f69bd44d4262f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/dead_fence.png"
+hash = "b173dc4be4a6a47d22a3e7fbc6496be31a018dc2d4cc08d8223dd9b2f65f3692"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/dead_log.png"
+hash = "8b2c7456fb26a3abe72b75b8673f8a34712ea94b814636c240335573872abfe4"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/eucalyptus_fence.png"
+hash = "78cf8da98b29fce2601d893dbfe4696efc91e1b1db31975b0179e7a560d965aa"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/eucalyptus_log.png"
+hash = "6574db5b3088444258bd3049e76bc19917e72271e0ca1a9fe7fdb1f98760e216"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/eucalyptus_log_branch.png"
+hash = "3341324c3c8c472f368dce9b0383ef6ae10b62edb659d38543d0ac76b74d6fc5"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/eucalyptus_log_overlay.png"
+hash = "82b5f2cec035ac134a8d6c767849067c8a0b330fcd1eded20b84beeea3672e81"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/joshua_fence.png"
+hash = "d556f367f40361253aa4689761190431705c88d5b500f5902dd55e7814b8adda"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/joshua_log.png"
+hash = "3fbcad7b1bfd0706290a639cc49bc6e8fecbafb6cdaaa01b5964bb640e028d47"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/kapok_fence.png"
+hash = "42eba5d54f66e98157a7a75b930e72069b890d7ef05fa75293a0435772029d75"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/kapok_log.png"
+hash = "b0d2bcfb90b5c450ce1d23b66499e6c0a6610305811d6230697bf60982effacb"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/larch_fence.png"
+hash = "6841eb0367f7d99a1594893a23a4c96db2ad5ba7d3aa0ba454403aab521cf9cd"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/larch_log.png"
+hash = "5ec8f8d24e69083bb567df567c5de373c51ff9db921fa84cae24d4befe7fe132"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/magnolia_fence.png"
+hash = "1ce3aed4bf7ae11887c1b1733fc28f72c7a33955e2baef0ea4a4dffb6d735bbb"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/magnolia_log.png"
+hash = "c245cafd889c57fbc6520e08be2c334efbf7c1dcf8ab0903da88d0c4748b1613"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/maple_fence.png"
+hash = "486e2f19d92409ab956cd6989551e7089b83cc508902c1bc263a9d7ec0ec2ba6"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/maple_log.png"
+hash = "645c7f14c44de9790f3af376e0c831d155091ef1aeb3995a0d5bc541aa949aca"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/palm_fence.png"
+hash = "edaf3d842308b302971bce2eb6f78f16f8793af8f0aa84df45b2aa180323a78b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/palm_log.png"
+hash = "b2b0b144da11e824e6923df3ad3aa0cfd436ed53bc19e975e4914054015bfb07"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/pine_fence.png"
+hash = "85b42eb5e6ff2686145e970ad4dcd52773e9f7f8a07630389b7dce6443707ab3"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/pine_log.png"
+hash = "f8a3e8ad24a68b52779d31f168c87c3f96face8e41d44914ac1a57a2eed4cebe"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/pine_log_transition.png"
+hash = "4c7c1a485680afbdb915f9d37b88360546cbd803d5197fc0fe64647f6ecd05ef"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/redwood_fence.png"
+hash = "5b04a8d52276bd8399160384521d389af622fb1c77f9f4bd172408edee52b696"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/redwood_log.png"
+hash = "e6c526e9d18fb0e5332e36912560afa3c224254a538ff809096f0cf99348aafe"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/redwood_log_1.png"
+hash = "7495a375a0ea90ac84aedccac45b06f7ee88de455554e5cb1a0936cbef28a741"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/redwood_log_2.png"
+hash = "3ee643b8a0a404e2e1b0cd5cbabba71c15d6163cc72561a68f74e2b0976df37f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/redwood_log_3.png"
+hash = "f4c94d616ed93a4cca73de5161d98196f520141abc5bf14c06c1490b8d44152d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/redwood_log_4.png"
+hash = "c08dc9a89ebfe8a6e94aa1267a665ff8158342ab539f1bd3e2eea04912594cb3"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/silver_birch_log.png"
+hash = "7701881a550ef0f53db74931f62bba35f60cd1d7f24d37a5891037b29dd3bffc"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/silver_birch_log_base.png"
+hash = "68a4965a661b03cdbf39eb06544d7d83101e1907a8fbcf838fb1cbe57ba74422"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/socotra_fence.png"
+hash = "bf434c69054337e8734402a12603f26b14b208ff0f9524c14afbbcd755b74af7"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/socotra_log.png"
+hash = "c5664374a11645b465943d814f74eb236dc9e00b4d4bb1cb20ff2bb5a9de1953"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_baobab_log.png"
+hash = "fa3f01fac49b4b140b9d40dd092e77fc7acfaae11cd6d3f8589a02252dedf56b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_blackwood_log.png"
+hash = "84e0613e24dbd9197c862bc09f28be378e135f27a03909273287a1eb86c93336"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_brimwood_log.png"
+hash = "122aed487747cd24eee2fcf4d7dbe81adf3537fe71eadceb8f11da8a010bd01f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_cobalt_log.png"
+hash = "d279ee4b321e5c1d60a44a9d2b928998600e8fe3c7ee709d61b35fb8093e268b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_cypress_log.png"
+hash = "b25a10383c6794c5401489ccbb408aa9aac13f36499bbee4cf8af5b611f0749a"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_dead_log.png"
+hash = "38485a8aba9bc001aa09e5375d76ab994ef79ba3015dcea9b87515ef52beb68f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_eucalyptus_log.png"
+hash = "761adf10d737ebc78423b91e0440606cec2aba5136a42d33e6183a2603b4cb28"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_joshua_log.png"
+hash = "d70078dc9a1607766159a9638839907d14aead1ea06fa5c5918a7c290df08b93"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_kapok_log.png"
+hash = "01a61b73faac57ae1c6286f9eef829bd42225c842f696f9e0126d7a99b0b9566"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_larch_log.png"
+hash = "678cd953773040de179b6469b6257859a5b7b2218a6351eb338b31c51434d36d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_magnolia_log.png"
+hash = "71c86b637f23872a1602e5d3e0072756ff7a199eb5791b04113bf01ccd2f9f27"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_maple_log.png"
+hash = "ecf4f5b0ab45a25a86c3f1ae27c98e3c8195d5ba763b7f67743d1463d29ab2dc"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_palm_log.png"
+hash = "b4f7f2d17e2a926f4690b42435b378c8920c9fed07278b90e58ab2ae70d0a215"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_pine_log.png"
+hash = "dc8cad2dc37058b773a5b50e138e7fe8f587c2ef5ee73b24615500f6d177e290"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_redwood_log.png"
+hash = "830dd5ed0d7e6ad438b3343054ebb7a74a112d31f44d4ad55bb888de4688d899"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_socotra_log.png"
+hash = "ad7d112477f44c0a117a9b52e5dc51ed17de9df0e790eab56edc1c40227ce0bd"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_willow_log.png"
+hash = "7b896e27f565c748b28acc0bee21a3361dbc3dbd4d422d5cce8979053cadb4cb"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/stripped_wisteria_log.png"
+hash = "774b1aa92269f4b2ff12cd8b8c3f9f1adc1937dee75741de32f9bf09d6324271"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/willow_fence.png"
+hash = "62da0642f8ed68cf04b05bf017a75ab266b354de214b03ae30fbc5f0631a4807"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/willow_log.png"
+hash = "b5cc13c284238d19ef8c297c3afedf70f30d5f14fcdacd815265c6040605cdca"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/wisteria_fence.png"
+hash = "b14815d80242011b07b7c3a909e2d74a425026877e31e555f0572c4c0483988f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/wisteria_log.png"
+hash = "4245a174184daf15ac4f7e87ba790fdb5e0a77e1d6a9d9b114ec1d316d078f50"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/pack.mcmeta"
+hash = "f12798614c42194082580249a04cb30c7f6776b1ff6261ee13685908c5f8fc7a"
 
 [[files]]
 file = "resourcepacks/True Dovah.zip"

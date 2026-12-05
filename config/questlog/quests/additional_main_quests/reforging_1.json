@@ -1,0 +1,36 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:obsidian",
+      "required_amount": 1
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:simple_reforging_table"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:sigil_of_rebirth",
+      "required_amount": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Reforged",
+  "description": "By now you have no doubt come across many affixed items in your travels, and I'm sure you've gathered quite the collection of rarity materials, too. It's about time I, Professor Larch, tell you how to §lreforge items§r.\nReforging is a special process where by putting in §lan item, rarity materials, and Sigils of Rebirth—a unique fuel item for reforging—§ryou can affix any item of your choosing, or even reroll affixes on existing items, changing their rarity or just getting different abilities. When you do this process, you'll be given three options, each more expensive than the last, but do not worry, just choose what you believe is best.\nReforging tables have 2 tiers. You've likely not been to the Nether yet, so a §lSimple Reforging Table§r is all you can make, but it is plenty for now.",
+  "icon": {
+    "item": "apotheosis:simple_reforging_table"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}
