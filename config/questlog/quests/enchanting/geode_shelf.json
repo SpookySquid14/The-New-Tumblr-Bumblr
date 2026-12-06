@@ -1,0 +1,53 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:hellshelf",
+          "required_amount": 15
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:seashelf",
+          "required_amount": 15
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:geode_shelf",
+          "required_amount": 1
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 200
+          }
+      ]
+    }
+  ],
+  "title": "Stable (Not For Horses)",
+  "description": "You've done well to make it this far. Now, before continuing the grow of power, let us take a step back. Do you recall when I mentioned earlier that negative Quanta could be negated? §lWell, this is where the Geode-Encased Bookshelf of Stability comes in.§r By first infusing a block of Amethyst to create Budding Amethyst, you can combine a bookshelf with the amethyst and some calcite to create this fantastic shelf. It not only lowers Quanta, but stabilizes it as well, making it so Quata's randomness can only be positive in its results. This is very helpful, of course.",
+  "icon": {
+    "item": "apothic_enchanting:geode_shelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

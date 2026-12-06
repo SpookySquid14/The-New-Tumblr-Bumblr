@@ -1,0 +1,6 @@
+{
+    "parent": "block/fence_post",
+    "textures": {
+        "texture": "goety:block/weathered_dark_oak_fence"
+    }
+}

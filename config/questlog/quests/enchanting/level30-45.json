@@ -1,0 +1,52 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:enchant_item",
+      "required_amount": 1
+    }  
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:hellshelf",
+          "required_amount": 5
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:seashelf",
+          "required_amount": 5
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 6
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 100
+          }
+      ]
+    }
+  ],
+  "title": "Levels 30 to 45",
+  "description": "You doing good so far? Well, it's time to crank up the heat. Literally, because we're going to The Nether. You'll notice that regular bookshelves mention a max Eterna of 30. This means you won't be able to get any levels higher than 30 using them. To break past this limit, a §lHellshelf§r is one of the two options you have. But I understand, perhaps you aren't ready to venture forth into the Nether. If that's the case, you can always go into the oceans and §lcraft a Seashelf.§r\nI do recommend both, however, as there are some later shelves that require one or the other",
+  "icon": {
+    "item": "apothic_enchanting:hellshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

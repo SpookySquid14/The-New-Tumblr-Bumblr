@@ -1,0 +1,52 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+      {
+        "type": "questlog:item_obtain",
+        "item": "minecraft:enchanting_table"
+      },
+      {
+        "type": "questlog:item_obtain",
+        "item": "apothic_enchanting:apothic_enchanting_table"
+      }
+      ]
+    } 
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:enchant_item",
+      "required_amount": 1,
+      "name": "Enchant an Item"
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 6
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 100
+          }
+      ]
+    }
+  ],
+  "title": "The Three Powers",
+  "description": "Now, if you've opened up the menu of your enchanting table, you may find yourself... overwhelmed at first. You may be wondering, \"What are these three bars?\" Well have no worry, for I shall explain them to you.\nThe very first stat, shown through a green bar, is §lEterna. It is the primary stat of enchanting and determines the maximum enchanting level§r. You probably know how in Vanilla, you place down bookshelves to increase enchantment strength. In this world, that is shown by a regular bookshelf providing 2 Eterna, and thus 15 of them will bring the max level to 30.\n§lQuanta is the stat of variance. It determines the strength range of your enchanting, with higher quanta resulting in less consistency.§r Some may want this variance, while others may prefer to keep it low. Later on, Quantic Stability becomes possible, completely negating the negative results of Quanta.\n§Arcana is the third stat, and it determines the rarity of your enchantment. Hovering over the bar will let you view your current chances.§r In addition to this, certain thresholds of Arcana will guarantee second or third enchantments.\nNow that you know what these bars mean, §lgo and enchant your first item.",
+  "icon": {
+    "item": "apothic_enchanting:apothic_enchanting_table"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

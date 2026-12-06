@@ -1,10 +1,11 @@
 filename = 'c2me-neoforge-mc1.21.1-0.4.0-alpha.0.122.jar'
 name = 'Concurrent Chunk Management Engine'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-release-type = 'Alpha'
 x-prismlauncher-version-number = '0.4.0-alpha.0.122 backport devbuild for 1.21.1'
 
 [download]

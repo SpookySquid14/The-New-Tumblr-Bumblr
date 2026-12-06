@@ -2,8 +2,8 @@
 	remove_all_bugs = false
 
 	[disable_mobs.aquatic_mobs]
-		anglerfish_removed = false
-		bass_removed = false
+		anglerfish_removed = true
+		bass_removed = true
 		blobfish_removed = false
 		catfish_removed = false
 		clam_removed = false
@@ -11,15 +11,15 @@
 		great_white_shark_removed = false
 		jellyfish_removed = false
 		piranha_removed = false
-		ray_removed = false
+		ray_removed = true
 		starfish_removed = false
 		whale_removed = false
 
 	[disable_mobs.land_mobs]
 		alligator_removed = false
-		bear_removed = false
+		bear_removed = true
 		bird_removed = false
-		black_bear_removed = false
+		black_bear_removed = true
 		boar_removed = false
 		capybara_removed = false
 		crab_removed = false

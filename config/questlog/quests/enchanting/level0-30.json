@@ -1,0 +1,44 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:enchant_item",
+      "required_amount": 1
+    }  
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#c:bookshelves",
+      "required_amount": 15,
+      "name": "Obtain Basic Bookshelves"
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 6
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 100
+          }
+      ]
+    }
+  ],
+  "title": "Levels 0 to 30",
+  "description": "Wonderful, you've enchanted your first item. You've got the basics down, and from here on out, things are only going to get more powerful. The first step is, however, rather simple. You might recall earlier how I mentioned 15 bookshelves giving a total Eterna of 30. Well, now's time to put that into practice. §lMake 15 bookshelves and place them around the enchanting table.§r\n§lYou can also place down skulls to raise Quanta and candles to increase Arcana.§r",
+  "icon": {
+    "item": "minecraft:bookshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

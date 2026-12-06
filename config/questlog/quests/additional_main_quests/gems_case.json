@@ -1,0 +1,30 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:gem_cutting_table"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:gem_case"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "A Jeweler's Box of Treasure",
+  "description": "Okay, before we go any further, I, Professor Larch, would like to tell you a little secret. You see, there is a special block called a §lGem Case§r that is capable of storing as many gems as you'd like. Well, there is a limit, but you're not likely to find it very early on. This case is extremely useful, as it lets you not only store your gems, but recut them to another tier using the gems stored along with any rarity materials you put in the case alongside them. It's very useful, so much so that the creator of this world was estatic to finally use 1.21.1 so she'd have it...\n...\nWhat does that mean?",
+  "icon": {
+    "item": "apotheosis:gem_case"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

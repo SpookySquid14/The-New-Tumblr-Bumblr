@@ -3,8 +3,9 @@ name = 'Boss Rifts'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21' ]
-x-prismlauncher-release-type = 'release'
+x-prismlauncher-release-type = 'Release'
 x-prismlauncher-version-number = 'bossrifts-1.21.0-V1.4.1.jar'
 
 [download]

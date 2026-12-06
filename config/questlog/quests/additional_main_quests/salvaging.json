@@ -2,10 +2,15 @@
   "prerequisites": [
     {
       "type": "questlog:item_obtain",
-      "item": "apotheosis:salvaging_table"
+      "item": "apotheosis:gem_dust",
+      "required_amount": 2
     }
   ],
   "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:salvaging_table"
+    },
     {
       "type": "questlog:item_obtain",
       "item": "#apotheosis:rarity_materials",
@@ -20,7 +25,7 @@
     }
   ],
   "title": "Core Components",
-  "description": "You've made yourself a salvaging table, have you? Excellent, now you can break down affixed items and gems to their rarity materials. Rarity materials are important to the progression of Apothic tools, armor, and weapons, so be sure to stock up.",
+  "description": "If you've got an abundance of affixed items and gems, I suggest you craft a §lSalvaging Table§r.\n§lThe salvaging table will let you recyle affixed items and gems, breaking them down into Rarity Materials and Gem Dust.§r These materials are both used heavily in future crafting recipes, so it's important to stock up.",
   "icon": {
     "item": "apotheosis:salvaging_table"
   },

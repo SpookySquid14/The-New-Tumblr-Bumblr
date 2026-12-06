@@ -1,0 +1,43 @@
+{
+  "prerequisites": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_hellshelf",
+          "required_amount": 15
+        }
+  ],
+  "objectives": [
+    {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:sightshelf",
+          "required_amount": 1
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 200
+          }
+      ]
+    }
+  ],
+  "title": "A Peak At Rewards",
+  "description": "You've done well to make it this far. If you're reading this, you've made yourself an Infused Hellshelf. Now, before continuing the grow of power, let us take a step back. One thing you'll likely have noticed is the hidden nature of the extra enchantments. Yes, you can not normally see what enchantments you'll get beyond the very first one. §lWell, with the Hellshelf of Sight, you can increase the number of enchantments revealed by 1.§r This is very helpful, of course.",
+  "icon": {
+    "item": "apothic_enchanting:sightshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

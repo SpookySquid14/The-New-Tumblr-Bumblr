@@ -1,0 +1,35 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "apotheosis:progression/summit"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:augmenting_table"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "apotheosis:sigil_of_enhancement",
+      "amount_required": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Augmentation 101",
+  "description": "You've done very well. By now you have reached the Summit, the second highest world tier. Of course, do be sure you make sure you're on the tier through checking the menu (Default: Ctrl+T). I, Professor Larch, have one last thing to teach you in regards to this progression, that being §lAugmentation§r.\nAugmentation is a very powerful process in which one may alter the individual affixes of any given item. When using the Augmenting Table, after inserting an item, you will be able to select any of its individual affixes. From there, you can use §lSigils of Enhancement§r as fuel to either increase the strength of the chosen affix or reroll the affix for a different one of the same type, the possible results of which are shown on the left when hovering over the reroll option. Now, I, Professor Larch, would recommend you only focus on augmenting Mythic rarity items or perhaps Epic rarity items. This process is expensive, so it should be saved for the best of your gear.",
+  "icon": {
+    "item": "apotheosis:augmenting_table"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

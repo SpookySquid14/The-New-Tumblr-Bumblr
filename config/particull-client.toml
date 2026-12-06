@@ -104,5 +104,5 @@
 [Compat]
 	#EMERGENCY: makes all mixins no-op (mod does nothing)
 	disableAllMixins = false
-	#Log every dropped particle (WARNING: extremely verbose)
+	#Log aggregate decision/drop counters at most once every 10 seconds
 	logDrops = false

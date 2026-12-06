@@ -1,0 +1,67 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_hellshelf",
+          "required_amount": 5
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_seashelf",
+          "required_amount": 5
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type":"questlog:item_obtain",
+      "item": "apothic_enchanting:deepshelf"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:echoing_deepshelf",
+          "required_amount": 5
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_seashelf",
+          "required_amount": 5
+        }
+      ]
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 300
+          }
+      ]
+    }
+  ],
+  "title": "Levels 60 to 75",
+  "description": "We're making fantastic process, but now it's time we seek a new direction. We've travelled through flames and waves, but to reach level 70, we'll want to go underground. §lYes, the next steps in our journey are the Deepshelves.§r\nTo start, you'll want to §lcraft a Dormant Deepshelf, then imbue it to get a Deepshelf.§r This will allow you to reach level 70, which is impressive in its own right. But to really reach the limits of this shelf, we want to §lcombine it with soul lanterns and skulk or echo shards and candles to create either a Soul-Touched Deepshelf or an Echoing Deepshelf.§r With these, we can reach level 75.",
+  "icon": {
+    "item": "apothic_enchanting:deepshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

@@ -10,10 +10,6 @@
       "type": "questlog:item_obtain",
       "item": "apotheosis:gem_dust",
       "required_amount": 2
-    },
-    {
-      "type": "questlog:item_obtain",
-      "item": "apotheosis:salvaging_table"
     }
   ],
   "rewards": [
@@ -23,7 +19,7 @@
     }
   ],
   "title": "Shiny~",
-  "description": "You've gotten your hands on a real gem, haven't you? Like, literally, hahaha. Gems can be found in many places, and can be put slotted into any items with empty sockets, a special type of Affix.\nTo slot in a gem, combine the gem and the item with a socket in a smithing table. Hovering over the gem, you'll see what effects the gem will do in various types of items, such as armor, tools, and weapons.\nNow, gems can notably be crushed. Their dust will be a key crafting component in the future. To begin, you'll want to drop an anvil on any gem of your choosing. This will net you 1 bit of gem dust. For convenience and efficiency, I recommend you crush a second gem and use the dust to craft a §lSalvaging Table§r. This will let you not only break down gems into more dust than an anvil would net you, but affixed items as well, letting you obtain their rarity materials.",
+  "description": "You've gotten your hands on a real gem, haven't you? Like, literally, hahaha. Gems can be found in many places, and can be put slotted into any items with empty sockets, a special type of Affix granted by §lcombining an item with a Sigil of Socketing in a Smithing table.§r\nTo slot in a gem, combine the gem and the item with a socket in a smithing table. Hovering over the gem, you'll see what effects the gem will do in various types of items, such as armor, tools, and weapons.To remove a gem, you'll need a §lSlate of Withdrawal§r.\nNow, gems can notably be crushed. Their dust will be a key crafting component in the future. To begin, you'll want to drop an anvil on any gem of your choosing. This will net you 1 bit of gem dust. But don't worry, there is a much more efficient method.",
   "icon": {
     "item": "apotheosis:gem"
   },

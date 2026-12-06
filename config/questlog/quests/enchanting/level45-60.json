@@ -1,0 +1,63 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:hellshelf",
+          "required_amount": 5
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:seashelf",
+          "required_amount": 5
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_hellshelf",
+          "required_amount": 5
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_seashelf",
+          "required_amount": 5
+        }
+      ]
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 200
+          }
+      ]
+    }
+  ],
+  "title": "Levels 45 to 60",
+  "description": "You've reached a high level. I believe it's time to introduce you to the world of §Infusion§r.\nInfusion Enchanting is a category of enchanting for items and blocks that are not traditional gear. They often have requirements of Eterna, Qunata, and Arcana that must be met. The best way to show is to do, so I invite you to §ltake either a Hellshelf or a Seashelf and infuse it in the enchantment table.§r JEI will show you the values required for an Infused Hellshelf or Infused Seashelf.\nOnce you have that, just make a couple more to reach level 60.",
+  "icon": {
+    "item": "apothic_enchanting:infused_hellshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

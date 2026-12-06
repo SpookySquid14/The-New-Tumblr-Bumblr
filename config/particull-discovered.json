@@ -1,0 +1,26 @@
+[
+  {
+    "key": "class:net.minecraft.client.particle.TerrainParticle",
+    "name": "Terrain Particle",
+    "mod": "minecraft",
+    "class": "net.minecraft.client.particle.TerrainParticle"
+  },
+  {
+    "key": "class:net.minecraft.client.particle.ItemPickupParticle",
+    "name": "Item Pickup Particle",
+    "mod": "minecraft",
+    "class": "net.minecraft.client.particle.ItemPickupParticle"
+  },
+  {
+    "key": "class:net.dndats.hackersandslashers.assets.particles.effects.stun.instance.StaggerIndicator",
+    "name": "Stagger Indicator",
+    "mod": "hackersandslashers",
+    "class": "net.dndats.hackersandslashers.assets.particles.effects.stun.instance.StaggerIndicator"
+  },
+  {
+    "key": "class:net.p3pp3rf1y.sophisticatedstorage.client.particle.CustomTintTerrainParticle",
+    "name": "Custom Tint Terrain Particle",
+    "mod": "sophisticatedstorage",
+    "class": "net.p3pp3rf1y.sophisticatedstorage.client.particle.CustomTintTerrainParticle"
+  }
+]
