@@ -534,7 +534,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "27fa3811268ae7da98a0d3f3e9ff5d61b6cf351110a18cd88823e5598fd4c861"
+hash = "58175b42b733ec57b6b6c454ca30f2037c950d95741f20ee2021b54d4b8cae1a"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1778,7 +1778,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "487fce663a30176e2d40fa657a1589b04166f8792b1c347861c057309eef096a"
+hash = "12313d6eb7f9b5688e5a3e868db5d7f21da0495ae18bb5c8d0e41cb684f08f6b"
 
 [[files]]
 file = "config/clickadv.json"
@@ -3477,6 +3477,10 @@ file = "config/forgeendertech/Biomes/regions_unexplored$fen.cfg"
 hash = "e0c36c28e19a0ebf36ab6a254ac09ce627a2ec6350c0d71b9c4c896383325484"
 
 [[files]]
+file = "config/forgeendertech/Biomes/regions_unexplored$flower_fields.cfg"
+hash = "a7d27c03704dcd35ad2aacabf79ee59908dbcc20edda7d8d79a0273d4e3d5d5d"
+
+[[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$frozen_pine_taiga.cfg"
 hash = "821ef6ae561767e59bd3fa7209f7212065ccad366cde834441d751df07ad7ed0"
 
@@ -3954,7 +3958,7 @@ hash = "e76d796f672cc6ea86ce4f378375326cfc77d9bc7b7c74df3fa9450a1529ddef"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "425b120fe1832935530ba11b3b589626b05093c196d50e5f1734891f01bf4ad7"
+hash = "e590839f0258b211920971a321005830d93450027a66b1cdc7975fdc187bd2a8"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4682,11 +4686,11 @@ hash = "456fff8b73b397851bddc6d9800ea268464fe80a2926d4835ac75d4e12848db1"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/bookmarks.json"
-hash = "844b0b9affd55710593eadd616aaaa0bd97a444db2d5f60099b6e20c31f45028"
+hash = "bf67601ea4581b44b810ffa8527413012e3e27c4c685ac75931fa63e1090f138"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/lookupHistory.json"
-hash = "c5879b44847be7a254b356ba5ae11fd2ed16143234f4c7ff7100c9176a8f5bd5"
+hash = "981f347ade5e262642170a671f0e4b27ca20bd9d1efb1354682388cb2aa649ee"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -5510,7 +5514,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "b219cec530f16365bb8f997e3e79b9b068435159af070c3036a3242127fd9033"
+hash = "411659666086c8d32c835528ee0c6654d70c510eb98f293ca7d8d9ffd47bde1b"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5798,7 +5802,7 @@ hash = "013ea912e47cc8b99ad76ec56ba142a7d67dae45e0fc7dccb61f5796704a2308"
 
 [[files]]
 file = "config/questlog-client.toml"
-hash = "43ba3740ee0e3fdb8b9d4295d653cbb0fb305e07def7ead8178c6b1b2a315e61"
+hash = "af4176db100f155d09f7e576ae3c42929e3d6aeb3d54863ab33e8b0fdb88b733"
 
 [[files]]
 file = "config/questlog.zip"
@@ -10256,11 +10260,6 @@ metafile = true
 [[files]]
 file = "mods/farsight.pw.toml"
 hash = "3e3e95c41a63a88fd90eba24d7a45a027ef8ba5a07f2b34b6e237a0121cdc3c2"
-metafile = true
-
-[[files]]
-file = "mods/farsighted-mobs.pw.toml"
-hash = "b9e34fc68b4d35d92262dda52ca3a76aff290f849de0f6d9ed1cda8ef7851331"
 metafile = true
 
 [[files]]
