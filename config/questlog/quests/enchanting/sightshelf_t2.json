@@ -1,0 +1,43 @@
+{
+  "prerequisites": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:sightshelf",
+          "required_amount": 1
+        }
+  ],
+  "objectives": [
+    {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:sightshelf_t2",
+          "required_amount": 1
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 300
+          }
+      ]
+    }
+  ],
+  "title": "Further Peeking",
+  "description": "Now, the Hellshelf of Sight is very nice, but perhaps you want to see it all with a single shelf. For this, we must look to the §Hellshelf of Masterful Sight.§r\nThis is a more powerful variant of the Hellshelf of Sight, crafted with netherite and nightvision potions. It will let you see two of the possible enchantments when hovering over the options.",
+  "icon": {
+    "item": "apothic_enchanting:sightshelf_t2"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

@@ -1,0 +1,53 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:enchant_item",
+      "required_amount": 3,
+      "name": "Enchant an Item"
+    },
+    {
+      "type": "questlog:visit_dimension",
+      "dimension": "minecraft:the_nether"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#apothic_enchanting:tomes",
+      "required_amount": 1,
+      "name": "Craft a Tome"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 6
+          },
+          {
+      "type": "questlog:item",
+      "item": "minecraft:book",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 100
+          }
+      ]
+    }
+  ],
+  "title": "Tomes Tell Tales",
+  "description": "Tomes are useful items, books that can only be enchanted as if they were specific items, such as weapons or armor. This makes them a useful placeholder, or fodder to fill out a Seashelf of Aquatic Filtration. They can be crafted as their item, such as a chestplate, using books in place of the material, and then a blaze rod or blaze powder in the center or remaining open slot.",
+  "icon": {
+    "item": "apothic_enchanting:weapon_tome"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

@@ -1,0 +1,43 @@
+{
+  "prerequisites": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_seashelf",
+          "required_amount": 1
+        }
+  ],
+  "objectives": [
+    {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:filtering_shelf",
+          "required_amount": 1
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 200
+          }
+      ]
+    }
+  ],
+  "title": "Filtering Out The Hated",
+  "description": "There will always be enchantments you don't want, especially when it comes to things like curses. In these instances, I recommend a §lSeashelf of Aquatic Filtration.§r\nOnce crafted, you can put enchanted books into it like a chiseled bookshelf, and those enchantments will be filtered out, never appearing when you enchant an item.",
+  "icon": {
+    "item": "apothic_enchanting:filtering_shelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

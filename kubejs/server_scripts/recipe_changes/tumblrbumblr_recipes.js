@@ -8,7 +8,7 @@ ServerEvents.recipes(event => {
     'SSS'
   ],
   {
-    S: 'tumblrbumblr:inscribed_tablet',
-    T: 'minecraft:blackstone'
+    T: 'tumblrbumblr:inscribed_tablet',
+    S: 'minecraft:blackstone'
   })
 })

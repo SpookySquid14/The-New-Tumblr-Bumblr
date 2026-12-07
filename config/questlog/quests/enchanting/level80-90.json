@@ -1,0 +1,53 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:echoing_sculkshelf",
+          "required_amount": 1
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:soul_touched_sculkshelf",
+          "required_amount": 1
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:endshelf",
+          "required_amount": 1
+        }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 500
+          }
+      ]
+    }
+  ],
+  "title": "Levels 80 to 90",
+  "description": "By now, you've become extrodinarily powerful. There is but one place you can go to further your power: The End. More specifically, §lby infusing Dragon's Breath, you can craft an Endshelf.§r This Endshelf can then be enhanced into a Pearlescent Endshelf. These will allow you to reach level 90, leaving only one shelf left...",
+  "icon": {
+    "item": "apothic_enchanting:endshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

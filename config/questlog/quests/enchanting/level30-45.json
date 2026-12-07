@@ -1,10 +1,10 @@
 {
   "prerequisites": [
     {
-      "type": "questlog:stat",
-      "stat": "minecraft:enchant_item",
-      "required_amount": 1
-    }  
+      "type": "questlog:item_obtain",
+      "item": "#c:bookshelves",
+      "required_amount": 15
+    }
   ],
   "objectives": [
     {

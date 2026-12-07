@@ -1,0 +1,67 @@
+{
+  "prerequisites": [
+    {
+      "type":"questlog:item_obtain",
+      "item": "apothic_enchanting:deepshelf"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:echoing_deepshelf",
+          "required_amount": 5
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:soul_touched_deepshelf",
+          "required_amount": 5
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:echoing_sculkshelf",
+          "required_amount": 1
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:soul_touched_sculkshelf",
+          "required_amount": 1
+        }
+      ]
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 400
+          }
+      ]
+    }
+  ],
+  "title": "Levels 75 to 80",
+  "description": "You may have expected this, but the next step up from Deepshelves are, of course, §lSculkshelves, requiring the Warden's Tendrils to craft.§r These will let you upgrade your Deepshelves to more powerful Sculkshelves, allowing you to reach level 80 enchantments.",
+  "icon": {
+    "item": "apothic_enchanting:soul_touched_sculkshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

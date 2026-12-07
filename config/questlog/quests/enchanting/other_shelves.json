@@ -1,0 +1,57 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:enchant_item",
+      "required_amount": 3
+    },
+        {
+      "type": "questlog:or",
+      "objectives": [
+      {
+        "type": "questlog:item_obtain",
+        "item": "minecraft:enchanting_table"
+      },
+      {
+        "type": "questlog:item_obtain",
+        "item": "apothic_enchanting:apothic_enchanting_table"
+      }
+      ]
+    } 
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#c:bookshelves",
+      "required_amount": 15,
+      "name": "Obtain Basic Bookshelves"
+    }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 6
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 100
+          }
+      ]
+    }
+  ],
+  "title": "Strange Shelving",
+  "description": "Now, I would like to inform you of a few... interesting bookshelves. These can all be crafted fairly easily, with notable effects in tweaking each of the three values.\nFirst is the Beeshelf, which lowers Eterna while maxing out Quanta.\nSecond is the Melonshelf, useful for lowering Eterna and Quanta.\nFinally, there is the Stoneshelf, similar to the Melonshelf, but lowering Arcana instead of Quanta.",
+  "icon": {
+    "item": "apothic_enchanting:melonshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

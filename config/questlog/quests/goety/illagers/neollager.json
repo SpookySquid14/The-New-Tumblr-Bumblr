@@ -1,0 +1,37 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:goety/second_focus"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "goety:neollager",
+      "range": 5,
+      "name": "Create a Neollager"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "goety:ominous_pyre"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "For You, Hate",
+  "description": "Tell me child, have you ever wished for someone to be by your side? Or perhaps to serve you? Mmm, in this quest for power, you have already begun to take the illagers' methods into your own hands, so why not take it a step further, and have your own army of illagers serve under you?\n§lYes, with the aid of a Magic Ritual, and the Rampaging Axe upon the altar, you can transform a villager whether unbound or shackled, introduce the hatred into its heart, and gain a new servant, a Neollager.§r They know of hatred, but not combat. They have rage yet no outlet. For that, you will need an Ominous Pyre.",
+  "icon": {
+    "item": "goety:ominous_pyre"
+  },
+  "chapter": "goety",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

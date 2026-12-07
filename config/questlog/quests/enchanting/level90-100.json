@@ -1,0 +1,44 @@
+{
+  "prerequisites": [
+    {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:endshelf",
+          "required_amount": 1
+        }
+  ],
+  "objectives": [
+    {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:draconic_endshelf",
+          "required_amount": 1
+        }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 300,
+            "level": true
+          }
+      ]
+    }
+  ],
+  "title": "Levels 90 to 100",
+  "description": "And now we are at the pinnacle of Eterna, the end of it all. Yes, to reach level 100, you must first obtain an Ender Dragon's head. §lOnce you've obtained a Dragon Head, use it to upgrade an Endshelf into a Draconic Endshelf.§r You need only one to go from level 90 to 100. Congratulations, you have reached the pinnacle of Enchanting.",
+  "icon": {
+    "item": "apothic_enchanting:draconic_endshelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

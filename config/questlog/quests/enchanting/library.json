@@ -1,0 +1,55 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_hellshelf",
+          "required_amount": 4
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:infused_seashelf",
+          "required_amount": 4
+        }
+      ]
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:enchanted_book"
+    }
+  ],
+  "objectives": [
+    {
+      "type":"questlog:item_obtain",
+      "item": "apothic_enchanting:library"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 300
+          }
+      ]
+    }
+  ],
+  "title": "Library Card, Please",
+  "description": "Do you have a large collection of enchanted books? If you do, might I recommend an Enchantment Library? This wonderful block can §ltake any enchanted book you give it and store it as points, which can then be turned into new books later, or added onto existing ones.§r\nOnce you reach level 100 enchanting, you can infuse the library to allow even more storage.",
+  "icon": {
+    "item": "apothic_enchanting:library"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

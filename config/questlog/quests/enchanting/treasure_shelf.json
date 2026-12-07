@@ -1,0 +1,42 @@
+{
+  "prerequisites": [
+    {
+      "type":"questlog:item_obtain",
+      "item": "apothic_enchanting:deepshelf"
+    }
+  ],
+  "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "apothic_enchanting:treasure_shelf",
+          "required_amount": 1
+        }
+
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "choices": [
+          {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 8
+          },
+          {
+            "type": "questlog:experience",
+            "experience": 400
+          }
+      ]
+    }
+  ],
+  "title": "Treasured Tides",
+  "description": "Mending. You ever hear of it? It's an enchantment belonging to a special group of enchantments, §lTreasure Enchantments.§r These enchantments are unique in that they can ordinarily be found only through loot or trading. But! There is a way to obtain them through the enchanting table.\n§lThe Deepshelf of Arcane Treasures adds treasure enchantments to the pool of possible outcomes when enchanting.§r These include powerful ones like Mending, but also include curses, so you may want to filter those out. It is somewhat expensive, but very much worth it to some.",
+  "icon": {
+    "item": "apothic_enchanting:treasure_shelf"
+  },
+  "chapter": "enchanting",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

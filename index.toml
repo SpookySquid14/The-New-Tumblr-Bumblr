@@ -534,7 +534,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "f945ef4b37eb1973f8248b573113afbde8e9d9d156ad3ecc86ca1f257994eeed"
+hash = "27fa3811268ae7da98a0d3f3e9ff5d61b6cf351110a18cd88823e5598fd4c861"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1778,7 +1778,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "8b998520d4c81d34246648beff890e75765cc48b33ee684e39f7cceb008bf633"
+hash = "487fce663a30176e2d40fa657a1589b04166f8792b1c347861c057309eef096a"
 
 [[files]]
 file = "config/clickadv.json"
@@ -3189,6 +3189,10 @@ file = "config/forgeendertech/Biomes/dimdoors$white_void.cfg"
 hash = "260dd15d9cc02ce1f8f7e78a7bb0cb21156d646168ef16ada18928353e72ec60"
 
 [[files]]
+file = "config/forgeendertech/Biomes/enderscape$celestial_grove.cfg"
+hash = "3de935a0905181f95eb6d4c4ed5def93cb20a874afef2c28feed9022d9a884a7"
+
+[[files]]
 file = "config/forgeendertech/Biomes/enderscape$corrupt_barrens.cfg"
 hash = "595921b2eac251cf76eae392119ed8bd9b2876434a19b0e34b806f48c3accfb2"
 
@@ -3950,7 +3954,7 @@ hash = "e76d796f672cc6ea86ce4f378375326cfc77d9bc7b7c74df3fa9450a1529ddef"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "2b39f37150bbcddb24b8e4566521f6edc12b8b573085eebd97442ee446ad3134"
+hash = "425b120fe1832935530ba11b3b589626b05093c196d50e5f1734891f01bf4ad7"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4466,7 +4470,7 @@ hash = "1b5e3107eb23eb9e7dfbad0825a7e0e21c984d074f370d0f6aa9b30683333831"
 
 [[files]]
 file = "config/jei/world/local/Affix Test/lookupHistory.json"
-hash = "8f3622a241e6c3f8608b18132077824687e5cbe14b8136aff944d9e92eb4262d"
+hash = "884c736972fd2503f8bf7cc183765248b11a99c6092503b02608220db7cec235"
 
 [[files]]
 file = "config/jei/world/local/Angel Echo Test/lookupHistory.json"
@@ -5506,7 +5510,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "070f295a507e0c252ca64131ba296448ebd0db433b8ad87964e980d9251b18da"
+hash = "b219cec530f16365bb8f997e3e79b9b068435159af070c3036a3242127fd9033"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5690,7 +5694,7 @@ hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
 
 [[files]]
 file = "config/packed_packs/preferences.properties"
-hash = "41412612bba0361c6cbe6180990a601398f83a8ee04af392ff7ce0e46d9612d8"
+hash = "ea65b1e719f580a5f0ba2e73914bc281678da28a8ecd967a986b9870a15b5aa1"
 
 [[files]]
 file = "config/packed_packs/profiles/datapacks/Tumblr Bumblr.profile.json"
@@ -5795,6 +5799,10 @@ hash = "013ea912e47cc8b99ad76ec56ba142a7d67dae45e0fc7dccb61f5796704a2308"
 [[files]]
 file = "config/questlog-client.toml"
 hash = "43ba3740ee0e3fdb8b9d4295d653cbb0fb305e07def7ead8178c6b1b2a315e61"
+
+[[files]]
+file = "config/questlog.zip"
+hash = "7b8e8bee42e967a4494e0a92fb9dd5ed0519206d2f4d90805874f6d9281a1fc1"
 
 [[files]]
 file = "config/questlog/chapters/aquamirae.json"
@@ -5918,7 +5926,7 @@ hash = "cd8f6d38c1935762ab6a5315d77c448615fa633c7706441aefa4847c2ee19299"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/reforging_1.json"
-hash = "ab21643bf1a43a361f00e6d547cd62fc92dffb7c92ccc5ec024150ab35684c2a"
+hash = "ec34210721a7c3ed9d8f5b415d12593c33706108883f443edcbcaf021026c706"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/reforging_2.json"
@@ -5989,6 +5997,10 @@ file = "config/questlog/quests/enchanting/enchanting_table.json"
 hash = "e2a48758616867e4b26fbdc693f0ac16ccd93fdee56342a918f9df2b31649681"
 
 [[files]]
+file = "config/questlog/quests/enchanting/filtering_shelf.json"
+hash = "8960efd00a89522ceb2afbbb89df80b8cb25b4208e9bf087005a7496859319f6"
+
+[[files]]
 file = "config/questlog/quests/enchanting/geode_shelf.json"
 hash = "c1036d7336ee02883c6fe7a5cab87f7a9af2ded044f748a40f2e7ed9840c49e9"
 
@@ -5998,7 +6010,7 @@ hash = "c7f1fbbe9760cdfc729722ce611e5b62bbc3bb8c62ad7d3328779864c1305055"
 
 [[files]]
 file = "config/questlog/quests/enchanting/level30-45.json"
-hash = "51ca6a4653c17dbbf36dd8289e62efa60540ff1d8c3d644e0c538a8281e0a35b"
+hash = "1909d80ffbad8c9b813012c59cc620540cd7dfdfcd62de0d03c9de4c43eaef95"
 
 [[files]]
 file = "config/questlog/quests/enchanting/level45-60.json"
@@ -6006,11 +6018,43 @@ hash = "70de19004c4de6c321f8ca798d4fde6e92ce373ffc5345f773fb61b519c8876a"
 
 [[files]]
 file = "config/questlog/quests/enchanting/level60-75.json"
-hash = "53c8ff8077f2125c9660a04be63bcb771784e83ce459a00b82ccc02247223c87"
+hash = "1f6d25e2375287ca00bc8ee48ce198751b25cd6959ddcbf8bdcedb13238f94ac"
+
+[[files]]
+file = "config/questlog/quests/enchanting/level75-80.json"
+hash = "3cf0b7fc45ffa548912df1e73d5152305e996f379e9694bfb5ecee403c817631"
+
+[[files]]
+file = "config/questlog/quests/enchanting/level80-90.json"
+hash = "cb0342edfcb71a8ab16dd3dbf3dce306c9af4bd008c633e09c6765e8debc3eb6"
+
+[[files]]
+file = "config/questlog/quests/enchanting/level90-100.json"
+hash = "8650e422e0e47a3bff3b33c60607fb01c182d86f73a1608022b6ec08aef4e839"
+
+[[files]]
+file = "config/questlog/quests/enchanting/library.json"
+hash = "a7c8a6a1beba533bea893c59102546006da6626af546a06652ff3fe539633021"
+
+[[files]]
+file = "config/questlog/quests/enchanting/other_shelves.json"
+hash = "7d74d4f3a815cc2df99690c366f0e24641e5f920351032257181c0390d2d5fcc"
+
+[[files]]
+file = "config/questlog/quests/enchanting/scrap_tome.json"
+hash = "cc710b6551601dce54a464e8315640931a32c5f476706fbc210e4bbb6beeb4d6"
 
 [[files]]
 file = "config/questlog/quests/enchanting/sightshelf.json"
-hash = "fe2bd13af9bc06897db8c93bf8d0d959f99f6e6f3d39bbee6b31870e0637f8a6"
+hash = "27e2d6fe23716a987fcf47ceb06738b4ec4925f8932fa677e9c0baf8c7cdd138"
+
+[[files]]
+file = "config/questlog/quests/enchanting/sightshelf_t2.json"
+hash = "23764ca0740a3b5c8ccfd064da661bb1c3f9800d06b1c4b150ca55079e8646a2"
+
+[[files]]
+file = "config/questlog/quests/enchanting/treasure_shelf.json"
+hash = "e3e240f318cd6026dd9a6dd4ae4445b5272ed73b21e388ed8e737bac81e34203"
 
 [[files]]
 file = "config/questlog/quests/envelope/envelope_intro.json"
@@ -6219,6 +6263,10 @@ hash = "b21096d70318cc648ff4bca9c0e95a5abae7132b20be2d6fb4d36147499bd85a"
 [[files]]
 file = "config/questlog/quests/goety/goety_intro.json"
 hash = "929c9dfc42d85a72598f181d4239a2a072c8283bd0ef66d5272a933e36dfe4ec"
+
+[[files]]
+file = "config/questlog/quests/goety/illagers/neollager.json"
+hash = "ae5af7a4f6ad64d83114974968021264e34f681660fc18c7a264a711737c649e"
 
 [[files]]
 file = "config/questlog/quests/goety/second_focus.json"
@@ -9446,7 +9494,7 @@ hash = "649903bfc156c8f69101bc9eddd56af4abe306ecb8d2c6cfbfb611b94f2fc750"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_changes/tumblrbumblr_recipes.js"
-hash = "a4533a7d765e7252c87132934579e3ef47ca379261f53dedb8374d374a2364ae"
+hash = "ea92f11feec802fa60b599af868e8675b10a14b3608dade65f31fec8303057e8"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_changes/waystones_recipes.js"
