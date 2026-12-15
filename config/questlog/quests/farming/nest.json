@@ -1,0 +1,26 @@
+{
+  "prerequisites": [
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "incubation:hay_nest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Are These Eggs Fertile?",
+  "description": "Have you got a colelction of chickens? If you do, you've likely found a particular problem with them, and it's that when they lay eggs, they do so on the spot, regardless of where they are. This can of course be difficult or tedious to work around, but there is a fix. §lA Hay Nest, crafted like a boat with wheat, will automatically collect any eggs laid by nearby chickens.§r These eggs can then be collected later on manually or through usage of a hopper.",
+  "icon": {
+    "item": "incubation:hay_nest"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

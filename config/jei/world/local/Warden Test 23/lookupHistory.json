@@ -1,5 +1,8 @@
 [
   {"version":1},
+  {"ingredient":{"id":"quark:feeding_trough"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"incubation:hay_nest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"incubation:twig_nest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eclipticseasons:growth_detector"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:emerald"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

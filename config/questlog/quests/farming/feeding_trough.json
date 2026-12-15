@@ -1,0 +1,26 @@
+{
+  "prerequisites": [
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "quark:feeding_trough"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Easy And Breedable",
+  "description": "When farming animals, it's important to always keep their population high. Foods like meat can only be obtained through high numbers. For some, it may be too tedius to constantly feed your stock of animals. That's where the §lFeeding Trough§r come into play.\nThe feeding trough, crafted with 5 planks and a bundle of wheat, can automatically breed nearby animals when supplied with correct foods, such as wheat or seeds. You can manually fill the trough or automate the process via different means, but the result is the same, and that's more animals. §lKeep in mind that if there are more than 32 of a given mob in a 10 block radius, they will eat from the trough but not breed. You must cull their numbers first.§r",
+  "icon": {
+    "item": "quark:feeding_trough"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}
