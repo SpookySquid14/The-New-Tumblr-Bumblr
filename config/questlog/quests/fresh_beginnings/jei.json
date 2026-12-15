@@ -1,0 +1,32 @@
+{
+  "requirements": [
+    {
+      "type": "questlog:item_obtain",
+      "total": 1,
+      "item": "minecraft:crafting_table",
+      "name": "Make a Crafting Table"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name":"Learn about JEI"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Just Enough Help",
+  "description": "In your journey, you will be crafting many, many items. I, Professor Larch, suggest you familiarize yourself with §lJust Enough Items.§r\nJEI is an incredibly useful mod, allowing you to view recipes, usages, mob drops, multiblocks, and even villager trades. Firstly, by opening your inventory, you will see a list of every item in the game on your right. Now, this can be overwhelming or confusing, but don't worry, that's why I'm here to help explain it. Now, hovering over an item and click it or hitting the recipe keybind (Default: R) will show you its recipes, and now just from crafting. Mods like Create, Mekanism, and Goety also have tabs for recipes, so you'll never truly be lost.\nNext, right clicking or hitting the usage keybind (Default: U) will show all the usages that item has. This can be for crafting, breeding, trading, and more.\nRight, with the basics out of the way, let's learn how to §lsearch for items.§r You can do this by going to the input field on the bottom of JEI's menu, and from there you have a few options. The first is simply §ltyping the name of the item you want to search for.§ This does just what it sounds like. Searching for \"Iron\" will show all items with \"Iron\" in their names.\nNow, what if you want to search for, say, a group of items, not just a specific one. Like, for example, chestplates. Not all chestplates in the game are called chestplates, after all. In these cases, you want to §lsearch for a tag§r. Doing so is simple, just §ladd an # symbol before the word.§r So, using our chestplate example, you would type in \"#chestplate\".\nAnd there you have it. JEI will be an important resource in your journey, so be sure to make the most of it.",
+  "icon": {
+    "item": "minecraft:crafting_table"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

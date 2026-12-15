@@ -23,10 +23,6 @@
   "rewards": [
     {
       "type": "questlog:item",
-      "name": "Emerald Pouch",
-      "icon": {
-        "item": "ezemeraldpouch:emerald_pouch"
-      },
       "item": "ezemeraldpouch:emerald_pouch",
       "count": 1
     }

@@ -22,5 +22,11 @@
     "name": "Custom Tint Terrain Particle",
     "mod": "sophisticatedstorage",
     "class": "net.p3pp3rf1y.sophisticatedstorage.client.particle.CustomTintTerrainParticle"
+  },
+  {
+    "key": "class:net.minecraft.client.particle.FireworkParticles$Starter",
+    "name": "Starter",
+    "mod": "minecraft",
+    "class": "net.minecraft.client.particle.FireworkParticles$Starter"
   }
 ]

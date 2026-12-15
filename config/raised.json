@@ -3,9 +3,27 @@
     "Default": {
       "offset": {
         "x": 0,
-        "y": 2
+        "y": 1
       },
       "layers": {
+        "appleskin:exhaustion_level": {
+          "position": "BOTTOM"
+        },
+        "appleskin:food_offset": {
+          "position": "BOTTOM"
+        },
+        "appleskin:health_offset": {
+          "position": "BOTTOM"
+        },
+        "appleskin:health_restored": {
+          "position": "BOTTOM"
+        },
+        "appleskin:hunger_restored": {
+          "position": "BOTTOM"
+        },
+        "appleskin:saturation_level": {
+          "position": "BOTTOM"
+        },
         "minecraft:action_bar": {
           "position": "BOTTOM"
         },

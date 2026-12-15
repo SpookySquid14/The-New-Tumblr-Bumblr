@@ -1,25 +1,26 @@
-filename = 'aquamirae-neoforge-1.21.1-7.2.10.jar'
+filename = 'aquamirae-neoforge-1.21.1-7.2.13.jar'
 name = 'Aquamirae'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Aquamirae 7.2.10'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Aquamirae 7.2.13'
 
 [download]
-hash = '28d18d2da303d50738e080b8a67b60358f6511b9'
+hash = '9ecfe49fcdc9266d4e2d3c6a05b7374ebc5f6f45'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8931374
+file-id = 9228645
 project-id = 536254
 
 [[x-prismlauncher-dependencies]]
-addonId = '388172'
+addonId = '1123977'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '1123977'
+addonId = '388172'
 type = 'REQUIRED'

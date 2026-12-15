@@ -1,0 +1,52 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives":[
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/spring_start"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/summer_start"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/fall_start"
+        },
+        {
+          "type":"questlog:advancement",
+          "advancement":"eclipticseasons:quests/winter_start"
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "eclipticseasons:greenhouse_core_container"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "eclipticseasons:growth_detector"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Green Glass",
+  "description": "With the addition of seasons, time and place now plays a part in your farming. The first thing you'll likely notice is that every crop has specific seasons it thrives in. For the most part, this means that the crop will grow quickly in its suitable seasons and slowly outside of them. If this isn't to your liking, perhaps it's time to build a §lGreenhouse§r.\nA greenhouse is, for lack of better definition, an enclosed space, preferably made from solid blocks that allow light through, glass being a notable one. §lOnce you've gotten your greenhouse built, it's time to place a Container of Greenhouse Core.§r You will also need a Greenhouse Core to place inside the container. You can get these by completing the seasonal advancements, explained in the Advancements menu and the questlog, or by crafting a Seasonal Prayer Scroll with seeds and paper and placing it inside the container. After some time, it will turn into a core of the current season.\nAnother thing you may or may not need to keep track of is humidity. For the most part, this won't be a worry, as many crops thrive in humid areas, and most biomes are realitvely humid. However, in more extreme biomes such as deserts or snowy peaks, §lyou will likely want to make either a Humidity Tank or Humidity Vent.§r\nLastly, I would like to recommend §lyou create a Growth Detector.§r This tool when held will show you the current state of your crops and if the environment or greenhouse is suitable, and what is required if it is not.",
+  "icon": {
+    "item": "eclipticseasons:greenhouse_core_container"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

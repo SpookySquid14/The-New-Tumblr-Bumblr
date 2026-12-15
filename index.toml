@@ -90,7 +90,7 @@ hash = "80be96650f8b70bf59239b891571012be341085fc9df2acae494af7a8f860eab"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "5a3febd891fbed6961403ad21b32ff89e7165fdb2c5e82c43d6d5fc2d99b7cc0"
+hash = "9be0f7a6bf4f62e3425c91c7ccff18292a68fb26b77b9357302003f3ee91bbae"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -453,6 +453,10 @@ file = "config/almostunified/unification/materials.json.bak"
 hash = "f389d949eabb756996a0532d2f78ec1b4762a4a99d7969297a5954819656fa54"
 
 [[files]]
+file = "config/almostunified_config.zip"
+hash = "91c6019669c37fbacb9784c78411e7910ff9e66e2f851bf701085c7e4586db0a"
+
+[[files]]
 file = "config/ambientsounds-client.json"
 hash = "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c"
 
@@ -534,7 +538,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "58175b42b733ec57b6b6c454ca30f2037c950d95741f20ee2021b54d4b8cae1a"
+hash = "8902a03ecd9a497c1d6e9801eeb0c6fe931847b14f16608a8bc6bc4d04cd48bf"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1778,7 +1782,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "12313d6eb7f9b5688e5a3e868db5d7f21da0495ae18bb5c8d0e41cb684f08f6b"
+hash = "09b4919e898c56824ffccbcb521634abee530578e148031d1612c30142038402"
 
 [[files]]
 file = "config/clickadv.json"
@@ -2653,154 +2657,6 @@ file = "config/dynamic_fps.json"
 hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
 
 [[files]]
-file = "config/easy_npc/dialog_client.cfg"
-hash = "0808047ceff60d9a15a270a28dc44a304f2d670139f06130a43c35b606898738"
-
-[[files]]
-file = "config/easy_npc/dialog_options.cfg"
-hash = "834660a1f51fbf897d3c735914c3d6c2728a600c9b793f172c08de21b50e7ba6"
-
-[[files]]
-file = "config/easy_npc/highlight_client.cfg"
-hash = "228b44ad6b10c891ffcdf1e96d9da191c1bd6ec731cf2ad959b5aeb633f6e6ac"
-
-[[files]]
-file = "config/easy_npc/name_tag_client.cfg"
-hash = "5f480f8718eb1de2f445e1c9e4199f48452245bb9cd9a03c2c7c6257ded9a740"
-
-[[files]]
-file = "config/easy_npc/npc_base.cfg"
-hash = "e3eda713aceba9f4a817a351942db411b3f75968ac68db7ab69c05f7cd67f27d"
-
-[[files]]
-file = "config/easy_npc/preset/humanoid/egg.npc.nbt"
-hash = "d0fd4f7185c495da86a0085b442a6cbfd9844c36bbbb562bf9df1aba1dbd562b"
-
-[[files]]
-file = "config/easy_npc/remote_texture.cfg"
-hash = "706db741ac371badeebb736d71b15b96960798b452dd1d9a8b0f393050a8928e"
-
-[[files]]
-file = "config/easy_npc/render_entity_type_support.cfg"
-hash = "f9d3566ba6a77c7e11b5ce178cb7aef09dad831077a48c2970259e8f4920332f"
-
-[[files]]
-file = "config/easy_npc/security.cfg"
-hash = "ab6a409a7201dcf92a7ab8d6714e517d723983503484b6b0ed2c824606484e64"
-
-[[files]]
-file = "config/easy_npc/skin/allay/allay_template.png"
-hash = "5851df322e03f8c7d4ccd5875a7b8f38b692d6484cd9a8a34ca3ba2e51bcde1a"
-
-[[files]]
-file = "config/easy_npc/skin/cat/cat_template.png"
-hash = "c9c22851b6ce2a97d731b4e476423abcfc4911acd9e29ae157b8be5b42088364"
-
-[[files]]
-file = "config/easy_npc/skin/chicken/chicken_template.png"
-hash = "c9a5d1a53f844f32e2d530103540b4a91cfe8d53861c7b70bcae950742c50422"
-
-[[files]]
-file = "config/easy_npc/skin/creeper/creeper_template.png"
-hash = "effaa2db2b00b87505ed4e59549598106a7c63684b69e0c820c308b41eeb2385"
-
-[[files]]
-file = "config/easy_npc/skin/ender_man/ender_man_template.png"
-hash = "73579f345c51e7096168cacddf4b3e0a93b6c9880bded532a9d292c5917642a3"
-
-[[files]]
-file = "config/easy_npc/skin/fairy/fairy_template.png"
-hash = "db071fe581827f3a195df8344909bafb243cbf54c8931dc60a7785285946d1bb"
-
-[[files]]
-file = "config/easy_npc/skin/fox/fox_template.png"
-hash = "8cce109a5322cff97d82ea51c2c50d54d4486e57d48d72f20354d0e2e7aaf9a6"
-
-[[files]]
-file = "config/easy_npc/skin/humanoid/humanoid_template.png"
-hash = "b96aee293379a6a60a0e862dc338eb6a14ea31929b4f78d9923eb6b60940106c"
-
-[[files]]
-file = "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png"
-hash = "1c194da6ebe3a991146b0ef04a6000451789887a62bf7ee2d8a49b50b4bec6dd"
-
-[[files]]
-file = "config/easy_npc/skin/husk/husk_template.png"
-hash = "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
-
-[[files]]
-file = "config/easy_npc/skin/illager/illager_template.png"
-hash = "d3a9f1a01c6b711bb3ca70f598f14f3cfde8017542a8a48f93f8489b514dc03c"
-
-[[files]]
-file = "config/easy_npc/skin/iron_golem/iron_golem_template.png"
-hash = "2fadcece746b8a921130968a567296e63d4dbdfd1282e21d71fbd278994a4fe6"
-
-[[files]]
-file = "config/easy_npc/skin/orc/orc_template.png"
-hash = "1469eab5ffabb32f3b8ed9965de819db03ee6b0bd950885ad88fc5c517eaf817"
-
-[[files]]
-file = "config/easy_npc/skin/pig/pig_template.png"
-hash = "e1d27259fbaab2ae6924d5fc73ed462215395f08f79ef1518005ee0f73f2a81a"
-
-[[files]]
-file = "config/easy_npc/skin/piglin/piglin_template.png"
-hash = "9d2dfd8515332c4ac529e51599ee89b8a4c359617a225d15a5147020034870a5"
-
-[[files]]
-file = "config/easy_npc/skin/skeleton/skeleton_template.png"
-hash = "aa91f44a9c36bea6c14537e4f73ab69a4b50d4406370577a7a0d63af4783a8c6"
-
-[[files]]
-file = "config/easy_npc/skin/spider/spider_template.png"
-hash = "f9f894b50e1ebf1a2ea9cede0e6b8eadb816ef951b4d4ad6a7e55ce85be3bf1e"
-
-[[files]]
-file = "config/easy_npc/skin/stray/stray_template.png"
-hash = "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
-
-[[files]]
-file = "config/easy_npc/skin/vex/vex_template.png"
-hash = "56c665b06aa06dcc111c6a7c09e02729c026350a30c98635df5f54e3d12d4bcf"
-
-[[files]]
-file = "config/easy_npc/skin/villager/villager_template.png"
-hash = "ee42acf22b0f8df770510a77e1c0988af96bb4f24e3b82a32b3364be021c760c"
-
-[[files]]
-file = "config/easy_npc/skin/villager/villager_without_hat_template.png"
-hash = "d24d599378f1fb54f343926c2d39c078c81021cab7da6337f7a688621327cac5"
-
-[[files]]
-file = "config/easy_npc/skin/witch/witch_template.png"
-hash = "ef51d0f6a893c201752ce5b12ee352651928d42497b102ba429d1b8cd25f2722"
-
-[[files]]
-file = "config/easy_npc/skin/wolf/wolf_template.png"
-hash = "47833f4690766423c63905c6950224b77867e1c30833fd9a7cdcc0d6455d743a"
-
-[[files]]
-file = "config/easy_npc/skin/zombie/zombie_template.png"
-hash = "e9a38d8b1980d1390575658004f1a8274d57e5f14afaff9a2c7dc06315d01f54"
-
-[[files]]
-file = "config/easy_npc/skin/zombie_villager/zombie_villager_template.png"
-hash = "fdeea612041dc4c5137675bfb656ff570cad4b33fffa995746f1e56290614516"
-
-[[files]]
-file = "config/easy_npc/spawner_type.cfg"
-hash = "9ec7ad90e8a461e2048f9d93c38f0a49ea450c4400d1687e0d81a4431d482ac3"
-
-[[files]]
-file = "config/easy_npc/speech_bubble_client.cfg"
-hash = "2a1af91825dcfc9d41e368ca21486afd4b90aba027b24036a25f214e4cd84a79"
-
-[[files]]
-file = "config/easy_npc/storage.cfg"
-hash = "ac5434c21ec87a1a4f46f171ad222566275207de1a0c885e5307813935ab656b"
-
-[[files]]
 file = "config/ec_ad/server_config.json"
 hash = "38e25e6106d91b00f3453a3151c5588deeacf90db691f3123183a53394e90b70"
 
@@ -3102,7 +2958,7 @@ hash = "121c0c50fbbca6fab268ff36aead69690051374402c20f3f62165dd0bf0230e8"
 
 [[files]]
 file = "config/figura.json"
-hash = "774134d23c0a3e49615070e0bc38a34e031d4ca68652a4c22b88ce1d2f587060"
+hash = "bf33581311cbc09a67de4038ab89ab63650c559964e3d0cae622f266e8e80657"
 
 [[files]]
 file = "config/flashback/imgui.ini"
@@ -3397,6 +3253,10 @@ file = "config/forgeendertech/Biomes/minecraft$windswept_forest.cfg"
 hash = "26292e15412193f0a6aa8e667ab44c05f9c3551abd606cdd315178dbeb44a4f9"
 
 [[files]]
+file = "config/forgeendertech/Biomes/minecraft$windswept_gravelly_hills.cfg"
+hash = "680e17e3374c88d9168cbef89edb53cc8907fa386b079e212f4c3d79170ea0f1"
+
+[[files]]
 file = "config/forgeendertech/Biomes/minecraft$windswept_hills.cfg"
 hash = "826e403491558fe4205caee109c284b4b2377ffbd6fffa1160bef9c947c25415"
 
@@ -3487,6 +3347,10 @@ hash = "821ef6ae561767e59bd3fa7209f7212065ccad366cde834441d751df07ad7ed0"
 [[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$frozen_tundra.cfg"
 hash = "18365d2840258c9604fdf16bb8689c59d462a69abdc1b5257b1c1b613aceec1b"
+
+[[files]]
+file = "config/forgeendertech/Biomes/regions_unexplored$fungal_fen.cfg"
+hash = "3ab12d5775991d29c3bf96e508a924ecc74e6ecc4d7dc5780f76ed4f9139b89b"
 
 [[files]]
 file = "config/forgeendertech/Biomes/regions_unexplored$golden_boreal_taiga.cfg"
@@ -3681,12 +3545,20 @@ file = "config/forgeendertech/Biomes/terralith$blooming_valley.cfg"
 hash = "96d7840b3ba43f927468b3a8faaa9e40cf4f842e039f4cf530341b32cfe1f6a4"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$brushland.cfg"
+hash = "f366e5ede3a7af682940c12e82c8c42c2498b2fafa706314247b8cc60daa1030"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$caldera.cfg"
 hash = "02fa2c78b212a4a29368fd7bae968b9d814fa99c57fcf27d7617fd8705006a1d"
 
 [[files]]
 file = "config/forgeendertech/Biomes/terralith$cave$andesite_caves.cfg"
 hash = "62b32ca020632bbc1aef3f679f8467f2e99700769e47c709013431358e781db0"
+
+[[files]]
+file = "config/forgeendertech/Biomes/terralith$cave$deep_caves.cfg"
+hash = "ce99437f8982eed28b237dd32db9a73a612916d12252da23774843215a4a4fbc"
 
 [[files]]
 file = "config/forgeendertech/Biomes/terralith$cave$diorite_caves.cfg"
@@ -3954,11 +3826,11 @@ hash = "258517f918104865c079e0db35426ff1021c666e985e4608a64ce2ad3130aa82"
 
 [[files]]
 file = "config/forgeendertech/cached.dat"
-hash = "e76d796f672cc6ea86ce4f378375326cfc77d9bc7b7c74df3fa9450a1529ddef"
+hash = "caca6b5af9b692279c3a1d08ff65f424b28138087d2db26314d9e1b43605a8b5"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "e590839f0258b211920971a321005830d93450027a66b1cdc7975fdc187bd2a8"
+hash = "10986545aedef7f8e13b2a8b635dad9e2fd11f391d5f1a200aa0c61609030ddc"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4142,7 +4014,7 @@ hash = "29f9c51610f4259d3005bf80d45fc1a92dda78af018fac18e86468efc62381af"
 
 [[files]]
 file = "config/hackersandslashers-client.toml"
-hash = "b072b5b1a51a4e78b1094ae707498d07672d9a4014afd7aa6b71ded83d934df6"
+hash = "93075dfee5f30e5e60707c07267861e782e16e53fd591e79c93c8cc61c79827a"
 
 [[files]]
 file = "config/hackersandslashers-server-1.toml.bak"
@@ -4382,7 +4254,7 @@ hash = "6b03f588d0bee8356f40f9c8c92be34fb67f0f307df7cd9ffbb527ed22d86e38"
 
 [[files]]
 file = "config/irons_rpg_tweaks-server.toml"
-hash = "268df0f261622633961ce0dbe38c0fbd8c4c8fd4418f49aa36fd1f7db1bec6ed"
+hash = "e33ab93d17d678e17e13aa5b2e595785a0ee6df09c8366918279f69248158c75"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
@@ -4442,7 +4314,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "c35affedf316b343ea1324f1a0179a88fc93185f853eac8be4649b2fc8575c9a"
+hash = "eb45876c5e628fe844b21174109c87cfa13b4929060162de9d2e5120ac18f604"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -4466,7 +4338,7 @@ hash = "4eb3a3eb280558bdd2665fb4792d32551cb6dddc468776e66afc1c3ea981781e"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
-hash = "bc16a6b33f96177c50e63b168697e19191001d98d437771d73231a160d7b269c"
+hash = "df0158b6e2c2bde9a0759fe9e5c726bcc36524324aef88dbc340b34cc49d7692"
 
 [[files]]
 file = "config/jei/world/local/Aeronautics Playground/lookupHistory.json"
@@ -4686,11 +4558,11 @@ hash = "456fff8b73b397851bddc6d9800ea268464fe80a2926d4835ac75d4e12848db1"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/bookmarks.json"
-hash = "bf67601ea4581b44b810ffa8527413012e3e27c4c685ac75931fa63e1090f138"
+hash = "664d4236f02e0d9476abca56c0f2bc8907975430b32272691bed869f726a48c5"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/lookupHistory.json"
-hash = "981f347ade5e262642170a671f0e4b27ca20bd9d1efb1354682388cb2aa649ee"
+hash = "059e85c82c860c1b17812fd31445b1b3e226c1e386787fd18a23db9900c86050"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -4803,6 +4675,10 @@ hash = "c8fafa1b37c52adb637b03c54ddc672b4291c537962d61094b18571bc01d2079"
 [[files]]
 file = "config/jei/world/local/Visual Overhaul Test/lookupHistory.json"
 hash = "5ab65e52d14bc20d4e71cb1ae0536c1daeb44d925163e269ed51b0592d1d2b10"
+
+[[files]]
+file = "config/jei/world/local/Warden Test 23/lookupHistory.json"
+hash = "dbc9a7cd595d697d03a3658c19d32e3fd0daf8f4a764aa2f9681feb18fae9aec"
 
 [[files]]
 file = "config/jei/world/local/Weapon Test/lookupHistory.json"
@@ -5514,7 +5390,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "411659666086c8d32c835528ee0c6654d70c510eb98f293ca7d8d9ffd47bde1b"
+hash = "6982348a852c39bc00c75f5f2600b4479a11ebbbbc8a3b82ecc0987370dbad45"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5621,8 +5497,16 @@ file = "config/obscuria/cache/aquamirae-keepsakes.json"
 hash = "1be1a2361ff9cef42c36b3c13f596110bf443552e080903ef3058401bbd66815"
 
 [[files]]
-file = "config/obscuria/loot_journal-client.toml"
+file = "config/obscuria/loot_journal-client-1.toml.bak"
 hash = "b9033fe58059c84f0c86da6de186534aed28015dd6dc81126b1ba5e39e9d2fd5"
+
+[[files]]
+file = "config/obscuria/loot_journal-client.toml"
+hash = "674159b294adfe8d16c73c8d14050abaf62f5277bbbebf5fddf3b97a314b015b"
+
+[[files]]
+file = "config/obscuria/loot_journal-server.toml"
+hash = "a2cc4202061445de8051b6478be54de9969da95f168edb55a240e429789a8709"
 
 [[files]]
 file = "config/obscuria/loot_journal-themes/Classic.json"
@@ -5734,7 +5618,7 @@ hash = "8f8f5ae1700165be736a76bfd2ad767b8090b55d440c8140fe37ab1a213d668e"
 
 [[files]]
 file = "config/particull-discovered.json"
-hash = "a8891c1c09b17d764de2dee979ba640ce7d43ca2c2c9fea1eba36c08124a419b"
+hash = "8e3db63a885a30b6b23e1f3dc6ff04afdb4e6a3059857a61c37d9d4b49a21bb4"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -5802,7 +5686,7 @@ hash = "013ea912e47cc8b99ad76ec56ba142a7d67dae45e0fc7dccb61f5796704a2308"
 
 [[files]]
 file = "config/questlog-client.toml"
-hash = "af4176db100f155d09f7e576ae3c42929e3d6aeb3d54863ab33e8b0fdb88b733"
+hash = "43ba3740ee0e3fdb8b9d4295d653cbb0fb305e07def7ead8178c6b1b2a315e61"
 
 [[files]]
 file = "config/questlog.zip"
@@ -5870,7 +5754,7 @@ hash = "b4172ac4a46361baa6d5b12c647c091f12910d6c7c86461a3e586e8c914940df"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/cobblegen_galore.json"
-hash = "d0593e9c903c6848ab7674cf09a4171e910b0e8f45b281f54aaf1704c8e7f2bc"
+hash = "79345dcacec99ca14cafcaeaa076af7e8b6a523890ff27b82ab5e7e33c732b3f"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/dimensional_doors.json"
@@ -6089,6 +5973,10 @@ file = "config/questlog/quests/envelope/using_payback_tags.json"
 hash = "cf4f719647e22cb2e0c0cf9d87fdf008cfe0ce868bfddf8410f7c54372088f6a"
 
 [[files]]
+file = "config/questlog/quests/farming/greenhouse.json"
+hash = "a4ccc0af07cf4c2b490fbc08f74988db5c94ee08a6b4fcf06d507fcc964dc443"
+
+[[files]]
 file = "config/questlog/quests/farming/hoe.json"
 hash = "95c11bb8bf86bd2f9ff8f7fa7870d369c0e944c2e1a959b558c270a2929e29c5"
 
@@ -6194,7 +6082,7 @@ hash = "397d5ce8d69b1ee06b72951b6f98ec95c452c9211de5bc946bd3fca3536774c2"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/death.json"
-hash = "28b36e43bbb42e1744f819b9126656c2afccddf000c2848ac9eb651e22b2c4ff"
+hash = "606f528aa0a96a59798a554054920dc586416363021e579124d7a9ce71f0f259"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/eccentric_tome.json"
@@ -6206,7 +6094,7 @@ hash = "2ef2220b7f26da1c0e348e8cafcd960811f68805fb914e5b2d4c1de6a4bd6388"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/get_rocks_or_pickaxe.json"
-hash = "91446cf15b693abe64a3851ea8efb32bd126924c463b48cccf7f965f36c8a875"
+hash = "5776e0ce7836c96154f411fda64bf36a0057381716e45343e908419c29793e62"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/hackersandslashers.json"
@@ -6214,11 +6102,15 @@ hash = "c1d22afd265b6c42eafabc11de29d403a5bf543f206a8b083275cda0640a0024"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/how_much_wood.json"
-hash = "9859b98d951bfbfa27e77644f81da1181a46fb23fbe45b2bff3ba8b62498d233"
+hash = "5f2830d9084e98239838bbc5f1c75bb1d4521a46ae1dfb4c92c563a4ab167ab0"
+
+[[files]]
+file = "config/questlog/quests/fresh_beginnings/jei.json"
+hash = "67a5ee75a647a3027cd65713b2b357fae4fe7d9d73bca4cabd42eecdcdb9eab1"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/main_intro.json"
-hash = "64839fd8a5e4534682a7a366f7a4a1c4961fd48685a726a4a99c0c735cd6323a"
+hash = "b1d815cf61f62dee8b1ca38918c120e4290c2c1a8b7635bb74971212b7dd737f"
 
 [[files]]
 file = "config/questlog/quests/fresh_beginnings/make_campfire.json"
@@ -6271,6 +6163,10 @@ hash = "929c9dfc42d85a72598f181d4239a2a072c8283bd0ef66d5272a933e36dfe4ec"
 [[files]]
 file = "config/questlog/quests/goety/illagers/neollager.json"
 hash = "ae5af7a4f6ad64d83114974968021264e34f681660fc18c7a264a711737c649e"
+
+[[files]]
+file = "config/questlog/quests/goety/illagers/vindicator_chef.json"
+hash = "6510e2e62c34db969d92ec5e106a087a7ac5cb52f6e9fed9d62aa48f9434c0a9"
 
 [[files]]
 file = "config/questlog/quests/goety/second_focus.json"
@@ -6586,7 +6482,7 @@ hash = "a954732e7e76d5cccb62ed88cdeee38018f22679d39c3b4727581551fa4da02b"
 
 [[files]]
 file = "config/raised.json"
-hash = "3d07247984955ab36290f7bd6dcfb5511c780595e694153df7b80776d2d1b026"
+hash = "798290c5846746a35231a7d1701d5fced8ff1b35fe1b5b15790f920712c65589"
 
 [[files]]
 file = "config/realcamera.json"
@@ -6769,6 +6665,14 @@ file = "config/sleepingoverhaul-server.toml"
 hash = "0d34518661c3547d70b31c5806f2f3dfca69a1e9ed0fa9cfa9b507b89b01a773"
 
 [[files]]
+file = "config/sliceanddice-client.toml"
+hash = "765cd3bbbdd6ac865481befc841cf5a494412927d91857eb7561b213aad424d2"
+
+[[files]]
+file = "config/sliceanddice-common.toml"
+hash = "2243b6025389c25e688c28231f4a68342da76f14d1d2da9e601c275203d6708f"
+
+[[files]]
 file = "config/smarterfarmers-common.toml"
 hash = "b7b176461c4484b267d5aaab7f1e4b6cae9990b499313dcce84e7f32f109396e"
 
@@ -6795,6 +6699,14 @@ hash = "5b36aeb152da44539b205ccf3e87f0edf46079f7be97aa677bf53c2f370d62d9"
 [[files]]
 file = "config/sodiumextras-client.toml"
 hash = "36e20bbd61cb7c3831fa5e44a8a37835b6dad44497a9fc2eba5b1cca3760cedb"
+
+[[files]]
+file = "config/sollimepie-client.toml"
+hash = "b79dd9be10b689f9dbfe88a1464adf0fa4897b0e32451c37cc5c798bd506e79a"
+
+[[files]]
+file = "config/sollimepie-server.toml"
+hash = "a209839ef0ce66278b116c8400e73afb763743466d479542540ed798a009a31f"
 
 [[files]]
 file = "config/solonion-client.json"
@@ -7855,6 +7767,22 @@ hash = "da7f62acc72ff2ab363f336b565c086628871de3bcf1dd6b4a893be13b187568"
 [[files]]
 file = "kubejs/assets/tumblrbumblr/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
+
+[[files]]
+file = "kubejs/assets/tumblrbumblr/textures/item/crushed_diamond.png"
+hash = "7812518b9a9fcb7836ac054d4e3f246ef66d3ae167f6bfe50480048afc7c7e95"
+
+[[files]]
+file = "kubejs/assets/tumblrbumblr/textures/item/crushed_emerald.png"
+hash = "c63a8642ecb5dfd4f39d8cb025d89e22fe8912b2626090dba34191adf943f9d8"
+
+[[files]]
+file = "kubejs/assets/tumblrbumblr/textures/item/dirty_diamond_dust.aseprite"
+hash = "869b76eefe7792b0b5cb1b7167522a55b6212688b8c5fb9709b239c7baa039ca"
+
+[[files]]
+file = "kubejs/assets/tumblrbumblr/textures/item/dirty_emerald_dust.png"
+hash = "6fb7f51aa2c0c2d0e974bcd153103ebb42422ae8b795025ee90a0c842394ad82"
 
 [[files]]
 file = "kubejs/assets/tumblrbumblr/textures/item/dirty_raw_diamond.png"
@@ -9445,10 +9373,6 @@ file = "kubejs/server_scripts/gameplay/eye_loot.js"
 hash = "7db63ab1b68c144afaf381484c4830a8159f8da2e96e6a6270d13c5ed67721d2"
 
 [[files]]
-file = "kubejs/server_scripts/gameplay/loot_tables.js"
-hash = "2961b8816ba3ca3d3cd66a9e1aac3c694f5341a8c1c8ff353362dc438d3f25ba"
-
-[[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
@@ -9478,11 +9402,11 @@ hash = "9b23de6090bab573dada7b96522a08750b44fc968dc498d7061f0a39f943dd02"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_changes/ore_excavation_diamond.js"
-hash = "a4f2b37f8703b4ad7d30ba9434a6f3db3b6100e1e6dc0600c340703ce88a7eef"
+hash = "dec6c38d19009189c6bb5f4f2942ddbb9401a969d291732da104791f63996a76"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_changes/ore_excavation_emerald.js"
-hash = "3c7773c33de64fee5041c184b10d6954cd637060a44654a7beb63a5506e72b26"
+hash = "6068de2fe2d326bf79c244ee3f6e7736ef3148420f839482e72d8d26c707f1ea"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_changes/silent_gear_recipes.js"
@@ -9530,7 +9454,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "kubejs/startup_scripts/tumblrbumblr/custom_item_creation.js"
-hash = "75b3de3d20aad7b76855e337ffa15640ca404c0e45ce03c92a05ff9789bcd986"
+hash = "bc1dd134897091c0789bd089a07fb96bce35681c506f57326ed739117414fc48"
 
 [[files]]
 file = "mods/access-denied-api.pw.toml"
@@ -9618,6 +9542,11 @@ hash = "190762b0a6a9e8965a4631b9d7dc0f89001b910e8b5497e44aeb2735e8174c12"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "290882ca7702ca113416f1ca5452b7a4859e1bd5af3df5d2f51bde3255d4cc81"
+metafile = true
+
+[[files]]
 file = "mods/applied-energistics-2.pw.toml"
 hash = "324a033b6d35ccb481cf07a5681df90730e55cee315c21c9b3efb4a48558ac6c"
 metafile = true
@@ -9629,7 +9558,7 @@ metafile = true
 
 [[files]]
 file = "mods/aquamirae.pw.toml"
-hash = "59ffe1c7af6c35c3e31376a4a0f301da1d7ea1825c50507c9b75651784ebbfb9"
+hash = "62990349617df4d25f147ec68d6fd96df7d04638d77c7743371714a75da1dfd7"
 metafile = true
 
 [[files]]
@@ -10294,7 +10223,7 @@ metafile = true
 
 [[files]]
 file = "mods/fragmentum-neoforge.pw.toml"
-hash = "44dbe6f8127781944a990ef7fb76a01a86404b61b153beaf0be0ad611783e7ef"
+hash = "ed91b282c5a2751f631701b48bb0e9c15aa7ff706cd9fc22de444725163d1b43"
 metafile = true
 
 [[files]]
@@ -10689,7 +10618,7 @@ metafile = true
 
 [[files]]
 file = "mods/loot-journal-neoforge.pw.toml"
-hash = "a162463daffe1fc67e42dcc2b94229544cecf039ca8d8a7fc89eb78bf7c10344"
+hash = "48fc1794f9e4f029a2e4df6ff2f28c7752211986f1a9ad7563bc90a6cb093382"
 metafile = true
 
 [[files]]
@@ -10770,11 +10699,6 @@ metafile = true
 [[files]]
 file = "mods/monobank.pw.toml"
 hash = "77ef4dca7de388911a73f879a73098201587c97ebdc388edd0d8035d67b13a46"
-metafile = true
-
-[[files]]
-file = "mods/more-mekanism-processing.pw.toml"
-hash = "7b30f88f492468725009666b14c97f46f74016c4587b099501f6a37449aad946"
 metafile = true
 
 [[files]]
@@ -11173,6 +11097,11 @@ hash = "7bc7942545baeb528f702bed53f293f286888704d19f38cb581d2b0a5c174e06"
 metafile = true
 
 [[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "4cd7877a5b0b18b3174e5e5767432c85b45e95a084ca236b35fc8544e9278caf"
+metafile = true
+
+[[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "e2e3e698d79d0b98f29c6d203db721cb0f8b7aa0c2e17c1db16a96b26be634c8"
 metafile = true
@@ -11235,6 +11164,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "befd9be7f86c1e14b9b3c3f1771399a40d19512025002ad236a0edbc416318e1"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-lime-pie-edition.pw.toml"
+hash = "4a7abc19a1c332d07b4af629aeaa0ebbebdf471ca7e5da55acc07a51cd16295e"
 metafile = true
 
 [[files]]
@@ -11995,6 +11929,18 @@ hash = "b5d01f39dce61c6b30f1bf789c79ed3c8d9f81692f487650af92f8d8742c5bed"
 [[files]]
 file = "resourcepacks/Fresh Vampires/assets/vampirism/textures/models/armor/netherite_layer_2.png"
 hash = "bef167381c875b754534e48533f8938d8dce6f9bbdff86318d1de0143342567d"
+
+[[files]]
+file = "resourcepacks/Fresh Vampires/assets/werewolves/optifine/cem/werewolf_beast.jem"
+hash = "8655e3042184cc604f3275069b2ef3c4cfd7b8574d62e30b56fc3f7c7b0e9d80"
+
+[[files]]
+file = "resourcepacks/Fresh Vampires/assets/werewolves/optifine/cem/werewolf_four_legged.jem"
+hash = "8034657b349efad080645ff2b10fb7705eb878b02a2bc9e2cd8d910cccfb9ffc"
+
+[[files]]
+file = "resourcepacks/Fresh Vampires/assets/werewolves/optifine/cem/werewolf_survivalist.jem"
+hash = "0446a22598d393c2fb9195487a49f5a4630807534e85da7350e3b06ddab9ca49"
 
 [[files]]
 file = "resourcepacks/Fresh Vampires/pack.mcmeta"
@@ -12855,6 +12801,546 @@ hash = "b14815d80242011b07b7c3a909e2d74a425026877e31e555f0572c4c0483988f"
 [[files]]
 file = "resourcepacks/Stay True Extended/assets/regions_unexplored/textures/block/wisteria_log.png"
 hash = "4245a174184daf15ac4f7e87ba790fdb5e0a77e1d6a9d9b114ec1d316d078f50"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/Stay True/acacia_planks.png"
+hash = "1b0e10bc533f5f9fff744b1293a7dc67a489decac707e0a3bd8c511b97eb5736"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/Stay True/barrel_bottom.png"
+hash = "3b2e80f9343171354d5b9009ee81480fc862f0cea42246dba783853ddf946574"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/Stay True/barrel_side.png"
+hash = "f22c3123e75f203e9c673b0167278444cf487eb2c1347651d1f13d9dbecc300e"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/Stay True/barrel_top.png"
+hash = "5a45042f4d0850f3db0e6e80ea4ed218bef967df7903bd88ad801d1ed10a4eef"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/Stay True/barrel_top_open.png"
+hash = "d38419d13c456c94fd145176f2fe7d9ee921c779193a5a846f4a5d5ebde9018b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/acacia_barrel_bottom.png"
+hash = "764d819dc7ee946baa2d99b20518e3a7ea42fcfa80ee5791f6257b0aac647351"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/acacia_barrel_side.png"
+hash = "8ae1ba63852091e64c02b8e51d54136f36e0aab664d174488026984be105e61a"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/acacia_barrel_top.png"
+hash = "1900228a8787a01be8151f7574a54edf60a9c1e76f11a16385a98d164a31944e"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/acacia_barrel_top_open.png"
+hash = "ed389b12c593aaef5ea1633a6085ecdab55b86727b1aec579565041f07ec0995"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/acacia_storage_connector.png"
+hash = "764d819dc7ee946baa2d99b20518e3a7ea42fcfa80ee5791f6257b0aac647351"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/bamboo_barrel_bottom.png"
+hash = "17cb6cda9b9d6bbaaedcb545a8b241e4ef95d2057a0fa38e0c71180e890ce87d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/bamboo_barrel_side.png"
+hash = "0146cc14e8adf140a38b3aa86cb0fe644f21a1ed7cd8ef9de1ae60b9754b547a"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/bamboo_barrel_top.png"
+hash = "1b07a3f1b2119a4456fe0b7877bf6d4cb86614f14efe3542577dc7b6af642b48"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/bamboo_barrel_top_open.png"
+hash = "10e17c3d66ee4fd538191a9837d118b1b028cb07ea26099a8feabd4316d2acb8"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/bamboo_storage_connector.png"
+hash = "17cb6cda9b9d6bbaaedcb545a8b241e4ef95d2057a0fa38e0c71180e890ce87d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_bottom_tintable_accent.png"
+hash = "fda5800e57d05479d4fc8a00cd9aa88fc458fcaf832bbff704bcbc058f5a57de"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_bottom_tintable_main.png"
+hash = "c0459e5d72a6a7189b3f83a9317274a75b0221cf66ab80741b3edef76d8e7141"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_handle.png"
+hash = "1507f2beb29d7acb0bddf4bd5b930dd080053d1d0bd0ad028d1b464c34148e03"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_metal_bands.png"
+hash = "8d487327ead14f34f11b8ed440ed803e9f61590dcab062c06ef2ca5fb0f1b20b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_side_tintable_accent.png"
+hash = "0195bc4db31e87ccc84c41a2471a774eb2d272ef3650b76f7720b396d70fb6db"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_side_tintable_main.png"
+hash = "44259b4c16b9714a3da1aea702b525f01da10fa7fc442c738315da588dc302d7"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_top_tintable_accent.png"
+hash = "90c2edc018d97013d9b654ac9e16246b16375274926d1f3835e34e16bf0fdf1c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_top_tintable_main.png"
+hash = "640d1a050863de1e546e801f67ae4a9bc560ebeb6daadd19a6847d4f05d5b8fe"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/barrel_top_tintable_main_open.png"
+hash = "3ab98eebf64cb1e199b42b5e85603f3c0dcca9cd51f3cca03036028dd67d6193"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/birch_barrel_bottom.png"
+hash = "d3301b2f4ea2b5e7a39562406703dfc9759a34522879886bd77a4bb9af116ca9"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/birch_barrel_side.png"
+hash = "bb74850876600232f089674cb50f7c17cb5361116a5e10df320721fdfc8d301b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/birch_barrel_top.png"
+hash = "04edc22394aa06432e02c6fd841585fc91bc03364d540936f961b185c05c1642"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/birch_barrel_top_open.png"
+hash = "b1d5f64463417aa401431cca13161676b8c51ebb844edb85b3e106ef25a51bf9"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/birch_storage_connector.png"
+hash = "d3301b2f4ea2b5e7a39562406703dfc9759a34522879886bd77a4bb9af116ca9"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/acacia_chest.png"
+hash = "06decb44a19b19a8db916cb9b91a8c4f9bb3975d70e35bb5cf357bbe3789edaa"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/bamboo_chest.png"
+hash = "0776522d0e8f0d35ce57245a6bab2767ebce2d7d82a60dd750c90a494f03b1d5"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/birch_chest.png"
+hash = "2af2c94b64506d8bc55b369d954202721c45e5eff8e7da8886f71e8bc68db56d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/cherry_chest.png"
+hash = "a59b0fe9c31ef3aa9c9021ba88420f258221a11cd981b317643ad50ee45663f5"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/crimson_chest.png"
+hash = "375f5b5d47f76c11a9da20c49662894da9e63b814def745d13e3b564f7e49ca5"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/dark_oak_chest.png"
+hash = "ebd17715aa9441a1b36568192ace49e35525f498d3d5db96614a5dd8d0184dba"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/jungle_chest.png"
+hash = "f05dc313be0dfd98911e97fa656931cd3102cf421a97ff76c4848d527839aec5"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/mangrove_chest.png"
+hash = "8d0c94f476f0ceaf3d836427cac0008a52fc18dcbb7332935ce6efb05454fd90"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/oak_chest.png"
+hash = "dcf723a3c567cc294cd2dbfde4465dee493991930c6d0b80e20f5aacb3b26ef6"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/shulker_box.png"
+hash = "f44f06f216a24f7827686ec24f1625f714b739932b2597887133b79b90d3b9c5"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/spruce_chest.png"
+hash = "affd6d4eeec41bbf658912e2958da1f74a735bd7c30bb883b029286a9850e86d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/tintable_chest.png"
+hash = "466d78a327d195d94612c75ee77cf9e5baec210d3cda07cb953850cd62b8c3fb"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/tintable_shulker_box.png"
+hash = "c50cdd8a3d28aa1b5d19b0da0afe379fd89983b074ff663c1a444b035fbd0897"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/break/warped_chest.png"
+hash = "8eb233718ae016236d089ce88f0f701a1ceeb5d7dd14ff4ca4e6fa992274d7a2"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/cherry_barrel_bottom.png"
+hash = "320b4c9b9cae8fc2afae419c5753d453259e5804638cae3cca544c2c96c11cd7"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/cherry_barrel_side.png"
+hash = "d6664e1a8c60ac76e1a00171ef4cf479358cf50287e2cbf2c15274c8413cfb8f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/cherry_barrel_top.png"
+hash = "495e0a17252eb77d063ddf40637a1850e601a569fa6bbe38d8a018f8c1dc856e"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/cherry_barrel_top_open.png"
+hash = "0c593d0bd0545881b3151cfc7fea7bc893b4e3334cefd85133e0a31d40621ae2"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/cherry_storage_connector.png"
+hash = "320b4c9b9cae8fc2afae419c5753d453259e5804638cae3cca544c2c96c11cd7"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/crimson_barrel_bottom.png"
+hash = "6163785da527bc5fc38fad1feecc7cee0e727f087249ba5bd9c725c7aa2d767f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/crimson_barrel_side.png"
+hash = "c474f1d299fadbc3ff0867bab36055d5b8bb0ab36e6b9db92591138f10ffc8cf"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/crimson_barrel_top.png"
+hash = "e69de83f5476e8017c85ac1d8a478f4927354e0025c4c3772abb2cca328ae71c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/crimson_barrel_top_open.png"
+hash = "74349f70fec9fbef995c663aa423bfdf6f8e814dd1b9a39580abd0ab40d0e016"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/crimson_storage_connector.png"
+hash = "6163785da527bc5fc38fad1feecc7cee0e727f087249ba5bd9c725c7aa2d767f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/dark_oak_barrel_bottom.png"
+hash = "1cb99b090af316589a61dfa185820104b69243bbf7257b61020e56db3df3f53c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/dark_oak_barrel_side.png"
+hash = "fb76599babfdc75dc6094197ce90f807e54823fe1d7ced146c576688d3504043"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/dark_oak_barrel_top.png"
+hash = "75a8103bd6145ed98878aca0ad0ece788c77e3cc4418225265e2370120d78899"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/dark_oak_barrel_top_open.png"
+hash = "fb783454a138df0394151ebebc37b759e6e2cc5c828a498331a5aca3ede8e41e"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/dark_oak_storage_connector.png"
+hash = "1cb99b090af316589a61dfa185820104b69243bbf7257b61020e56db3df3f53c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/jungle_barrel_bottom.png"
+hash = "e9b54d86274f23a5b7b0e1f9582f2bd76700dd7ca82470ec152f1df30726cab7"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/jungle_barrel_side.png"
+hash = "d8a7c378a0855748a6fe5930a73c2a96ce5d3ecd6c6386f9699cbed35ac06e12"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/jungle_barrel_top.png"
+hash = "848dc3ac6da3f1ee3870b0fcb296d62c090afc270926642bab6ca8420157ceb9"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/jungle_barrel_top_open.png"
+hash = "7388111ace78de3cff090ab1d83166cc6fc175994b9a77ee40b880d2e6ab8a7f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/jungle_storage_connector.png"
+hash = "e9b54d86274f23a5b7b0e1f9582f2bd76700dd7ca82470ec152f1df30726cab7"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_acacia_barrel_1_top.png"
+hash = "fe4017d3a99fdc569b4d74970d8dfdc9f1dfac422b6fe1935039272a58372db4"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_acacia_barrel_2_top.png"
+hash = "91c6e9c1292b365b5b9b116b7ae3cec712a627dc5fba4262e2f429af52e6a079"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_acacia_barrel_3_top.png"
+hash = "fb8d335ec92a7cafacfc016829e073e500bcc215172b83a36a05dbfaf3d6a122"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_acacia_barrel_4_top.png"
+hash = "4604708c43edd8557f778e86c192b9692dfcd6ea6181e23c0a56abc3eb411211"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_bamboo_barrel_1_top.png"
+hash = "cb1db9688c33b083d952e7f765dc7fb2fce927114c18c17cedef21f1148b2859"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_bamboo_barrel_2_top.png"
+hash = "d78b881095a0f15eeeffe7871a0ea160c1a2d3f56065f222279613d6a5fb7c40"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_bamboo_barrel_3_top.png"
+hash = "a5f66ad9256320ed65d69d13a44d252dda6e99a919fc808b2599fab7b760e98b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_bamboo_barrel_4_top.png"
+hash = "0f5fac93b1ef5fe23e66b7cc67c2eff2b5c9bb69a78f928dbbcb5c0d9f4e09e7"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_barrel_1_top_tintable_accent.png"
+hash = "27e07d6df0a4d20ae8dd73aa7a5f3b68971d78ff9477270a79289603cf6a0abb"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_barrel_1_top_tintable_main.png"
+hash = "85f020b0d3b8df7cc94562ef539dfde01b54902b5bdbd742e0c5eadcd055fc7d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_barrel_2_top_tintable_accent.png"
+hash = "d7c0aee32330d7bf2fb186318c1a68392d040897bd3f3294c0cc85fb4ef0b898"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_barrel_2_top_tintable_main.png"
+hash = "b938ef270ac06df149ffadd7a67f715c7a0cf3ed45e83d236c817366a3b0cfd1"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_barrel_3_top_tintable_accent.png"
+hash = "835d8e9e7e425bd02eafcbf7f4452b48db6c0764862c67010a325cbe233101f1"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_barrel_3_top_tintable_main.png"
+hash = "5e2f51502fb6098819c86e20204929118f5e32714f91cf8e39ea2c49ed4d7134"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_barrel_4_top_tintable_accent.png"
+hash = "37598fcc5022199777991f5ac5e3635fb9b27a2f1801b06a11da01a476a5797d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_barrel_4_top_tintable_main.png"
+hash = "3664c0367527d4cacd7aa07df1cedbc41f7bfacfd53cac00fb370feea902fd5f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_birch_barrel_1_top.png"
+hash = "5935af20f82dc31827733d939c10af3b6a6d61939198c9d55c0df1c1ee96a32c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_birch_barrel_2_top.png"
+hash = "56e4779468a16096aeb4e024df91468d47431faa39cb27d30a41773117fc7d6a"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_birch_barrel_3_top.png"
+hash = "e36183075615903668250bcb53d5eba4cdb77b0a029b728691f8adcb95198921"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_birch_barrel_4_top.png"
+hash = "ecabc04997256e6d03323a91950ba8741fb6248dd66d40b60c9900ac72db3f05"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_cherry_barrel_1_top.png"
+hash = "25067b019f33f087a456048bdacecc334474c55041fcba4bb4c21bbbe0700eff"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_cherry_barrel_2_top.png"
+hash = "77a1e76965896d6cd85a6ac2b1d8b3950db990a5f37b08250fab9fab254a8bac"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_cherry_barrel_3_top.png"
+hash = "258af2e200a104fbfc5078ded6d5ca1b84eccb57141d6a6982fce5ca35587b89"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_cherry_barrel_4_top.png"
+hash = "a034fb27090d39519ad15d5ff63f85cf3790453e106eed145259aca9a16b2252"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_crimson_barrel_1_top.png"
+hash = "aeb0248a100cbdbada414002f86d8299a329c9ab022286b0cba8de9c66fea4e0"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_crimson_barrel_2_top.png"
+hash = "64117650bca9886060260539f18bc20d676630316a2e1d0ed923c4b1561a0c55"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_crimson_barrel_3_top.png"
+hash = "4fde00c7bb17ef83f9dea619bbe023c3748d0cd5d84779d3658462baece54479"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_crimson_barrel_4_top.png"
+hash = "4b0f091f6dd4f8d57d24bcfc99a618fa1e81421aa9d11d78edbe4f5bae7a9871"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_dark_oak_barrel_1_top.png"
+hash = "77ef0f59b657db09aa5b3a08204e64a6d5bcab5d54722e2f78c09a3163719807"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_dark_oak_barrel_2_top.png"
+hash = "b3ed6a1c05c915f9abbe43ea52f00c66f6c902924488ac57a7ea715c979a6c33"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_dark_oak_barrel_3_top.png"
+hash = "271a62d57cf5d205df3d9dcd535081043b55a63098a323ab0864bd1a7b89024a"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_dark_oak_barrel_4_top.png"
+hash = "a3f6a5d6794a165954715c86f627d941bb27bab0e0644990be91ba788d2c7dd2"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_jungle_barrel_1_top.png"
+hash = "7eb2037273f85ab41f5072fc94e3aaa2e6033851c42a326dd44965bace1ed342"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_jungle_barrel_2_top.png"
+hash = "54d469c3bd252f4a2bff000e164df1592876b8dd6f2a81eeba809e2f39e59c32"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_jungle_barrel_3_top.png"
+hash = "553418c0d317292839d224ac6397cec8dbb501d707477d95ef6e8124df0f3024"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_jungle_barrel_4_top.png"
+hash = "324bc2212af45984cdd2ab794f27d09325162b5fab37cd6703a01ad0a74f7d21"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_mangrove_barrel_1_top.png"
+hash = "cb3e3794dd3606b8b7e73392b5f4786481b83adf2bf2f1b3989f8bfa25c99fe1"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_mangrove_barrel_2_top.png"
+hash = "8540d68e03c5c443740a7f35c4c8d5b9d31603ae053a2ff2c5777b4377584d9f"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_mangrove_barrel_3_top.png"
+hash = "964180a10cf93700a0313cbd768a234331d713effcf40209f529f5ead5ac56cb"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_mangrove_barrel_4_top.png"
+hash = "181f2357d9d004abb26b36c9ae657370255c79aa19347f7b86c5f017d7fbce18"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_oak_barrel_1_top.png"
+hash = "10513752e5b19ac5e1d992282b0bb0ebb2733a0f2940b237946ec53cb6973d55"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_oak_barrel_2_top.png"
+hash = "198b5086689a96661007e6382ecbfee56c18deebfc9bf179a66fe4bcaf246d5b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_oak_barrel_3_top.png"
+hash = "47d573537791fe852e8ff355905ba54976cbcfec7bd2f0245adc7ddb692c8355"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_oak_barrel_4_top.png"
+hash = "e6ae471d89960df0582c7e09faaab6b0e8aaa6345b3342e4d39752d6fced8743"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_spruce_barrel_1_top.png"
+hash = "81619b5cb02bbea8d2bea4a93932135af7a396dea68fa9bfec34f551d6325795"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_spruce_barrel_2_top.png"
+hash = "cb6c1fa632bfd5ad62182744068f84f38532a5e9e87c60621ef6214aa9cc933c"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_spruce_barrel_3_top.png"
+hash = "14bb1c9fa8ff6b39d0c38ff4b1acb7c330f969ddf9c1aedf2d8ae8fa6cf4942b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_spruce_barrel_4_top.png"
+hash = "8386f340090cc4050f2dcd339088268df539ba73470a342a5170e8b49dcef3fb"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_warped_barrel_1_top.png"
+hash = "bfec08497cb916c9ca7140e20c0e710e16d6f7d2404d0109e1a5dfd1fc72741d"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_warped_barrel_2_top.png"
+hash = "2a14a2221d48356f2d1aa7f3a4efee96211338b01235f72a41a09b896362021b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_warped_barrel_3_top.png"
+hash = "95976c1977f7137cf959a63a9a0687799242bd23e1b4f02a84ded2940296b871"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/limited_warped_barrel_4_top.png"
+hash = "163d3adc665f83fc398583abca80d3ed55a14bb3da2d5e4c3b83e5f47fd77cc0"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/mangrove_barrel_bottom.png"
+hash = "f6fcf188695c6ac71b66c6c1e39f2b8ee2e25d7b7ec83b440449294a5b79758b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/mangrove_barrel_side.png"
+hash = "365500a518ed7ec2e2cfbec6e4af5b18b99da3bb27cfa63ec382f1d99c95bb63"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/mangrove_barrel_top.png"
+hash = "ebc4a826fc26a1f49fb7788e53299fc950a84cad727b61a87047bb9210779df1"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/mangrove_barrel_top_open.png"
+hash = "5b823358d41f2a174eebf11bb788133e2d70aae9d5289d5736761bbb978ebd1e"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/mangrove_storage_connector.png"
+hash = "f6fcf188695c6ac71b66c6c1e39f2b8ee2e25d7b7ec83b440449294a5b79758b"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/oak_barrel_bottom.png"
+hash = "24158d759345edef0ef414f77c5091b2f470e7d8762d831609651c6c59417d40"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/oak_barrel_side.png"
+hash = "ab40894cce7d0bb7b5f384a1f3fd6b4dae638818b068451fb35d0f262c3078c9"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/oak_barrel_top.png"
+hash = "aa2003b704986c6c49fc461fbc8d4f7c20d56663d9ddbd8b179c3c7ed2b4df50"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/oak_barrel_top_open.png"
+hash = "0972bfe8b1f562d960c21fd9ceb50af764947caadfa4af0b5546adbd50fa7bd0"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/oak_storage_connector.png"
+hash = "24158d759345edef0ef414f77c5091b2f470e7d8762d831609651c6c59417d40"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/spruce_barrel_bottom.png"
+hash = "274ec1c8cb8b79fa2f82634863043a45c7630c1f6cc44494e60267cab83d7481"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/spruce_barrel_side.png"
+hash = "fd546bd678a3c2b6b61695d874e6adb48e94b7dd281b6bf0d0a3c49ee92a6056"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/spruce_barrel_top.png"
+hash = "086e979cd3723f2be1f3e1bf28ff3ead73f0fd9dbc6ff9d474f4776a9ec9a218"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/spruce_barrel_top_open.png"
+hash = "ea93f7205bf230cc9fbb6355f9ff004b60c3a3ed71680af9cd868e7df2725850"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/spruce_storage_connector.png"
+hash = "274ec1c8cb8b79fa2f82634863043a45c7630c1f6cc44494e60267cab83d7481"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/warped_barrel_bottom.png"
+hash = "d1fad9880f9fbde3a0877f173df012dee93a3066ba4ed988f4a6751c0318b9d2"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/warped_barrel_side.png"
+hash = "8dade1c439431541dfeeb760e67f4c608373a537d01d15f5f128a8e3c0715588"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/warped_barrel_top.png"
+hash = "244dd20ce14443d59f769ee5cbaca01e6d70f999bd5b1f1f790846421b82e291"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/warped_barrel_top_open.png"
+hash = "802bed6de2fd43380c9cdbbb820336009efbd372ef6393430776d0863ecc25b2"
+
+[[files]]
+file = "resourcepacks/Stay True Extended/assets/sophisticatedstorage/textures/block/warped_storage_connector.png"
+hash = "d1fad9880f9fbde3a0877f173df012dee93a3066ba4ed988f4a6751c0318b9d2"
 
 [[files]]
 file = "resourcepacks/Stay True Extended/pack.mcmeta"

@@ -31,10 +31,6 @@
   "rewards": [
     {
       "type": "questlog:item",
-      "name": "1 Emerald",
-      "icon": {
-        "item": "minecraft:emerald"
-      },
       "item": "minecraft:emerald",
       "count": 1
     }

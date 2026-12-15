@@ -1,0 +1,39 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "goety:neollager",
+      "range": 5,
+      "name": "Create a Neollager"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "goety:ominous_pyre"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:entity_approach",
+      "entity": "goety:vindicator_chef",
+      "range": 5,
+      "name": "Create a Vindicator Chef"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "name": "1 Emerald"
+    }
+  ],
+  "title": "Even villains need to eat.",
+  "description": "Hungry? Well, so are your servants, I would assume. And it wouldn't be right as a leader to leave them scavaging for food. I believe it's only right for them to have their meals, and what better role is there for this than a chef?\nYes, The §lVindicator Chef§r is a specialized variant of the Vindicator that can not only defend itself with trusty utensils, but can cook food given to them directly or through a chest assigned bound to a Waystone. They can then distribute this food among your legions.\nA Vindicator Chef, being a Vindicator, must be trained from a Vindicator, not a Neollager.",
+  "icon": {
+    "item": "goety:ominous_pyre"
+  },
+  "chapter": "goety",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

@@ -3,5 +3,7 @@
   {"ingredient":{"id":"goety:cursed_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"recipe":"apotheosis:salvaging_table","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
   {"ingredient":{"id":"echo_warrior:test_echo_summoner"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"goety:waystone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+  {"recipe":"goety:waystone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:water_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:mechanical_harvester"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
