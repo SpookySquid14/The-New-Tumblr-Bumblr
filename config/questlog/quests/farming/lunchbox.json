@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sollimepie:lunchbag"
+    }
+    
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sollimepie:lunchbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Not Full Yet?",
+  "description": "Is the lunchbag not doing it for you? Perhaps your diet is so diverse, 5 foods simply won't cut it. In that case, §lyou can take your lunchbag and surround it with 6 iron ingots to craft a Lunchbox.§r\nThe Lunchbox acts the same as the lunchbag, but has an increased inventory size, able to hold up to 9 different foods.",
+  "icon": {
+    "item": "sollimepie:lunchbox"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

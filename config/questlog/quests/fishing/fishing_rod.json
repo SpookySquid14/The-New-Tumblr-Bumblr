@@ -1,8 +1,8 @@
 {
   "prerequisites": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:fresh_beginnings/main_intro"
+      "type": "questlog:item_obtain",
+      "item": "minecraft:string"
     }
   ],
   "objectives": [

@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:rich_soil"
+    }
+    
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "supplementaries:planter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Side Gig",
+  "description": "With Rich Soil, a lot can be done when boosting your crop yield. But say you have one plant that doesn't require a whole farm. Or maybe you simply want to bring it indoors for decoration and easy access. §lWell, look no further than the Planter.§r\nThe Planter acts like rich soil, gaining all the benefits from it. Where it differs is that you can plant any crop in it, and that crop will not need to receive water. Like Rich Soil, you also cannot trample whatever is in the pot.",
+  "icon": {
+    "item": "supplementaries:planter"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

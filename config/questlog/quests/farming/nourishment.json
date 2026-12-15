@@ -1,0 +1,29 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:effect_added",
+      "effect": "farmersdelight:nourishment"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Learn About Nourishments"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "That Nourishing Feeling",
+  "description": "You've had a nice meal, haven't you? You've likely noticed the yellow aura around your hunger bar if that's the case. §lThis is Nourishment§r, a special effect from Farmer's Delight. Nourishment, when active, pauses the hunger bar. So long as you have the effect, your hunger will not go down, no matter what you do. The best source of this effect is fufilling meals.",
+  "icon": {
+    "texture": "farmersdelight:textures/mob_effect/nourishment.png"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

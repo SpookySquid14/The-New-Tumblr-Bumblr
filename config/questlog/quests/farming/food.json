@@ -1,0 +1,31 @@
+{
+  "title": "Eating Out",
+  "description": "Feeling peckish? Or maybe you're just longing to regenerate some of that health you've lost. Well, the solution is simple, you just need to eat! Yes, health can be regenerated from eating, but more than that, §lyou will obtain certain buffs from eating a variety of filling foods thanks to Spice of Life.§r\nYou can view your Current Food Diversity through the §lFood Book, crafted with a book and a potato.§r Some early benefits are increased speed and health.",
+  "icon": {
+    "item": "sollimepie:food_book"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sollimepie:food_book"
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:damage_taken",
+      "required_amount": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:apple",
+      "count": 5
+    }
+  ],
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

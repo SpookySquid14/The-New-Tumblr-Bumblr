@@ -1,0 +1,38 @@
+{
+  "prerequisites": [
+    
+    {
+      "type": "questlog:or",
+      "objectives": [{
+      "type": "questlog:item_obtain",
+      "item": "#c:foods/raw_meat",
+      "amount_required": 2
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "#c:foods/vegetable",
+      "amount_required": 5
+    }]}
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:stove"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "That's Hot",
+  "description": "Alllllright, let's get into the good stuff. It's time to cook! Now, before you get cooking, you need a consistent heat source. Campfires come to mind, but they extinguish after some time. For a more permanent solution, it's time to look at getting a §lStove, crafted with bricks, iron ingots, and a campfire.§r\nUp to 6 raw foods can be placed on a stovetop, allowing it to act as a sort of upgraded campfire. However, the more notable function is §lto act as a constant heat source force things like pots and pans.§r",
+  "icon": {
+    "item": "farmersdelight:stove"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

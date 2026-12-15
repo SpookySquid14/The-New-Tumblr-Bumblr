@@ -1,0 +1,31 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sollimepie:lunchbox"
+    }
+    
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sollimepie:golden_lunchbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Fill You Up",
+  "description": "Even the lunchbox isn't enough, is it? Well if that's the case, §lyou can take your lunchbox and surround it with 6 gold ingots to craft a Golden Lunchbox.§r\nThe Golden Lunchbox acts the same as the Lunchbox, but has an increased inventory size, able to hold up to 14 different foods.",
+  "icon": {
+    "item": "sollimepie:golden_lunchbox"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

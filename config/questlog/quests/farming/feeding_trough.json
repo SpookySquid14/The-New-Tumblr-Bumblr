@@ -1,5 +1,31 @@
 {
   "prerequisites": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+      "type": "questlog:entity_approach",
+      "entity": "minecraft:cow",
+      "range": 6
+    },
+        {
+      "type": "questlog:entity_approach",
+      "entity": "minecraft:sheep",
+      "range": 6
+    },
+        {
+      "type": "questlog:entity_approach",
+      "entity": "minecraft:pig",
+      "range": 6
+    },
+        {
+      "type": "questlog:entity_approach",
+      "entity": "minecraft:chicken",
+      "range": 6
+    }
+      ]
+    }
+    
   ],
   "objectives": [
     {

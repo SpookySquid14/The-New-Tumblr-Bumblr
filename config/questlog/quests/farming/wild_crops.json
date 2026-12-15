@@ -8,7 +8,7 @@
   "objectives": [
     {
       "type": "questlog:or",
-      "conditions": [
+      "objectives": [
         {
           "type": "questlog:item_obtain",
           "item": "minecraft:carrot",

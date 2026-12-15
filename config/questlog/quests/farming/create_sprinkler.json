@@ -1,0 +1,38 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:fluid_pipe"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mixer"
+    }
+  ],
+  "objectives": [
+
+    {
+      "type": "questlog:item_obtain",
+      "item": "sliceanddice:slicer"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sliceanddice:sprinkler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Wait why is Create here?",
+  "description": "Uh... anyways.\nIf you've worked with Create, you'll probably be happy to know that farming and cooking can be automated through usage of a few new devices.\nThe first of these items is the Slicer. §lWhen supplied with a compatible item such as a knife, the Slicer will cut any item place under it, whether that be on a belt, a basin, or a depot.§r This actions is much like that of a cutting board.\nSecond, we have the sprinkler. Used to cap off a pipe, the Sprinkler will douse any blocks or entties below it with whatever liquids are piped through. This can be used to keep farmland watered without a direct source of water, or to spray fertilizer, §la new liquid mixed from water and organic compost. When sprayed onto the ground, liquid fertilizer acts like bonemeal.§r",
+  "icon": {
+    "item": "sliceanddice:slicer"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

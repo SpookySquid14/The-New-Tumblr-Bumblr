@@ -1,0 +1,29 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#farmersdelight:straw_harvesters"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:straw"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Pulling Straws",
+  "description": "You should have obtained a knife by now, which is good. When harvesting crops through right clicking, holding a knife in your hand while harvesting crops such as wheat or rice will also give you §lStraw, a useful crafting material.§r. From this, you can craft a variety of different blocks and items, such as canvas, which can be used to make signs and books among other things. But for now, just focus on getting your fill of the byproduct",
+  "icon": {
+    "item": "farmersdelight:straw"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

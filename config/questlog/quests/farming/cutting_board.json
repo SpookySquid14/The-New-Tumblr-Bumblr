@@ -1,0 +1,29 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#farmersdelight:straw_harvesters"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:cutting_board"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Knifeplay",
+  "description": "You often want to get the most out of your meat, or cook dishes that require processed ingredients. To obtain these ingredients, you can §lcraft a cutting board with planks and sticks.§r\nOnce you've obtained a cutting board, place it down and place a viable ingredient, such as raw beef or mutton, and right click with the appropriate tool. Doing so, you'll be given its chopped up forms. This can be done for more than just food. Flowers, leather gear, and even gems like amethyst can be broken down with their respective tools.",
+  "icon": {
+    "item": "farmersdelight:cutting_board"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

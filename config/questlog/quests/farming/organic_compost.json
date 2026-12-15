@@ -1,0 +1,34 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:straw",
+      "required_amount": 2
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:organic_compost"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:rich_soil"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Making Something From What's Leftover",
+  "description": "You've got straw, which means you probably have a farm, right? Well, I'd say it's about time we get into the good stuff.\n§lRich Soil is a special type of dirt that acts like automatic bonemeal for plants on top of it.§r This means it will periodically act as if you had used bonemeal, speeding up growth amongst crops by spectacular amounts. It also cannot be trampled like normal soil.\nYou cannot directly craft Rich Soil. Instead, §lyou must use rotten flesh, bonemeal, and straw to craft Organic Compost.§r This compost must then be placed and left to decompose over time. It is possible to speed up the process. Things like being in sunlight, being adjacent to water, and being adjacent to other organic compost, rich soil, or mushrooms.",
+  "icon": {
+    "item": "farmersdelight:organic_compost"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

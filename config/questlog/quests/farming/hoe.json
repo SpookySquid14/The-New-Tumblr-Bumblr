@@ -1,11 +1,20 @@
 {
   "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#c:seeds"
+    }
   ],
   "objectives": [
     {
       "type": "questlog:item_obtain",
-      "item": "#minecraft:hoe",
+      "item": "#minecraft:hoes",
       "name": "Obtain Hoe"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "#farmersdelight:straw_harvesters",
+      "name": "Obtain Knife"
     }
   ],
   "rewards": [
@@ -22,6 +31,5 @@
   "chapter": "farming",
   "sort_order": 0,
   "toast_on_unlock": true,
-  "toast_on_complete": true,
-  "show_popup_on_unlock": false
+  "toast_on_complete": true
 }

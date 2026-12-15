@@ -1,0 +1,29 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:stove"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:cooking_pot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Boiling Over",
+  "description": "You've obtained a stove, that's good. Now, there are two main options for food, one of which §lis a cooking pot, crafted with a 2 bricks, 5 iron ingots, a wooden shovel, and a bucket of water.§r\nThe Cooking Pot is the main way of cooking complex meals. Place the pot on a heat source and put in ingredients, then wait. Once the meal has been cooked, you can place a suitable container such as a bowl, and you will obtain the serving. Check JEI for the recipes and containers required.",
+  "icon": {
+    "item": "farmersdelight:cooking_pot"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

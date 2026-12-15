@@ -1,0 +1,29 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:stove"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:skillet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Fry Time",
+  "description": "You've obtained a stove, that's good. Now, there are two main options for food, one of which §lis a skillet, crafted with a brick and 4 iron ingots.§r\nThe skillet can be used to heat up food either by being held in one hand with food in the offhand and holding right click near a heat source, or by placing the skillet down on a heat source and placing food in the skillet. The skillet cooks quickly, but only cooks one item at a time.",
+  "icon": {
+    "item": "farmersdelight:skillet"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

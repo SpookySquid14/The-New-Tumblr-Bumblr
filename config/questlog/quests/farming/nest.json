@@ -1,5 +1,10 @@
 {
   "prerequisites": [
+        {
+      "type": "questlog:entity_approach",
+      "entity": "minecraft:chicken",
+      "range": 6
+    }    
   ],
   "objectives": [
     {

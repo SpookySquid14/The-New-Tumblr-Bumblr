@@ -1,0 +1,43 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "effect": "farmersdelight:rich_soil"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:red_mushroom"
+        },
+        {
+          "type":"questlog:item_obtain",
+          "item":"minecraft:brown_mushroom"
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "farmersdelight:main/get_mushroom_colony",
+      "name": "Trim a Fully Grown Mushroom Colony"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Suspi—",
+  "description": "Of all ingredients, mushrooms can be rather hard to farm consistently. They cannot be planted traditionally like seeds and require specific conditions to be placed at all. Well, do not worry. §lBy placing mushrooms on rich soil, they will grow into mushroom colonies, a renewable source of mushrooms.§r To harvest from a colony, simply trim it with shears or a knife.",
+  "icon": {
+    "item": "farmersdelight:red_mushroom_colony"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true
+}

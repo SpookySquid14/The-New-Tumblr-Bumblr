@@ -1,0 +1,32 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#c:foods",
+      "required_amount": 5
+    }
+    
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sollimepie:lunchbag"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Someone's Hungry",
+  "description": "With Spice of Life, you are rewarded for eating a variety of different foods. However, you may be wondering, if you have so many foods, won't your inventory become bloated? Well, not to worry, §lbecause with 6 pieces of paper, you can craft a Lunchbag.§r\nThe Lunchbag can be opened by right clicking while crouching, and it has 5 slots. You can put any foods in these slots, and the Lunchbag will pick from them itself when you eat from it, which is done as if it were any other food. §lOne important thing to know is that the lunchbag is incompatible with items such as Sophisticated Backpacks's Feeding Upgrade.§r",
+  "icon": {
+    "item": "sollimepie:lunchbag"
+  },
+  "chapter": "farming",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

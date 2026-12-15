@@ -1,5 +1,10 @@
 {
   "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#c:seeds",
+      "required_amount": 16
+    }
   ],
   "objectives": [
     {
