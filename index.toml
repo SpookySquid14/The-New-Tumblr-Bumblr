@@ -538,7 +538,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "012ae7320233e1cfe8e0100ebe6343c5e53023745ab7ee591b42fe2512a71067"
+hash = "8a1ad5bfc37cd8d9d970bfd55ddb875bc3e4881ae992da6252f0b69bb57b8c04"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1782,7 +1782,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "6cd4facb0c1d0ad156fa023ce41479be60c73edd96fd05063830c34bfc4be351"
+hash = "b037aaef9e5855decf1afa5c90e8c2bed31628d075163ed5c400c3d11c827aec"
 
 [[files]]
 file = "config/clickadv.json"
@@ -3834,7 +3834,7 @@ hash = "caca6b5af9b692279c3a1d08ff65f424b28138087d2db26314d9e1b43605a8b5"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "f4fe086523c05f584825f3f2d9e162ff9d4e2c9b711ba702e550becb2d0105af"
+hash = "4461e73736e066d558142bd95b68a35c0e0ed2aa8ca0fab18d9bb168db52e707"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4318,7 +4318,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "eb45876c5e628fe844b21174109c87cfa13b4929060162de9d2e5120ac18f604"
+hash = "89b08f9b0dd668db19f94caf525405777d168ff5af009d6a933ed024229a454d"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -4566,11 +4566,11 @@ hash = "456fff8b73b397851bddc6d9800ea268464fe80a2926d4835ac75d4e12848db1"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/bookmarks.json"
-hash = "664d4236f02e0d9476abca56c0f2bc8907975430b32272691bed869f726a48c5"
+hash = "d4066587d89a994d48a548ed7818ea4de0c8551a2c2a1f394d4c460f0214b81b"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/lookupHistory.json"
-hash = "059e85c82c860c1b17812fd31445b1b3e226c1e386787fd18a23db9900c86050"
+hash = "c330f05b732734126aaea15d015de024b85408dd3fc0bdba1fb25a20bb78ec7e"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -5398,7 +5398,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "fa74d3d4e64a575c280e94307045b15b186b4a7da3344b139ad5da00590b8123"
+hash = "5e9b08761caac8e43ff417a4f445a40c24a5ea7f481a7b5702e9772462e2a4be"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5694,11 +5694,7 @@ hash = "013ea912e47cc8b99ad76ec56ba142a7d67dae45e0fc7dccb61f5796704a2308"
 
 [[files]]
 file = "config/questlog-client.toml"
-hash = "069d8cbe8720ab085016a386f74e7152f8e27f562650744a37499413e7af70e4"
-
-[[files]]
-file = "config/questlog.zip"
-hash = "7b8e8bee42e967a4494e0a92fb9dd5ed0519206d2f4d90805874f6d9281a1fc1"
+hash = "c93d9cc830dd159f88ffad3cc1c81102e4da2aa3c8a8f0826f9fcc92cc1f1446"
 
 [[files]]
 file = "config/questlog/chapters/aquamirae.json"
@@ -6006,7 +6002,7 @@ hash = "7d06da7755dffe58bfbfc619664c011bb05a21806d104e29a6450c3ef3b9f719"
 
 [[files]]
 file = "config/questlog/quests/farming/greenhouse.json"
-hash = "a4ccc0af07cf4c2b490fbc08f74988db5c94ee08a6b4fcf06d507fcc964dc443"
+hash = "5cb5f31495a787171b22082047d71520fe280422dfb080273968e22e2fe36d59"
 
 [[files]]
 file = "config/questlog/quests/farming/hoe.json"
@@ -6042,23 +6038,23 @@ hash = "735d4875b3147146b11ddbc9ea4d5335020ee4ffc8441e49e7200e4d3eae0af1"
 
 [[files]]
 file = "config/questlog/quests/farming/seasons.json"
-hash = "33012bf2890399eb2ae4463047844c7aee6bd3a1088b0d03b8269ef6f1ec0bb7"
+hash = "fc16480f7514380c26757b14b30c2b3438ab7fbbfd085a7b5ba13837c2084d67"
 
 [[files]]
 file = "config/questlog/quests/farming/seasons_autumn.json"
-hash = "ff1c7ddf8e47fc27b5917387249f64cf456695638aaa96976ca4dd84e8c6d943"
+hash = "668d4a628d8398618202aa138be873a850b327b60574ec650ca08757ed61a560"
 
 [[files]]
 file = "config/questlog/quests/farming/seasons_spring.json"
-hash = "7255e0baf12ec13f38702d9f936bd667cff4a0d30ebf84786d17c8500e111339"
+hash = "99cbf35fb95dce64ef1e8f6c1b28d8de7c17dac5becda0bd1d37ff030518ea80"
 
 [[files]]
 file = "config/questlog/quests/farming/seasons_summer.json"
-hash = "2ab50d997d3621e7bd9e90b06420d90d78dae4f4730bef43ff14b345c6ba9ed0"
+hash = "6980aab8e1986800691eb01089a74a547e5fe2d890ab56d780e697b8d64a639e"
 
 [[files]]
 file = "config/questlog/quests/farming/seasons_winter.json"
-hash = "c45a4c31b0279cbc16f7b3e6e8479a252f5e369dcd64fa7e94261bf9cb0616af"
+hash = "261694bdfc3507a45b91ee006af9fad36e81415e93b66661a529826eec8eb087"
 
 [[files]]
 file = "config/questlog/quests/farming/seed_pouch.json"

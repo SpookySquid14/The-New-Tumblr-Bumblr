@@ -1,9 +1,9 @@
 {
   "prerequisites": [
-        {
-          "type":"questlog:advancement",
-          "advancement":"eclipticseasons:quests/summer_start"
-        }
+          {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farming/seasons"
+}
   ],
   "objectives": [
         {

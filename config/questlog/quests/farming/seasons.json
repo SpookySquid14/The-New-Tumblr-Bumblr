@@ -1,26 +1,6 @@
 {
   "prerequisites": [
-    {
-      "type": "questlog:or",
-      "objectives":[
-        {
-          "type":"questlog:advancement",
-          "advancement":"eclipticseasons:quests/spring_start"
-        },
-        {
-          "type":"questlog:advancement",
-          "advancement":"eclipticseasons:quests/summer_start"
-        },
-        {
-          "type":"questlog:advancement",
-          "advancement":"eclipticseasons:quests/fall_start"
-        },
-        {
-          "type":"questlog:advancement",
-          "advancement":"eclipticseasons:quests/winter_start"
-        }
-      ]
-    }
+   
   ],
   "objectives": [
     {

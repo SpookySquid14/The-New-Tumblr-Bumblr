@@ -5,5 +5,6 @@
   {"ingredient":{"id":"echo_warrior:test_echo_summoner"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"recipe":"goety:waystone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
   {"ingredient":{"id":"minecraft:water_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:mechanical_harvester"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"create:mechanical_harvester"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedbackpacks:advanced_tool_swapper_upgrade"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

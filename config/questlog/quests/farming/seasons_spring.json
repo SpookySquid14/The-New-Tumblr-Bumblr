@@ -1,10 +1,9 @@
 {
   "prerequisites": [
-        {
-          "type":"questlog:advancement",
-          "advancement":"eclipticseasons:quests/spring_start",
-          "name":"Plant Wheat Seeds"
-        }
+{
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farming/seasons"
+}
   ],
   "objectives": [
         {

@@ -18,6 +18,10 @@
         {
           "type":"questlog:advancement",
           "advancement":"eclipticseasons:quests/winter_start"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:glass"
         }
       ]
     }
