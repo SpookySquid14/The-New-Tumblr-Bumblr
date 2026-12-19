@@ -1,0 +1,15 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"farmersdelight:golden_knife"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"redomesticate:collar_tag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"redomesticate:pet_bed_white"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"redomesticate:pet_bed_lime"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"redomesticate:pet_bed_red"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:peridot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:jewelcrafting_station"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:lapis_lazuli"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"deeperdarker:resonarium_upgrade_smithing_template"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:recipe","components":"{\"irons_jewelry:stored_pattern\":\"irons_jewelry:improved_gemset_ring\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"goety:soul_burn","show_icon":true,"duration":600},"type":"net.minecraft.world.effect.MobEffectInstance","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:necklace","components":"{\"irons_jewelry:jewelry_data\":{parts:{\"irons_jewelry:chain_simple_amulet\":\"irons_jewelry:bronze\",\"irons_jewelry:gem_simple_amulet\":\"irons_jewelry:diamond\"},pattern:\"irons_jewelry:simple_amulet\"},\"minecraft:item_name\":\u0027{\"translate\":\"pattern.irons_jewelry.simple_amulet.item\",\"with\":[{\"translate\":\"material.irons_jewelry.diamond\"},{\"translate\":\"material.irons_jewelry.bronze\"}]}\u0027}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

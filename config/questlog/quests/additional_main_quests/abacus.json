@@ -1,0 +1,28 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:glass",
+      "required_amount": 1
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "quark:abacus"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Measured Builds",
+  "description": "I take it you're building right now, I mean why else would you have glass. And if you are building, have you ever found yourself counting blocks to find the center, or just to make sure you've gotten the right length of a hall? Well, that's where the Abacus comes into play.\n§lCrafted with iron, sticks, and wood, the Abacus can be used to count blocks between a block right clicked and your current position.§r After right clicking a block, you will see an outline stretch as you move, and the Abacus will tell you how many blocks you have measured.",
+  "icon": {
+    "item": "quark:abacus"
+  },
+  "chapter": "main",
+  "sort_order": 0
+}

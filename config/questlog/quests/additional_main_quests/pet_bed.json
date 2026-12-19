@@ -1,0 +1,30 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "minecraft:husbandry/tame_an_animal"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#redomesticate:pet_beds"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Companionship",
+  "description": "You've made a friend, I see. Excellent! Companionship is a treasure these days, one not to be taken for granted. But you may be worried about your dear pet. It wouldn't do to sentence them to a life of sitting next to a chest, now would it? You want to travel with them, fight with them. Fortunately, there is an item for this. §lThe Pet Bed is crafted with wooden planks, a bone, and wool, and it allows a pet to set their spawn.§r\nNow, to use a pet bed, you need to get your pet to stand on it for a few seconds. You'll know it worked when you see little Zs above their head. If you're having trouble, §a Feather on a Stick will let you direct your pet to wherever the feather lands.§r When your pet dies next, it will respawn at its bed at Dawn.",
+  "icon": {
+    "item": "redomesticate:pet_bed_red"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

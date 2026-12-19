@@ -21,4 +21,4 @@ showFirstPersonGloves = true
 showTooltips = true
 #Whether mimics can use textures from Quark
 #Allowed Values: true, false
-useModdedMimicTextures = true
+useModdedMimicTextures = false

@@ -1,0 +1,30 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#c:gems"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "irons_jewelry:jewelcrafting_station"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Jewels",
+  "description": "Are you one for jewelry, my dear? If not, perhaps you should give it a try. §lIron's Gems and Jewelry adds modular jewelry such as rings and necklaces.§r\nTo begin, you need to craft a Jewelcrafting Station with wood and copper. Once obtained, you can start creating jewelry with metals and gems. Different materials have different properties. In addition to this, you can find Artisan Scrolls throughout the world, which will expand your repertoire of accessories.",
+  "icon": {
+    "item": "irons_jewelry:jewelcrafting_station"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

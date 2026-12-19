@@ -153,6 +153,10 @@ file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
+file = "config/aaa_particles-client.toml"
+hash = "894f4b723c9fdd39010174fd5ab0bd5b5121759da8d5ae5c214a81d88fc3ba74"
+
+[[files]]
 file = "config/access_denied/dimension/minecraft_the_nether.json"
 hash = "cae0e510b691f5ecaaf3c13d131e9bda895a64d6373226b667cdacc8de7159b0"
 
@@ -514,7 +518,7 @@ hash = "6a3624ed584e6d2c4323957c3ca3d17bf2c01c7bbb73b9ee487378ff69d88aba"
 
 [[files]]
 file = "config/artifacts/client.toml"
-hash = "5d5e5396bd96e9aec5253fd3e39dc116e23bd1a566215c75a21e8d6acb8a2030"
+hash = "278c02257b1093624015406948b6af97331434e92d13caf6b5c2612f33041d79"
 
 [[files]]
 file = "config/artifacts/general.toml"
@@ -538,7 +542,7 @@ hash = "5c743d635ef2888bed262e4cbaecfb260bba8f3eee0636415f945da998a5c8cc"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "8a1ad5bfc37cd8d9d970bfd55ddb875bc3e4881ae992da6252f0b69bb57b8c04"
+hash = "a8e6b0e480fb8c3d86f77efc68ee7ef254c7e054e6a7107312fb898444879df0"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1734,7 +1738,7 @@ hash = "cf7e8f3ae75a942e0c8b62f14fa68df3963b47c9c38895c2d7ba59c2bcb079ab"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "efdfabb00894c90d3a50a7d9d9582d091dd5b6dfcf01e0befcc38f3d421b00f4"
+hash = "b4762e52c5fc8f3db99abeae6578f285ae41c8aad69c2918c84fd15a05a54848"
 
 [[files]]
 file = "config/cameraoverhaul.toml"
@@ -1782,7 +1786,7 @@ hash = "348bf9f89d3dc287ab71039f9151eef027163eb4b1a0c1016ef0ed7248dfb665"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "b037aaef9e5855decf1afa5c90e8c2bed31628d075163ed5c400c3d11c827aec"
+hash = "5108d823d0b14d66a0626ac9838e74082e55087e9a3bee469300b09e15ce4ee8"
 
 [[files]]
 file = "config/clickadv.json"
@@ -2087,6 +2091,14 @@ hash = "7fcbe0ad82d14484cbf01823d8e3dfffac20574462afc3b32cb31bc35271f38f"
 [[files]]
 file = "config/cristellib/aquamirae/structure_toggle_config.json5"
 hash = "ff540031b18e9548259ac5092f6f3121e5761ad404032daffeee7ef586906c38"
+
+[[files]]
+file = "config/cristellib/archaion/structure_placement_config.json5"
+hash = "d87689999a33abe2d0d5b21483c957be29443690725cdf8326e1e70886193dac"
+
+[[files]]
+file = "config/cristellib/archaion/structure_toggle_config.json5"
+hash = "1a01dfddd324462b591c1840efb62d5696858873def7599cd15b0f8cac9cd273"
 
 [[files]]
 file = "config/cristellib/auto_config_settings.json5"
@@ -2977,6 +2989,10 @@ file = "config/forgeendertech-common.toml"
 hash = "6af3116387e27ab026b3683e4b6da13d573c8b7caad118665989241b2ae272b7"
 
 [[files]]
+file = "config/forgeendertech/Biomes/ad_astra$glacio_ice_peaks.cfg"
+hash = "240f7e614f6fab2af6774b1e47450933d1a56875164a20b7c1064579ee9fe411"
+
+[[files]]
 file = "config/forgeendertech/Biomes/ad_astra$glacio_snowy_barrens.cfg"
 hash = "26ccc59a64784c45ca5e87b05848a9b0bd0dcb02c8bcd420264a4e8a24e5c68b"
 
@@ -3015,6 +3031,10 @@ hash = "2e042f2fe7557a9d7017d5122aed4e7bbd236f0e972f9015e4710680965aac66"
 [[files]]
 file = "config/forgeendertech/Biomes/cataclysm_dimension$badlands.cfg"
 hash = "81883e9f4d1fda08e2097edca57df9637eab60328ad345bbeb32da7db955985e"
+
+[[files]]
+file = "config/forgeendertech/Biomes/cataclysm_dimension$snowy_plains.cfg"
+hash = "02b8c3c22bfa7bae7cf2ad0dc5fe4faf8d98e21122125cea37ae8c773a65ea95"
 
 [[files]]
 file = "config/forgeendertech/Biomes/cataclysm_dimension$soul_sand_valley.cfg"
@@ -3103,6 +3123,10 @@ hash = "d3af8b2cd817619d699e1909c7bc0c991810bc3452a7216a36b141c433aa0ab5"
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$deep_cold_ocean.cfg"
 hash = "9a019b6dbaad8083ab5269d0f57aef28689b5ccec054e4ad694f57c70c57bdba"
+
+[[files]]
+file = "config/forgeendertech/Biomes/minecraft$deep_dark.cfg"
+hash = "f4747426e9f8b1e9ef3da09812840656f1190c3247fc0a3f81a51c4306a45354"
 
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$deep_frozen_ocean.cfg"
@@ -3701,6 +3725,10 @@ file = "config/forgeendertech/Biomes/terralith$skylands_summer.cfg"
 hash = "99d5d35f03535d818c661cbd20b745e4c4d1d882b39c25a1409aaaed0d68772b"
 
 [[files]]
+file = "config/forgeendertech/Biomes/terralith$skylands_winter.cfg"
+hash = "9ff09ffcbcc8316fd1be531bead747078906d7dfc6e19539d9fcd0389a5bb051"
+
+[[files]]
 file = "config/forgeendertech/Biomes/terralith$snowy_badlands.cfg"
 hash = "5aac67b6e6b9af3edff07a4a194cf2b0fdf00175bf76432b18eb20c8ee25dff6"
 
@@ -3834,7 +3862,7 @@ hash = "caca6b5af9b692279c3a1d08ff65f424b28138087d2db26314d9e1b43605a8b5"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "4461e73736e066d558142bd95b68a35c0e0ed2aa8ca0fab18d9bb168db52e707"
+hash = "784eb567b98eedfb07cf69d5963063611e658f16ddf1d62c65fd10a3ec3a047c"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4262,7 +4290,7 @@ hash = "e33ab93d17d678e17e13aa5b2e595785a0ee6df09c8366918279f69248158c75"
 
 [[files]]
 file = "config/irons_spellbooks-client.toml"
-hash = "8b44815565d688d8a39cc395e7405039e6be74c50e8625c91edf22bc8d2d7bc5"
+hash = "74b11945bfad766ff5638937037c7bbd497e242766823f92b43d8321d436b5cd"
 
 [[files]]
 file = "config/irons_spellbooks-server.toml"
@@ -4318,7 +4346,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "89b08f9b0dd668db19f94caf525405777d168ff5af009d6a933ed024229a454d"
+hash = "61824498bf93231ec19d4174c474fb620ae5bba278eba69cb183dd2a0fffe0db"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
@@ -4363,6 +4391,14 @@ hash = "0083dd6adbbb6b256b59d1a0d3b489f45cdac1e6a8b087f55ace1c96b31b0506"
 [[files]]
 file = "config/jei/world/local/Aquamirae Test/lookupHistory.json"
 hash = "d88bf59e795712466cc154ce98eb4117a1c7d8471985c3aa5631394221db5386"
+
+[[files]]
+file = "config/jei/world/local/Archaion Test 2/lookupHistory.json"
+hash = "d934dff2c5cf2488252a8cf02d5ef62d8038282e2e7c542af26131e4f7fdfbce"
+
+[[files]]
+file = "config/jei/world/local/Archaion Test/lookupHistory.json"
+hash = "8485341552569de04baedd1f770e31976b425868e513cf0b0ff7921a7268efa2"
 
 [[files]]
 file = "config/jei/world/local/Armor Stand Test 2/lookupHistory.json"
@@ -4570,7 +4606,7 @@ hash = "d4066587d89a994d48a548ed7818ea4de0c8551a2c2a1f394d4c460f0214b81b"
 
 [[files]]
 file = "config/jei/world/local/Playtest v2/lookupHistory.json"
-hash = "c330f05b732734126aaea15d015de024b85408dd3fc0bdba1fb25a20bb78ec7e"
+hash = "3c2d200d04f04c634765cd78c63afa3c28f5912e3976454848a240c1b5819383"
 
 [[files]]
 file = "config/jei/world/local/Playtesting 2 Electric Boogaloo/lookupHistory.json"
@@ -5398,7 +5434,7 @@ hash = "55984be8a03604dd95446a84769854c5a42b064146db05dafa16c2ecba7a0971"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "5e9b08761caac8e43ff417a4f445a40c24a5ea7f481a7b5702e9772462e2a4be"
+hash = "49aba2d839627ba5addf698d24dc2906e6892a2679e66eea4cd9c5b40ac254b7"
 
 [[files]]
 file = "config/mynethersdelight-common.toml"
@@ -5690,11 +5726,11 @@ hash = "655bdf8542f53b722a19ef527df91eec0bb8e209f8251eaca6b818756fd4d44b"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "013ea912e47cc8b99ad76ec56ba142a7d67dae45e0fc7dccb61f5796704a2308"
+hash = "b5f940309685170fae16171b3cb9b981526b2adddb35b30db5270b245798e694"
 
 [[files]]
 file = "config/questlog-client.toml"
-hash = "c93d9cc830dd159f88ffad3cc1c81102e4da2aa3c8a8f0826f9fcc92cc1f1446"
+hash = "af4176db100f155d09f7e576ae3c42929e3d6aeb3d54863ab33e8b0fdb88b733"
 
 [[files]]
 file = "config/questlog/chapters/aquamirae.json"
@@ -5749,6 +5785,10 @@ file = "config/questlog/chapters/spore.json"
 hash = "bfd640a788fa7350d96ac3fb92a917f3cb5c0a3ebaca6827f5965aefb930e93b"
 
 [[files]]
+file = "config/questlog/quests/additional_main_quests/abacus.json"
+hash = "1d1f8860749838391cac11cb7ae485111fda9466767464a42225c35564e31939"
+
+[[files]]
 file = "config/questlog/quests/additional_main_quests/affixes.json"
 hash = "ce2061b8144e8a1e6d5ced984d6ce40fe54f52954ff8f29dbfb24d021b69e9d0"
 
@@ -5758,7 +5798,11 @@ hash = "b4172ac4a46361baa6d5b12c647c091f12910d6c7c86461a3e586e8c914940df"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/cobblegen_galore.json"
-hash = "79345dcacec99ca14cafcaeaa076af7e8b6a523890ff27b82ab5e7e33c732b3f"
+hash = "c50fe2bdae12269f8dfe0d54b385d70cde1943c58a1484d7b57090dcb5862b79"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/copper_tag.json"
+hash = "39db149b8d1b58e71c49c741258b9a2d137504f4665457c3c618a4e467e64a60"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/dimensional_doors.json"
@@ -5813,8 +5857,16 @@ file = "config/questlog/quests/additional_main_quests/holyhell_3.json"
 hash = "6a2f92d54c8b70a768abc34d17dbe46fa429192ea2619fd1e540f93b5ccbe71b"
 
 [[files]]
+file = "config/questlog/quests/additional_main_quests/irons_jewelry.json"
+hash = "394fb1986bca2678f972994b517a46e1c846c007cfd657080c578cc8d85cf1a5"
+
+[[files]]
 file = "config/questlog/quests/additional_main_quests/limbo.json"
 hash = "cd8f6d38c1935762ab6a5315d77c448615fa633c7706441aefa4847c2ee19299"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/pet_bed.json"
+hash = "9abc8a82abfcf722f88e80316431e6f425eeefb894b21c85825f2e9415483985"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/reforging_1.json"
@@ -5827,6 +5879,10 @@ hash = "96e13c7e0741705fa028f8717abc399aef8e2ea9308bbb131f48537660f7e250"
 [[files]]
 file = "config/questlog/quests/additional_main_quests/salvaging.json"
 hash = "51ab1ce937e5852d44ff04341478f1f8257e1ae2e481e28aa0ce85715298b24a"
+
+[[files]]
+file = "config/questlog/quests/additional_main_quests/stickier_sticks.json"
+hash = "1102d662a914052da511e76d780468668d22311c1135b82381f4428b8ad61f31"
 
 [[files]]
 file = "config/questlog/quests/additional_main_quests/world_tiers.json"
@@ -6230,7 +6286,7 @@ hash = "ae5af7a4f6ad64d83114974968021264e34f681660fc18c7a264a711737c649e"
 
 [[files]]
 file = "config/questlog/quests/goety/illagers/vindicator_chef.json"
-hash = "6510e2e62c34db969d92ec5e106a087a7ac5cb52f6e9fed9d62aa48f9434c0a9"
+hash = "a625c76785911870b90a372339236f886357a654e03bab39174b9a932af2cf4f"
 
 [[files]]
 file = "config/questlog/quests/goety/second_focus.json"
@@ -6438,7 +6494,7 @@ hash = "d3bb7950fef4b339933c697f97944e23c9e977396146aa9938100bffab86321b"
 
 [[files]]
 file = "config/questlog/quests/nether/unstable_portal.json"
-hash = "9a132a23387683e3afe40e9b13571769ce5f56bf3ca281b1aa94713bf97b88e8"
+hash = "23d497bb59cb2cbe9741103a2a195fd015695632a8fee1b6bff3e97f094162c0"
 
 [[files]]
 file = "config/questlog/quests/nether/wither.json"
@@ -6502,7 +6558,7 @@ hash = "4ca8ceb6a4af6fe0b50d45a8d3ddd865112f518440cbe71218a3288db68ab36b"
 
 [[files]]
 file = "config/questlog/quests/silent_gear/silent_intro.json"
-hash = "cec179f19a05cbe81f00ae4f188df13fcdc0e649d302386e59334d5a204ad60f"
+hash = "7e110db5e2b543270437797ee14bd6b9291d6d6b921800d69b54d84ccbef8a83"
 
 [[files]]
 file = "config/questlog/quests/silent_gear/template_boards.json"
@@ -6826,7 +6882,7 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "3edfe5abdc62341c50c67bffdf45ffcf63e3a54f71be650e8264c163eb3579ee"
+hash = "6376990665d41540634c61f9e8c1d5cc58742125b744f16fcca14a0de22a5732"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -9747,7 +9803,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me.pw.toml"
-hash = "02e4ce0f644e7493f3a9a6c58813b3bb33a1a360d0c481cca98521540fe6ecd9"
+hash = "674773a82181fba5d09130cd007e746ea6088654320941963bd0e3847a59fcbf"
 metafile = true
 
 [[files]]
@@ -9918,11 +9974,6 @@ metafile = true
 [[files]]
 file = "mods/create-bits-n-bobs.pw.toml"
 hash = "e62babc082e170187915541619edcd0e13c38aa9c65a6f73e87aef512312fa40"
-metafile = true
-
-[[files]]
-file = "mods/create-coasters-simulated.pw.toml"
-hash = "dcba3cd5cbb1e5670242a3c64b617e53ef19b5af35349f043f1e84102da01a5c"
 metafile = true
 
 [[files]]
@@ -11242,7 +11293,7 @@ metafile = true
 
 [[files]]
 file = "mods/stormies-spiders.pw.toml"
-hash = "9e3fc235c85faf1ce15a76c95f6e777fdedac84316ceeb9284cca1e715647f6b"
+hash = "14cac800f01a3263ee64bc9edd89a0b6d631cd2d6f2ddf66ce4a679fb3290787"
 metafile = true
 
 [[files]]
@@ -11993,18 +12044,6 @@ hash = "b5d01f39dce61c6b30f1bf789c79ed3c8d9f81692f487650af92f8d8742c5bed"
 [[files]]
 file = "resourcepacks/Fresh Vampires/assets/vampirism/textures/models/armor/netherite_layer_2.png"
 hash = "bef167381c875b754534e48533f8938d8dce6f9bbdff86318d1de0143342567d"
-
-[[files]]
-file = "resourcepacks/Fresh Vampires/assets/werewolves/optifine/cem/werewolf_beast.jem"
-hash = "8655e3042184cc604f3275069b2ef3c4cfd7b8574d62e30b56fc3f7c7b0e9d80"
-
-[[files]]
-file = "resourcepacks/Fresh Vampires/assets/werewolves/optifine/cem/werewolf_four_legged.jem"
-hash = "8034657b349efad080645ff2b10fb7705eb878b02a2bc9e2cd8d910cccfb9ffc"
-
-[[files]]
-file = "resourcepacks/Fresh Vampires/assets/werewolves/optifine/cem/werewolf_survivalist.jem"
-hash = "0446a22598d393c2fb9195487a49f5a4630807534e85da7350e3b06ddab9ca49"
 
 [[files]]
 file = "resourcepacks/Fresh Vampires/pack.mcmeta"
@@ -13437,6 +13476,10 @@ hash = "ce71d911e83c337a146d56a4934d3492944de2c5824bb9459828a3e83e9b11ea"
 [[files]]
 file = "resourcepacks/iaftextureupdate1.16.zip"
 hash = "5885ea161e40d54ff5ab892a8796861d16861b1c63ed1fcb617a7100a980b594"
+
+[[files]]
+file = "resourcepacks/werewolf_beast.jem"
+hash = "8655e3042184cc604f3275069b2ef3c4cfd7b8574d62e30b56fc3f7c7b0e9d80"
 
 [[files]]
 file = "resourcepacks/wild_and_horrible_vampires/assets/vampirism/sounds/cc/ambient/blood_dripping.ogg"

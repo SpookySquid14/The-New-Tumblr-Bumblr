@@ -14,9 +14,9 @@
   "objectives": [
     {
       "type": "questlog:entity_approach",
-      "entity": "goety:vindicator_chef",
-      "range": 5,
-      "name": "Create a Vindicator Chef"
+      "name": "Create a Vindicator Chef",
+      "entity": "goety:vindicator_chef_servant",
+      "range": 5
     }
   ],
   "rewards": [
@@ -32,8 +32,5 @@
     "item": "goety:ominous_pyre"
   },
   "chapter": "goety",
-  "sort_order": 0,
-  "toast_on_unlock": true,
-  "toast_on_complete": true,
-  "show_popup_on_unlock": false
+  "sort_order": 0
 }

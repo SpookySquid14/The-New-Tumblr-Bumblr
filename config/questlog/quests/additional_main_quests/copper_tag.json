@@ -1,0 +1,30 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#redomesticate:pet_beds"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "redomesticate:collar_tag"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Join The Fight",
+  "description": "Now that death is taken care of, it's time to get your pet in top shape so it can truly be your aide, not just a distraction. For this, we turn to §lThe Collar Tag, crafted with copper and a chain.§r\nThe Collar Tag, while also functioning as an easier to obtain alternative to the name tag, can be enchanted much like weapons, tools, and armor. These enchantments will affect the pet who wears the tag, and tags can be swapped out at will.",
+  "icon": {
+    "item": "redomesticate:collar_tag"
+  },
+  "chapter": "main",
+  "sort_order": 0,
+  "toast_on_unlock": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

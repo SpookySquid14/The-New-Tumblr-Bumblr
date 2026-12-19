@@ -1,0 +1,29 @@
+{
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:glass",
+      "required_amount": 1
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#constructionstick:construction_sticks",
+      "name": "Obtain Construction Stick"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "title": "Autobuild",
+  "description": "I take it you're building right now, I mean why else would you have glass. And if you are building, you've likely found yourself stacking blocks one atop another, over and over and over again. The task can become tedious at a point, no? Well, that's why I'd like to tell you about Building Wands. §lThese magnificent tools allow you to directly extend any building surface with the same blocks, provided you have them in your inventory.§r\nBeing that they are tools, the construction sticks will lose durability upon death. Different tiers of sticks will allow you to place even more blocks.",
+  "icon": {
+    "item": "constructionstick:iron_stick"
+  },
+  "chapter": "main",
+  "sort_order": 0
+}

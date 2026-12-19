@@ -1,0 +1,12 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"constructionstick:template_unbreakable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"constructionstick:netherite_stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"constructionstick:copper_stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"constructionstick:iron_stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"constructionstick:wooden_stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"constructionstick:diamond_stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quark:abacus"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_jewelry:ring","components":"{\"irons_jewelry:jewelry_data\":{parts:{\"irons_spellbooks:band_rune_inscribed\":\"irons_jewelry:garnet\",\"irons_spellbooks:rune_inscription\":\"irons_spellbooks:rune_cooldown\"},pattern:\"irons_spellbooks:rune_inscribed_ring\"},\"minecraft:item_name\":\u0027{\"translate\":\"pattern.irons_spellbooks.rune_inscribed_ring.item\",\"with\":[{\"translate\":\"material.irons_spellbooks.rune_cooldown\"},{\"translate\":\"material.irons_jewelry.garnet\"}]}\u0027}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gateways:gate_pearl","components":"{\"gateways:gateway\":\"gateways:unstable_nether_portal\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,4 +1,4 @@
-filename = 'stormiespiders-neoforge-1.21.1-3.3.2.jar'
+filename = 'stormiespiders-neoforge-1.21.1-3.3.3.jar'
 name = "Stormie's Spiders"
 side = 'both'
 x-prismlauncher-dependencies = []
@@ -6,14 +6,14 @@ x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = "Stormie's Spiders (NeoForge 1.21.1-3.3.2)"
+x-prismlauncher-version-number = "Stormie's Spiders (NeoForge 1.21.1-3.3.3)"
 
 [download]
-hash = 'caa4f6c7b6f3da6bca54f189d7dd25b1149660f8'
+hash = 'd6c7d560016c24adee8d32d06d468b69a2f355bc'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8916941
+file-id = 10305705
 project-id = 1395945
